@@ -11,6 +11,22 @@ BG, HY = r1.BG, r1.HY
 FB, FX = r1.FB, r1.FX
 rng = np.random.default_rng(3)
 
+# ---- Experimento dic 2026 (todo opcional en scenes.py; sin nada, el vídeo sale igual que antes)
+import scenes as _S
+# HOOK (HOOK_V2 = True, o FAST_CUT): titular completo desde t=0 en la 1.ª escena, sin destello, glitch ni sacudida,
+# y texto dentro de la zona segura (64 px a la izquierda, 160 px a la derecha).
+SAFE_L, SAFE_R = (64, 160) if HOOK else (55, 55)
+CX = (SAFE_L + W - SAFE_R) / 2 if HOOK else W / 2
+TXT_MAX = 720 if HOOK else W - 110  # ancho máximo del texto (deja margen para zooms y rebotes)
+# MITAD INFERIOR: GAME_IMAGES = ["/ruta/abs/img.jpg", ...] (+ IMAGE_CREDITS = ["Fuente", ...]) o, si no hay imagen
+# con fuente y licencia claras, BOTTOM_PANEL = dict(top="GRATIS EN EPIC", big="24 DIC", tags=["PC"]).
+GAME_IMAGES = list(getattr(_S, "GAME_IMAGES", []) or [])
+IMAGE_CREDITS = list(getattr(_S, "IMAGE_CREDITS", []) or [])
+BOTTOM_PANEL = getattr(_S, "BOTTOM_PANEL", None)
+BOTTOM = bool(GAME_IMAGES or BOTTOM_PANEL)
+BOX = (SAFE_L, 1000, W - SAFE_R, 1570)  # x0, y0, x1, y1 de la mitad inferior
+TEXT_CY = 540 if BOTTOM else None  # con mitad inferior, el texto sube al tercio superior
+
 def make_el(txt, font, col, glow=True):
     d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     bb = d0.textbbox((0, 0), txt, font=font)
@@ -49,33 +65,124 @@ def build_outro():
 
 def build(scene):
     if scene is None:
-        return build_outro()
+        return build_loop_close() if FAST else build_outro()
     dur, label, lines, sub = scene
     d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     items = []
     for txt, sz, col in lines:
         f = ImageFont.truetype(FB, sz)
-        while d0.textlength(txt, font=f) > W - 110:
+        while d0.textlength(txt, font=f) > TXT_MAX:
             sz -= 6; f = ImageFont.truetype(FB, sz)
-        items.append(make_el(txt, f, col))
+        items.append((txt, sz, col))
     gap = 18
+    def heights(its):
+        return sum(d0.textbbox((0, 0), t, font=ImageFont.truetype(FB, z))[3] - d0.textbbox((0, 0), t, font=ImageFont.truetype(FB, z))[1] for t, z, _ in its)
+    if BOTTOM:  # que la placa quepa entre y=100 y y=960
+        while heights(items) + gap * (len(items) - 1) > 520:
+            items = [(t, max(40, int(z * 0.92)), c) for t, z, c in items]
+    items = [make_el(t, ImageFont.truetype(FB, z), c) for t, z, c in items]
     total = sum(h for _, h in items) + gap * (len(items) - 1)
-    y = H * T["ypos"] - total / 2
+    y = (TEXT_CY if BOTTOM else H * T["ypos"]) - total / 2
     els = []  # (img, cx, cy, appear_beat, kind)
     for k, (im, h) in enumerate(items):
-        els.append((im, W / 2, y + h / 2, k, "pop"))
+        els.append((im, CX, y + h / 2, k * APPEAR_STEP, "pop"))
         y += h + gap
     y0 = els[0][2] - items[0][1] / 2 - 150; y1 = y - gap + 190
-    plate = Image.new("RGBA", (W - 80, int(y1 - y0)), (0, 0, 0, 0))
+    pw = (W - SAFE_L - SAFE_R + 48) if HOOK else (W - 80)
+    plate = Image.new("RGBA", (int(pw), int(y1 - y0)), (0, 0, 0, 0))
     ImageDraw.Draw(plate).rounded_rectangle([0, 0, plate.width - 1, plate.height - 1], radius=T["radius"], fill=T["plate"] + (175,))
     lf = ImageFont.truetype(FX, 46); lw = d0.textlength(label, font=lf)
     pill = Image.new("RGBA", (int(lw + 68), 80), (0, 0, 0, 0)); pd = ImageDraw.Draw(pill)
     pd.rounded_rectangle([0, 0, pill.width - 1, 79], radius=min(40, T["radius"]), fill=T["accent"])
     pd.text((pill.width / 2, 40), label, font=lf, fill=r1.WHITE, anchor="mm")
-    subim, _ = make_el(sub, ImageFont.truetype(FX, 54), (255, 255, 255), glow=False)
-    pre = [(plate, W / 2, (y0 + y1) / 2, -0.01, "plate"), (pill, W / 2, y0, 0, "drop")]
-    post = [(subim, W / 2, y1 - 85, len(lines), "rise")]
+    sz = 54; sf = ImageFont.truetype(FX, sz)
+    while HOOK and d0.textlength(sub, font=sf) > TXT_MAX and sz > 30:
+        sz -= 2; sf = ImageFont.truetype(FX, sz)
+    subim, _ = make_el(sub, sf, (255, 255, 255), glow=False)
+    pre = [(plate, CX, (y0 + y1) / 2, -0.01, "plate"), (pill, CX, y0, 0, "drop")]
+    post = [(subim, CX, y1 - 85, len(lines) * APPEAR_STEP if APPEAR_STEP < 1 else len(lines), "rise")]
     return pre + els + post
+
+def build_loop_close():
+    """Cierre corto (modo FAST_CUT): repite la tarjeta del gancho, con el avatar y SÍGUEME integrados,
+    para que el corte al primer fotograma parezca continuo."""
+    els = build(SCENES[0])
+    av = Image.open("assets/avatar.png").convert("RGBA").resize((150, 150))
+    mask = Image.new("L", (150, 150), 0); ImageDraw.Draw(mask).ellipse([0, 0, 149, 149], fill=255)
+    ring = Image.new("RGBA", (174, 174), (0, 0, 0, 0)); ImageDraw.Draw(ring).ellipse([0, 0, 173, 173], fill=T["accent"] + (255,))
+    ring.paste(av, (12, 12), mask)
+    f1 = ImageFont.truetype(FB, 64); d1 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    lw = d1.textlength("SÍGUEME", font=f1); f2 = ImageFont.truetype(FX, 40); lw2 = d1.textlength("@neonplaycanal", font=f2)
+    rw = int(ring.width + 30 + max(lw, lw2) + 50); rh = ring.height + 30
+    row = Image.new("RGBA", (rw, rh), (0, 0, 0, 0)); rd = ImageDraw.Draw(row)
+    rd.rounded_rectangle([0, 0, rw - 1, rh - 1], radius=rh // 2, fill=T["plate"] + (235,), outline=T["accent"] + (255,), width=5)
+    row.alpha_composite(ring, (15, 15))
+    tx = ring.width + 45
+    rd.text((tx, rh / 2 - 26), "SÍGUEME", font=f1, fill=r1.WHITE, anchor="lm")
+    rd.text((tx, rh / 2 + 36), "@neonplaycanal", font=f2, fill=T["accent"], anchor="lm")
+    cy = BOX[3] - 105 if BOTTOM else 1450
+    return [(e[0], e[1], e[2], 0, "static") for e in els] + [(row, CX, cy, 0, "static")]
+
+def _round(im, r=40):
+    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=r, fill=255)
+    out = im.convert("RGBA"); out.putalpha(m); return out
+
+_BW, _BH = BOX[2] - BOX[0], BOX[3] - BOX[1]
+_FRAME = []
+_BOTTOM_SRC = []  # imágenes ya recortadas a la proporción de la caja, al 112 %
+def _prep_bottom():
+    for k, path in enumerate(GAME_IMAGES):
+        src = Image.open(path).convert("RGB")
+        tw, th = int(_BW * 1.12), int(_BH * 1.12)
+        sc = max(tw / src.width, th / src.height)
+        src = src.resize((max(tw, int(src.width * sc)), max(th, int(src.height * sc))), Image.LANCZOS)
+        l, tp = (src.width - tw) // 2, (src.height - th) // 2
+        src = src.crop((l, tp, l + tw, tp + th))
+        cred = IMAGE_CREDITS[k] if k < len(IMAGE_CREDITS) else ""
+        _BOTTOM_SRC.append((src, cred))
+    if not _BOTTOM_SRC and BOTTOM_PANEL:
+        tw, th = int(_BW * 1.12), int(_BH * 1.12)
+        im = Image.new("RGB", (tw, th), T["plate"]); d = ImageDraw.Draw(im)
+        for yy in range(th):  # degradado suave
+            a = yy / th; c = tuple(int(T["plate"][i] * (1 - a) + T["accent"][i] * 0.35 * a) for i in range(3))
+            d.line([(0, yy), (tw, yy)], fill=c)
+        top, big, tags = BOTTOM_PANEL.get("top", ""), BOTTOM_PANEL.get("big", ""), BOTTOM_PANEL.get("tags", [])
+        y = int(th * 0.20)
+        if top:
+            f = ImageFont.truetype(FX, 64)
+            while d.textlength(top, font=f) > _BW - 80 and f.size > 30: f = ImageFont.truetype(FX, f.size - 4)
+            d.text((tw / 2, y), top, font=f, fill=(255, 255, 255), anchor="mm"); y += 70
+        if big:
+            z = 210; f = ImageFont.truetype(FB, z)
+            while d.textlength(big, font=f) > _BW - 80: z -= 6; f = ImageFont.truetype(FB, z)
+            el, h = make_el(big, f, T["bar"]); im.paste(el, (int(tw / 2 - el.width / 2), int(y + 20)), el); y += h + 110
+        if tags:
+            f = ImageFont.truetype(FX, 48); xs = [d.textlength(tg, font=f) + 60 for tg in tags]
+            x = tw / 2 - (sum(xs) + 20 * (len(xs) - 1)) / 2
+            for tg, wdt in zip(tags, xs):
+                d.rounded_rectangle([x, y, x + wdt, y + 76], radius=38, fill=T["accent"])
+                d.text((x + wdt / 2, y + 38), tg, font=f, fill=(255, 255, 255), anchor="mm"); x += wdt + 20
+        _BOTTOM_SRC.append((im, ""))
+
+def draw_bottom(canvas, sc_i, prog):
+    if not _BOTTOM_SRC: _prep_bottom()
+    if not _BOTTOM_SRC: return
+    src, cred = _BOTTOM_SRC[sc_i % len(_BOTTOM_SRC)]
+    if sc_i == N_SCENES - 1 and FAST: src, cred = _BOTTOM_SRC[0]  # el cierre vuelve a la primera imagen
+    z = 1.05 + 0.07 * min(max(prog, 0), 1)  # zoom lento 105 % -> 112 %
+    cw, ch = int(_BW * 1.12 / z), int(_BH * 1.12 / z)
+    l, tp = (src.width - cw) // 2, (src.height - ch) // 2
+    tile = src.crop((l, tp, l + cw, tp + ch)).resize((_BW, _BH), Image.BILINEAR)
+    if cred:
+        d = ImageDraw.Draw(tile); f = ImageFont.truetype(FX, 28); txt = "Imagen: " + cred
+        tw_ = d.textlength(txt, font=f); d.rectangle([0, _BH - 44, tw_ + 30, _BH], fill=(0, 0, 0)); d.text((15, _BH - 22), txt, font=f, fill=(230, 230, 230), anchor="lm")
+    tile = _round(tile, 36)
+    if not _FRAME:
+        f_ = Image.new("RGBA", (_BW + 76, _BH + 76), (0, 0, 0, 0))
+        ImageDraw.Draw(f_).rounded_rectangle([30, 30, _BW + 45, _BH + 45], radius=44, fill=T["accent"] + (255,))
+        g_ = f_.filter(ImageFilter.GaussianBlur(14)); g_.alpha_composite(f_); _FRAME.append(g_)
+    canvas.alpha_composite(_FRAME[0], (BOX[0] - 38, BOX[1] - 38))
+    canvas.alpha_composite(tile, (BOX[0], BOX[1]))
 
 def back(x):  # ease out back
     c = 1.9; x = min(max(x, 0), 1)
@@ -103,26 +210,31 @@ def frame(sc_i, els, t, gt):
     beat_pos = gt / BEAT
     phase = beat_pos % 1
     pulse = math.exp(-phase * 6)
-    sdur = BEATS_PER_SCENE * BEAT
+    sdur = SCENE_BEATS[sc_i] * BEAT
     big = sc_i in BIG
+    calm = HOOK and (sc_i == 0 or (FAST and sc_i == N_SCENES - 1))  # gancho y cierre en bucle: sin animación de entrada
     im = BG.copy(); grid(im, gt, pulse); im = im.convert("RGBA")
+    if BOTTOM and (FAST or sc_i < N_SCENES - 1): draw_bottom(im, sc_i, t / sdur)  # el cierre largo con avatar va sin mitad inferior
     out_p = max(0, (t - (sdur - 0.5 * BEAT)) / (0.5 * BEAT)) if sc_i < N_SCENES - 1 else 0
     for img, cx, cy, ab, kind in els:
+        if calm: ab, kind = 0, "static"
         lt = t - ab * BEAT
         if lt < 0: continue
         p = lt / 0.2
-        if kind == "pop": s, a, dy = 0.4 + 0.6 * back(p), min(p * 2, 1), 0
+        if kind == "static": s, a, dy = 1, 1, 0
+        elif kind == "pop": s, a, dy = 0.4 + 0.6 * back(p), min(p * 2, 1), 0
         elif kind == "drop": s, a, dy = 1, min(p * 2, 1), -80 * (1 - back(p))
         elif kind == "rise": s, a, dy = 1, min(p, 1), 60 * (1 - back(p))
         else: s, a, dy = 0.9 + 0.1 * back(lt / 0.15), min(lt / 0.1, 1), 0
-        if kind == "pop":
-            s *= 1 + 0.04 * pulse  # breathe on every kick
+        if kind in ("pop", "static") and not (calm and img.width > W * 0.8):
+            s *= 1 + (0.02 if calm else 0.04) * pulse  # breathe on every kick
         if out_p > 0:
             s *= 1 + 0.5 * out_p; a *= 1 - out_p
         place(im, img, cx, cy, s, a, dy)
     # camera punch + shake
     z = 1 + 0.018 * pulse + (0.07 if big else 0.04) * math.exp(-t * 10)
     sh = (24 if big else 12) * math.exp(-t * 14)
+    if calm: z, sh = 1 + 0.008 * pulse, 0
     ox, oy = rng.uniform(-sh, sh), rng.uniform(-sh, sh)
     if z > 1.002 or sh > 0.5:
         zw, zh = int(W * z), int(H * z)
@@ -132,7 +244,7 @@ def frame(sc_i, els, t, gt):
         im = im.crop((l, tp, l + W, tp + H))
     arr = np.asarray(im.convert("RGB")).copy()
     # glitch on cut in/out
-    g = max(math.exp(-t * 18) if t < 0.2 else 0, out_p ** 2)
+    g = max(math.exp(-t * 18) if (t < 0.2 and not calm) else 0, out_p ** 2)
     if g > 0.05:
         sft = int(30 * g)
         arr[:, :, 0] = np.roll(arr[:, :, 0], sft, axis=1); arr[:, :, 2] = np.roll(arr[:, :, 2], -sft, axis=1)
@@ -140,7 +252,7 @@ def frame(sc_i, els, t, gt):
             y = rng.integers(0, H - 60); hh = rng.integers(10, 60)
             arr[y:y + hh] = np.roll(arr[y:y + hh], rng.integers(-60, 60), axis=1)
     # white flash on cut
-    fl = (0.55 if big else 0.3) * max(0, 1 - t / 0.07)
+    fl = 0 if calm else (0.55 if big else 0.3) * max(0, 1 - t / 0.07)
     if fl > 0: arr = (arr * (1 - fl) + 255 * fl).astype(np.uint8)
     # progress bar
     arr[0:16] = (arr[0:16] * 0.35).astype(np.uint8)
@@ -148,14 +260,14 @@ def frame(sc_i, els, t, gt):
     return arr
 
 def scene_bounds(i):
-    st = i * BEATS_PER_SCENE * BEAT
-    en = (i + 1) * BEATS_PER_SCENE * BEAT if i < N_SCENES - 1 else TOTAL
+    st = STARTS[i] * BEAT
+    en = STARTS[i + 1] * BEAT if i < N_SCENES - 1 else TOTAL
     return st, en
 
 if __name__ == "__main__":
     if sys.argv[1] == "test":
         outs = []
-        for i, t in [(0, 0.05), (0, 1.4), (6, 3.3), (8, 2.2)]:
+        for i, t in ([(0, 0.0), (0, 1.0), (5, 1.0), (N_SCENES - 1, 1.0)] if FAST else [(0, 0.05), (0, 1.4), (6, 3.3), (8, 2.2)]):
             els = build((SCENES + [None])[i]); st, _ = scene_bounds(i)
             outs.append(Image.fromarray(frame(i, els, t, st + t)).resize((540, 960)))
         g = Image.new("RGB", (2160, 960)); [g.paste(o, (k * 540, 0)) for k, o in enumerate(outs)]; g.save("test2.jpg", quality=85)

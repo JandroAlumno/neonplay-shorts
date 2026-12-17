@@ -34,9 +34,9 @@ def synth(text, speed):
 OFFSET = 0.18  # la voz entra justo después del golpe de cada escena
 track = np.zeros(int(TOTAL * SR) + SR, dtype=np.float32)
 for i, text in enumerate(VOICE):
-    st = i * BEATS_PER_SCENE * BEAT + OFFSET
+    st = STARTS[i] * BEAT + OFFSET
     last = i == N_SCENES - 1
-    end = TOTAL - 0.5 if last else (i + 1) * BEATS_PER_SCENE * BEAT - 0.25
+    end = (TOTAL - (0.08 if FAST else 0.5)) if last else STARTS[i + 1] * BEAT - 0.25
     maxd = end - st
     speed = BASE
     for _ in range(3):

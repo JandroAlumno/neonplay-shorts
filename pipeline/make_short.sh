@@ -1,6 +1,7 @@
 #!/bin/bash
 # Uso: pipeline/make_short.sh <carpeta_trabajo> <scenes.py> <salida.mp4>
 # scenes.py define SCENES (8 escenas) y VOICE (9 frases: 8 escenas + cierre). Opcional: CHORDS, SEED, VOICE_NAME, VOICE_SPEED.
+# Experimento dic 2026 (opcional): HOOK_V2, GAME_IMAGES + IMAGE_CREDITS o BOTTOM_PANEL, FAST_CUT (12 tarjetas + 13 frases). Ver scenes_example.py.
 set -e
 W="$1"; SC="$2"; OUT="$3"; P="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$W"; cp "$P"/*.py "$W"/; cp -r "$P"/assets "$W"/; cp "$SC" "$W/scenes.py"

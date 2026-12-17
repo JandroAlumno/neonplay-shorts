@@ -18,7 +18,7 @@ def add(buf, s, x, g=1.0):
 def addst(s, x, gl=1.0, gr=None):
     add(L, s, x, gl); add(R, s, x, gl if gr is None else gr)
 
-DRUM_END = BEATS_PER_SCENE * N_SCENES  # drums stop at outro
+DRUM_END = STARTS[-1]  # drums stop at the tail
 drums = np.zeros(n); snare_bus = np.zeros(n); music = np.zeros((2, n)); fx = np.zeros((2, n))
 
 # ---- drums
@@ -36,10 +36,10 @@ for b in range(DRUM_END):
         hs = S(b + q / 4); xh = np.arange(int((0.12 if q == 2 else 0.04) * SR)) / SR
         hat = lp(hp(rng.standard_normal(len(xh)), 7000), 12000) * np.exp(-xh * (25 if q == 2 else 90))
         add(drums, hs, hat, 0.1 if q == 2 else 0.05 + 0.02 * (q % 2))
-# fill before scene 4 and scene 7
-for sc in (4, 7):
+# fill before the big scenes
+for sc in FILL_SCENES:
     for k in range(8):
-        s = S(sc * BEATS_PER_SCENE - 2 + k / 4); xs = np.arange(int(0.12 * SR)) / SR
+        s = S(STARTS[sc] - 2 + k / 4); xs = np.arange(int(0.12 * SR)) / SR
         sn = bp(rng.standard_normal(len(xs)), 600, 4500) * np.exp(-xs * 30)
         add(snare_bus, s, sn, 0.2 + 0.05 * k)
 
@@ -87,7 +87,7 @@ fx *= (0.6 + 0.4 * sc_env)
 # ---- transitions: whoosh + impact
 sfx = np.zeros((2, n))
 for sc in range(N_SCENES + 1):
-    st = sc * BEATS_PER_SCENE
+    st = STARTS[sc]
     big = sc in BIG or sc == N_SCENES
     if sc > 0:  # whoosh rising into the cut
         wl = (2.0 if big else 0.6) * BEAT * (2 if big else 1)
@@ -119,7 +119,7 @@ R = drums + snare_bus + music[1] + fx[1] + sfx[1] + 0.5 * revR
 mix = np.stack([L, R])
 mix = mix[:, :int(TOTAL * SR)]
 tt = np.arange(mix.shape[1]) / SR
-mix *= np.clip((mix.shape[1] / SR - tt) / 0.9, 0, 1)
+mix *= np.clip((mix.shape[1] / SR - tt) / (0.03 if FAST else 0.9), 0, 1)  # en modo rápido, corte seco para el bucle
 mix = np.tanh(mix / np.max(np.abs(mix)) * 1.3)
 mix = mix / np.max(np.abs(mix)) * 0.89
 mix = mix[:, :int(TOTAL * SR)]
