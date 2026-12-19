@@ -31,6 +31,7 @@ def synth(text, speed):
     s = s[max(idx[0] - int(0.02 * sr), 0): idx[-1] + int(0.05 * sr)]
     return s, sr
 
+TIMES = []  # para los subtítulos (voice_times.json)
 OFFSET = 0.18  # la voz entra justo después del golpe de cada escena
 track = np.zeros(int(TOTAL * SR) + SR, dtype=np.float32)
 for i, text in enumerate(VOICE):
@@ -54,7 +55,17 @@ for i, text in enumerate(VOICE):
     a = int(st * SR)
     track[a:a + len(v)] += v[: len(track) - a]
     print(f"escena {i}: {len(s)/sr:.2f}s de {maxd:.2f}s (velocidad {speed:.2f})  {text}", flush=True)
+    TIMES.append(dict(i=i, start=round(st, 3), dur=round(len(s) / sr, 3)))
 
+import json
+json.dump(TIMES, open("voice_times.json", "w"))
+# presencia: realce suave de 2,5-6 kHz y compresión ligera para que la voz suene más cercana y con energía
+if getattr(S, "VOICE_PUNCH", True):
+    pres = signal.sosfilt(signal.butter(2, [2500, 6000], "band", fs=SR, output="sos"), track)
+    track = track + 0.35 * pres
+    env_v = maximum_filter1d(np.abs(track), size=int(0.03 * SR)) + 1e-4
+    gain = np.minimum(1.0, (0.35 / env_v) ** 0.4)  # comprime picos por encima de ~0.35
+    track = (track * gain).astype(np.float32)
 w = wave.open("music2.wav")
 m = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, 2).astype(np.float32) / 32767
 n = min(len(m), len(track))
@@ -62,7 +73,7 @@ m, v = m[:n], track[:n]
 env = maximum_filter1d(np.abs(v), size=int(0.08 * SR))
 env = signal.sosfilt(signal.butter(1, 8, "low", fs=SR, output="sos"), env)
 env = np.clip(env / 0.12, 0, 1)
-duck = 1 - 0.62 * env  # la música baja mientras habla
+duck = 1 - (0.72 if getattr(S, 'VOICE_PUNCH', True) else 0.62) * env  # la música baja mientras habla
 mix = m * 0.8 * duck[:, None] + v[:, None]
 mix = np.tanh(mix * 0.95) / np.tanh(0.95)
 mix = mix / max(np.max(np.abs(mix)), 1e-6) * 0.92

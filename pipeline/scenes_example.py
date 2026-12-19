@@ -1,3 +1,9 @@
+# --- ESTILO VIRAL (desde el 19 dic 2026, recomendado siempre) ---
+#   VIRAL = True + FAST_CUT = True + HOOK_V2 = True: gancho con titular a tamaño máximo, subtítulos de 2-3 palabras
+#   sincronizados con la voz dentro de la mitad inferior, unos 25 s y cierre en bucle.
+#   SUBS = [...]: opcional, 13 textos bien escritos para los subtítulos (VOICE va escrito fonético: "Ge Te A seis" -> SUBS "GTA 6").
+#   VOICE_SPEED = 1.25 por defecto en este estilo; frases cortas con ¡! y ¿? para dar energía.
+#   El audio sale siempre normalizado a -14 LUFS con pico real <= -1 dBTP (make_short.sh).
 # --- EXPERIMENTO DIC 2026 (opciones; sin ellas el vídeo sale como siempre: 8 escenas, 32,1 s) ---
 # Día 2 (19 dic) en adelante:  HOOK_V2 = True
 #   Titular completo desde t=0 en la escena 1 (sin destello, glitch ni sacudida), máx. 5 palabras con beneficio + juego

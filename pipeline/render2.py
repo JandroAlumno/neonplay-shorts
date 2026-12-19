@@ -26,6 +26,12 @@ BOTTOM_PANEL = getattr(_S, "BOTTOM_PANEL", None)
 BOTTOM = bool(GAME_IMAGES or BOTTOM_PANEL)
 BOX = (SAFE_L, 1000, W - SAFE_R, 1570)  # x0, y0, x1, y1 de la mitad inferior
 TEXT_CY = 540 if BOTTOM else None  # con mitad inferior, el texto sube al tercio superior
+# VIRAL = True: titular del gancho a tamaño máximo y subtítulos de 2-3 palabras sincronizados con la voz dentro de la
+# mitad inferior (sobre la imagen o el panel), que cambian con cada frase. SUBS (opcional) = textos bien escritos de
+# los subtítulos, uno por frase de VOICE (si no, se usa VOICE).
+VIRAL = bool(getattr(_S, "VIRAL", False))
+if VIRAL and not BOTTOM:
+    BOTTOM_PANEL = dict(top="", big="", tags=[]); BOTTOM = True; TEXT_CY = 540
 
 def make_el(txt, font, col, glow=True):
     d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
@@ -74,6 +80,13 @@ def build(scene):
         while d0.textlength(txt, font=f) > TXT_MAX:
             sz -= 6; f = ImageFont.truetype(FB, sz)
         items.append((txt, sz, col))
+    if VIRAL and scene is SCENES[0]:  # gancho: cada línea al máximo que quepa en la zona segura
+        big = []
+        for txt, sz, col in items:
+            z = sz  # parte del tamaño que ya cabe y crece mientras quepa
+            while z < 260 and d0.textlength(txt, font=ImageFont.truetype(FB, z + 6)) <= TXT_MAX: z += 6
+            big.append((txt, z, col))
+        items = big
     gap = 18
     def heights(its):
         return sum(d0.textbbox((0, 0), t, font=ImageFont.truetype(FB, z))[3] - d0.textbbox((0, 0), t, font=ImageFont.truetype(FB, z))[1] for t, z, _ in its)
@@ -152,11 +165,12 @@ def _prep_bottom():
             f = ImageFont.truetype(FX, 64)
             while d.textlength(top, font=f) > _BW - 80 and f.size > 30: f = ImageFont.truetype(FX, f.size - 4)
             d.text((tw / 2, y), top, font=f, fill=(255, 255, 255), anchor="mm"); y += 70
-        if big:
+        if big and not VIRAL:
             z = 210; f = ImageFont.truetype(FB, z)
             while d.textlength(big, font=f) > _BW - 80: z -= 6; f = ImageFont.truetype(FB, z)
             el, h = make_el(big, f, T["bar"]); im.paste(el, (int(tw / 2 - el.width / 2), int(y + 20)), el); y += h + 110
         if tags:
+            if VIRAL: y = int(th * 0.80) - 38  # en modo viral las etiquetas van abajo: el centro es para los subtítulos
             f = ImageFont.truetype(FX, 48); xs = [d.textlength(tg, font=f) + 60 for tg in tags]
             x = tw / 2 - (sum(xs) + 20 * (len(xs) - 1)) / 2
             for tg, wdt in zip(tags, xs):
@@ -183,6 +197,50 @@ def draw_bottom(canvas, sc_i, prog):
         g_ = f_.filter(ImageFilter.GaussianBlur(14)); g_.alpha_composite(f_); _FRAME.append(g_)
     canvas.alpha_composite(_FRAME[0], (BOX[0] - 38, BOX[1] - 38))
     canvas.alpha_composite(tile, (BOX[0], BOX[1]))
+
+_SUBS = []  # por escena: lista de (t_ini, t_fin, texto), en segundos desde el inicio de la escena
+def _prep_subs():
+    import json, os
+    if not os.path.exists("voice_times.json"): return
+    times = json.load(open("voice_times.json"))
+    texts = list(getattr(_S, "SUBS", []) or []) or list(getattr(_S, "VOICE", []))
+    for k, tm in enumerate(times):
+        words = (texts[k] if k < len(texts) else "").split()
+        chunks, cur = [], []
+        for w in words:  # trozos de 2-3 palabras y unos 14 caracteres como máximo, para que se lean grandes
+            if cur and (len(cur) == 3 or len(" ".join(cur + [w])) > 14):
+                chunks.append(" ".join(cur)); cur = []
+            cur.append(w)
+        if cur:
+            if chunks and len(cur) == 1 and len(chunks[-1].split()) < 3: chunks[-1] += " " + cur[0]
+            else: chunks.append(" ".join(cur))
+        tot = sum(len(c) for c in chunks) or 1
+        t = tm["start"] - STARTS[k] * BEAT; out = []
+        for c in chunks:
+            d = tm["dur"] * len(c) / tot
+            out.append((t, t + d, c.upper())); t += d
+        _SUBS.append(out)
+
+_SUBCACHE = {}
+def draw_subs(canvas, sc_i, t):
+    if not VIRAL: return
+    if not _SUBS: _prep_subs()
+    if sc_i >= len(_SUBS) or not _SUBS[sc_i]: return
+    cur = _SUBS[sc_i][0]
+    for c in _SUBS[sc_i]:
+        if t >= c[0]: cur = c
+    txt = cur[2]; lt = max(0.0, t - cur[0])
+    d = ImageDraw.Draw(canvas); z = 120; f = ImageFont.truetype(FB, z)
+    while d.textlength(txt, font=f) > _BW - 90 and z > 50: z -= 4; f = ImageFont.truetype(FB, z)
+    key = (txt, z)
+    if key not in _SUBCACHE:
+        bb = d.textbbox((0, 0), txt, font=f, stroke_width=10)
+        im = Image.new("RGBA", (bb[2] - bb[0] + 40, bb[3] - bb[1] + 40), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((20 - bb[0], 20 - bb[1]), txt, font=f, fill=T["bar"], stroke_width=10, stroke_fill=(0, 0, 0))
+        _SUBCACHE[key] = im
+    s_ = 0.8 + 0.2 * back(lt / 0.14)
+    cy = BOX[3] - 130 if GAME_IMAGES else (BOX[1] + BOX[3]) / 2 + 20
+    place(canvas, _SUBCACHE[key], (BOX[0] + BOX[2]) / 2, cy, s_, 1)
 
 def back(x):  # ease out back
     c = 1.9; x = min(max(x, 0), 1)
@@ -215,6 +273,7 @@ def frame(sc_i, els, t, gt):
     calm = HOOK and (sc_i == 0 or (FAST and sc_i == N_SCENES - 1))  # gancho y cierre en bucle: sin animación de entrada
     im = BG.copy(); grid(im, gt, pulse); im = im.convert("RGBA")
     if BOTTOM and (FAST or sc_i < N_SCENES - 1): draw_bottom(im, sc_i, t / sdur)  # el cierre largo con avatar va sin mitad inferior
+    if BOTTOM and (FAST or sc_i < N_SCENES - 1): draw_subs(im, sc_i, t)
     out_p = max(0, (t - (sdur - 0.5 * BEAT)) / (0.5 * BEAT)) if sc_i < N_SCENES - 1 else 0
     for img, cx, cy, ab, kind in els:
         if calm: ab, kind = 0, "static"
