@@ -37,7 +37,7 @@ track = np.zeros(int(TOTAL * SR) + SR, dtype=np.float32)
 for i, text in enumerate(VOICE):
     st = STARTS[i] * BEAT + OFFSET
     last = i == N_SCENES - 1
-    end = (TOTAL - (0.08 if FAST else 0.5)) if last else STARTS[i + 1] * BEAT - 0.25
+    end = (TOTAL - (0.08 if FAST else 0.5)) if last else STARTS[i + 1] * BEAT - (0.08 if CLEAR else 0.25)
     maxd = end - st
     speed = BASE
     for _ in range(3):
@@ -45,7 +45,11 @@ for i, text in enumerate(VOICE):
         d = len(s) / sr
         if d <= maxd:
             break
+        if CLEAR:
+            break  # voz clara: nunca se acelera para que quepa
         speed = min(1.4, speed * d / maxd * 1.02)
+    if d > maxd and CLEAR:
+        sys.exit(f"ERROR voz clara, escena {i}: la frase dura {d:.2f}s y solo caben {maxd:.2f}s. Acórtala; el vídeo no sale con la voz acelerada ni cortada.")
     if d > maxd:
         print(f"AVISO escena {i}: la frase dura {d:.2f}s y solo caben {maxd:.2f}s; se recorta. Acórtala.", flush=True)
         s = s[: int(maxd * sr)]
@@ -60,7 +64,7 @@ for i, text in enumerate(VOICE):
 import json
 json.dump(TIMES, open("voice_times.json", "w"))
 # presencia: realce suave de 2,5-6 kHz y compresión ligera para que la voz suene más cercana y con energía
-if getattr(S, "VOICE_PUNCH", True):
+if getattr(S, "VOICE_PUNCH", True) and not CLEAR:
     pres = signal.sosfilt(signal.butter(2, [2500, 6000], "band", fs=SR, output="sos"), track)
     track = track + 0.35 * pres
     env_v = maximum_filter1d(np.abs(track), size=int(0.03 * SR)) + 1e-4
@@ -73,9 +77,13 @@ m, v = m[:n], track[:n]
 env = maximum_filter1d(np.abs(v), size=int(0.08 * SR))
 env = signal.sosfilt(signal.butter(1, 8, "low", fs=SR, output="sos"), env)
 env = np.clip(env / 0.12, 0, 1)
-duck = 1 - (0.72 if getattr(S, 'VOICE_PUNCH', True) else 0.62) * env  # la música baja mientras habla
-mix = m * 0.8 * duck[:, None] + v[:, None]
-mix = np.tanh(mix * 0.95) / np.tanh(0.95)
+duck = 1 - (0.88 if CLEAR else (0.72 if getattr(S, 'VOICE_PUNCH', True) else 0.62)) * env  # la música baja mientras habla
+if CLEAR:  # voz clara: música baja, sin saturación ni compresión
+    v = signal.sosfilt(signal.butter(2, 80, 'high', fs=SR, output='sos'), v)
+    mix = m * 0.5 * duck[:, None] + v[:, None]
+else:
+    mix = m * 0.8 * duck[:, None] + v[:, None]
+    mix = np.tanh(mix * 0.95) / np.tanh(0.95)
 mix = mix / max(np.max(np.abs(mix)), 1e-6) * 0.92
 out = wave.open("final.wav", "wb"); out.setnchannels(2); out.setsampwidth(2); out.setframerate(SR)
 out.writeframes((mix * 32767).astype(np.int16).tobytes()); out.close()

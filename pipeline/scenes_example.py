@@ -1,3 +1,9 @@
+# --- VOZ CLARA (OBLIGATORIA desde el 19 dic 2026, 15:00) ---
+#   CLEAR_VOICE = True, VOICE_SPEED = 1.0, VOICE_PUNCH = False, VOICE_NAME = "em_alex": 12 tarjetas de 2,14 s + cierre
+#   de 1,29 s = 27 s; la voz NUNCA se acelera; si una frase no cabe, make_short.sh se para con ERROR (acórtala).
+#   Frases de 2-4 palabras en español normal; nada de nombres en inglés escritos fonéticos ("Escal and Bouns"):
+#   en la voz se nombra el juego en español o se evita, y el nombre exacto va en pantalla y en SUBS.
+#   Los scenes.py de cada vídeo se guardan en guiones/ del repo.
 # --- ESTILO VIRAL (desde el 19 dic 2026, recomendado siempre) ---
 #   VIRAL = True + FAST_CUT = True + HOOK_V2 = True: gancho con titular a tamaño máximo, subtítulos de 2-3 palabras
 #   sincronizados con la voz dentro de la mitad inferior, unos 25 s y cierre en bucle.

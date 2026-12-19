@@ -14,10 +14,17 @@ BEAT = 60 / BPM
 SR = 44100
 FPS = 30
 
-FAST = bool(getattr(_S, "FAST_CUT", False))
+CLEAR = bool(getattr(_S, "CLEAR_VOICE", False))  # voz clara (19 dic): tarjetas más largas y voz sin acelerar
+FAST = bool(getattr(_S, "FAST_CUT", False)) or CLEAR
 HOOK = bool(getattr(_S, "HOOK_V2", False)) or FAST  # el modo rápido siempre usa el gancho nuevo
 
-if FAST:
+if CLEAR:
+    SCENE_BEATS = [5] * 12 + [3]  # 12 tarjetas de 2,14 s + cierre en bucle = 27 s
+    TAIL_BEATS = 0
+    BIG = {0, 4, 8, 12}
+    FILL_SCENES = (4, 8)
+    APPEAR_STEP = 0.25
+elif FAST:
     SCENE_BEATS = [4, 4, 4, 4] + [5] * 8 + [3]  # 12 tarjetas + cierre en bucle
     TAIL_BEATS = 0
     BIG = {0, 4, 8, 12}
