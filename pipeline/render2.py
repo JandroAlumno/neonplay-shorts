@@ -47,8 +47,12 @@ def make_el(txt, font, col, glow=True):
     d.text(pos, txt, font=font, fill=col)
     return im, bb[3] - bb[1]
 
+# Canal (20 dic 2026: NEON PLAY pasa a llamarse Luna en Pánico). Opcional en scenes.py: CHANNEL_TAG y AVATAR.
+CH_TAG = getattr(_S, "CHANNEL_TAG", "LUNA EN PÁNICO")
+AVATAR = getattr(_S, "AVATAR", "assets/avatar.png")
+
 def build_outro():
-    av = Image.open("assets/avatar.png").convert("RGBA").resize((560, 560))
+    av = Image.open(AVATAR).convert("RGBA").resize((560, 560))
     mask = Image.new("L", (560, 560), 0); ImageDraw.Draw(mask).ellipse([0, 0, 559, 559], fill=255)
     pad = 90; size = 560 + pad * 2
     im = Image.new("RGBA", (size, size), (0, 0, 0, 0))
@@ -57,8 +61,8 @@ def build_outro():
     glow = ring.filter(ImageFilter.GaussianBlur(26)); im.alpha_composite(glow); im.alpha_composite(ring)
     im.paste(av, (pad, pad), mask)
     t1, _ = make_el("SÍGUEME", ImageFont.truetype(FB, 190), r1.WHITE)
-    t2, _ = make_el("@neonplaycanal", ImageFont.truetype(FB, 84), T["accent"])
-    subim, _ = make_el("noticias y trucos gamer cada día", ImageFont.truetype(FX, 54), (255, 255, 255), glow=False)
+    t2, _ = make_el(CH_TAG, ImageFont.truetype(FB, 84), T["accent"])
+    subim, _ = make_el("curiosidades gamer cada día", ImageFont.truetype(FX, 54), (255, 255, 255), glow=False)
     y0, y1 = 280, 1480
     plate = Image.new("RGBA", (W - 80, y1 - y0), (0, 0, 0, 0))
     ImageDraw.Draw(plate).rounded_rectangle([0, 0, plate.width - 1, plate.height - 1], radius=T["radius"], fill=T["plate"] + (175,))
@@ -120,19 +124,19 @@ def build_loop_close():
     """Cierre corto (modo FAST_CUT): repite la tarjeta del gancho, con el avatar y SÍGUEME integrados,
     para que el corte al primer fotograma parezca continuo."""
     els = build(SCENES[0])
-    av = Image.open("assets/avatar.png").convert("RGBA").resize((150, 150))
+    av = Image.open(AVATAR).convert("RGBA").resize((150, 150))
     mask = Image.new("L", (150, 150), 0); ImageDraw.Draw(mask).ellipse([0, 0, 149, 149], fill=255)
     ring = Image.new("RGBA", (174, 174), (0, 0, 0, 0)); ImageDraw.Draw(ring).ellipse([0, 0, 173, 173], fill=T["accent"] + (255,))
     ring.paste(av, (12, 12), mask)
     f1 = ImageFont.truetype(FB, 64); d1 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    lw = d1.textlength("SÍGUEME", font=f1); f2 = ImageFont.truetype(FX, 40); lw2 = d1.textlength("@neonplaycanal", font=f2)
+    lw = d1.textlength("SÍGUEME", font=f1); f2 = ImageFont.truetype(FX, 40); lw2 = d1.textlength(CH_TAG, font=f2)
     rw = int(ring.width + 30 + max(lw, lw2) + 50); rh = ring.height + 30
     row = Image.new("RGBA", (rw, rh), (0, 0, 0, 0)); rd = ImageDraw.Draw(row)
     rd.rounded_rectangle([0, 0, rw - 1, rh - 1], radius=rh // 2, fill=T["plate"] + (235,), outline=T["accent"] + (255,), width=5)
     row.alpha_composite(ring, (15, 15))
     tx = ring.width + 45
     rd.text((tx, rh / 2 - 26), "SÍGUEME", font=f1, fill=r1.WHITE, anchor="lm")
-    rd.text((tx, rh / 2 + 36), "@neonplaycanal", font=f2, fill=T["accent"], anchor="lm")
+    rd.text((tx, rh / 2 + 36), CH_TAG, font=f2, fill=T["accent"], anchor="lm")
     cy = BOX[3] - 105 if BOTTOM else 1450
     return [(e[0], e[1], e[2], 0, "static") for e in els] + [(row, CX, cy, 0, "static")]
 
