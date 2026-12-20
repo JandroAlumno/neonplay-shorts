@@ -24,3 +24,18 @@ Jandrito las sube a TikTok y YouTube.
 - Mini-historia cotidiana con planteamiento, problema, giro y final que se siente (ternura, alivio, risa). Mucho movimiento: cámara siempre en marcha, personajes que andan, gesticulan y reaccionan.
 - Varía personajes y escenarios cada día; la abuela es recurrente; Luna, como mucho 1 de las 3.
 - Reutiliza la librería: añadir personajes o escenarios nuevos cuesta uso; hazlo solo cuando la historia lo necesite y anótalo.
+
+## Formato NOVATO vs PRO (desde el 22 dic, 1 de las 3 historias diarias)
+Idea del tutorial de @martivegara.yt que pasó Alejandro. Dos muñecos hacen la MISMA tarea cotidiana a la vez en pantalla partida:
+el NOVATO lo hace mal de forma cómica (se complica, se le cae todo, suda) y el PRO con un truco listo y limpio; final con
+remate (el novato copia el truco y le sale, o el pro le ayuda). `split_screen(ctx, t, izquierda, derecha)` con etiquetas
+NOVATO / PRO (las dos únicas palabras permitidas en pantalla). Cada mitad es una escena normal centrada en x=540.
+Ejemplos de tareas: doblar una sábana bajera, llevar 6 bolsas de la compra, levantarse a las 7, montar un mueble, hacer la maleta.
+
+## Revisión obligatoria antes de entregar (como hace el tutorial)
+1. `contact_sheet(frame, DUR, '/tmp/hoja.jpg', n=12)` y mírala con Read.
+2. Repasa como un editor: ¿se entiende la historia sin palabras? ¿personajes grandes y caras visibles? ¿hay movimiento en
+   todos los planos? ¿algo cortado o tapado? ¿el final se siente? ¿es lo bastante visual?
+3. Haz UNA pasada de correcciones («hazlo más visual»: más zoom, más gesto, más reacción, efecto en el momento clave) y
+   vuelve a generar la hoja. Máximo 2 pasadas por vídeo para no disparar el uso.
+4. Subtítulos sincronizados `caption(ctx, cues, t)` solo si un vídeo lleva voz (por ahora las historias van sin voz).

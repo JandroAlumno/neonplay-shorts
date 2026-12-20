@@ -456,3 +456,51 @@ def render(frame, out, dur, wav=None, stills=None):
         os.remove(vid)
         m = subprocess.run(['ffmpeg', '-hide_banner', '-i', out, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
         print('\n'.join(l.strip() for l in m.splitlines() if l.strip().startswith(('I:', 'Peak:')))[-60:])
+
+# ---------------- formato NOVATO vs PRO y revisión ----------------
+def label(ctx, text, x, y, col='#ff4fa3', size=64, a=1.0, pop=1.0):
+    """Etiqueta en pastilla (para NOVATO / PRO). Solo palabras sueltas: las historias no llevan texto."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(pop, pop)
+    ctx.select_font_face('DejaVu Sans', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    xb, yb, ew, eh, _, _ = ctx.text_extents(text); w, h = ew + size * 0.9, size * 1.45
+    ctx.new_path(); r = h / 2
+    ctx.arc(-w / 2 + r, 0, r, math.pi / 2, 3 * math.pi / 2); ctx.arc(w / 2 - r, 0, r, -math.pi / 2, math.pi / 2); ctx.close_path()
+    ctx.set_source_rgba(*hexc(col, a)); ctx.fill()
+    ctx.move_to(-ew / 2 - xb, eh / 2); ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(text)
+    ctx.restore()
+
+def caption(ctx, cues, t, y=1560, size=70):
+    """Subtítulos sincronizados (solo si un vídeo lleva voz): cues = [(t0, t1, 'texto corto'), ...]; aparecen con un pequeño salto."""
+    for t0, t1, txt in cues:
+        if t0 <= t < t1:
+            k = clamp((t - t0) / 0.12)
+            ctx.save(); ctx.select_font_face('DejaVu Sans', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size * (0.85 + 0.15 * k))
+            xb, yb, ew, eh, _, _ = ctx.text_extents(txt); x = W / 2 - ew / 2 - xb
+            ctx.move_to(x, y); ctx.text_path(txt); ctx.set_line_width(12); ctx.set_source_rgba(0, 0, 0, 0.85); ctx.stroke_preserve()
+            ctx.set_source_rgba(1, 1, 1, 1); ctx.fill(); ctx.restore()
+
+def split_screen(ctx, t, left, right, labels=('NOVATO', 'PRO'), cols=('#e8455f', '#2fbf9b'), divider=True):
+    """Pantalla partida: left(ctx, t) y right(ctx, t) dibujan una escena normal; de cada una se ve la franja central
+    (x 270-810 de la escena, sin deformar). Centra la acción en x=540 con camera(ctx, z, 540). Etiquetas arriba con salto al empezar."""
+    for i, fn in enumerate((left, right)):
+        ctx.save(); ctx.rectangle(i * W / 2, 0, W / 2, H); ctx.clip()
+        ctx.translate(i * W / 2 - W / 4, 0)
+        fn(ctx, t); ctx.restore()
+    if divider:
+        limb(ctx, [(W / 2, 0), (W / 2, H)], 10, '#ffffff')
+    if labels:
+        pop = 0.6 + 0.4 * ease(t / 0.3) if t < 0.3 else 1.0
+        label(ctx, labels[0], W / 4, 210, cols[0], pop=pop); label(ctx, labels[1], 3 * W / 4, 210, cols[1], pop=pop)
+
+def contact_sheet(frame, dur, out, n=12, cols=4):
+    """Revisión obligatoria antes de entregar: hoja de n fotogramas repartidos (con su tiempo) en out (JPG) para mirarla con Read."""
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
+    tw, th = 270, 480; rows = (n + cols - 1) // cols
+    sheet = cairo.ImageSurface(cairo.FORMAT_RGB24, tw * cols, th * rows); sc = cairo.Context(sheet)
+    for i in range(n):
+        t = dur * (i + 0.5) / n
+        ctx.set_source_rgb(0, 0, 0); ctx.paint(); frame(ctx, t); surf.flush()
+        sc.save(); sc.translate((i % cols) * tw, (i // cols) * th); sc.scale(tw / W, th / H); sc.set_source_surface(surf); sc.paint(); sc.restore()
+        sc.set_source_rgb(1, 1, 0); sc.set_font_size(26); sc.move_to((i % cols) * tw + 8, (i // cols) * th + 30); sc.show_text(f"{t:.1f}s")
+    sheet.write_to_png(out + '.png')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.png', out], check=True); os.remove(out + '.png')
