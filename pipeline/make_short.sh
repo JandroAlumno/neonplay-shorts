@@ -32,7 +32,7 @@ ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy video.mp4
 # volumen fijo: -14 LUFS integrados y pico real máximo -1 dBTP (loudnorm en dos pasadas)
 J=$(ffmpeg -hide_banner -nostats -i final.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
 LN=$(python3 -c "import json,sys; d=json.loads(sys.argv[1]); print(f\"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}:offset={d['target_offset']}:linear=true\")" "$J")
-ffmpeg -v error -y -i final.wav -af "$LN,aresample=44100" final_norm.wav
+ffmpeg -v error -y -i final.wav -af "$LN,alimiter=limit=0.8:level=false,aresample=44100" final_norm.wav
 ffmpeg -v error -y -i video.mp4 -i final_norm.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "$OUT"
 ffmpeg -v error -y -i "$OUT" -vf "fps=1/3.5,scale=240:-1,tile=9x1" -frames:v 1 "${OUT%.mp4}_check.jpg"
 ffmpeg -nostats -i "$OUT" -af ebur128=peak=true -f null - 2>&1 | grep -E "^\s+(I|Peak):" | tail -2
