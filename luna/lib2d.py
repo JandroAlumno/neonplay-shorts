@@ -111,9 +111,9 @@ def face(ctx, k, P, hc, hr):
     by = ey - 30 * hr / 60
     for sx in (-1, 1):
         x = sx * ex + lx
-        if f in ('determined', 'strain'): pts = [(x - sx * 14, by - 6), (x + sx * 12, by + 6)]
+        if f in ('determined', 'strain'): pts = [(x - sx * 14, by + 5), (x + sx * 12, by - 5)]
         elif f == 'wow': pts = [(x - 12, by - 10), (x + 12, by - 10)]
-        elif f == 'sad': pts = [(x - sx * 14, by + 4), (x + sx * 12, by - 6)]
+        elif f == 'sad': pts = [(x - sx * 14, by - 7), (x + sx * 12, by + 4)]
         else: pts = [(x - 12, by - 2), (x + 12, by - 2)]
         limb(ctx, pts, 5, c.get('brow', '#2b1d1d'))
     # mejillas
