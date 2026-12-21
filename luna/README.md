@@ -8,7 +8,12 @@ Jandrito las sube a TikTok y YouTube.
 2. Escribe `frame(ctx, t)`: por planos (`if t < ...`), cada uno con `ctx.save(); camera(ctx, z, cx)`, un escenario,
    personajes con `person(ctx, dict(kind=..., x=..., face=..., walk=..., hL=..., hR=...))` y efectos; al final
    `flash(ctx, t, [cortes])` y `vignette(ctx)`.
-3. Audio: `s = Synth(DUR)`; añade `s.pluck`, `s.bell`, `s.pad`, `s.kick`, `s.noise`, `s.whoosh` con `s.add(señal, t, ganancia)`; `s.save(wav)`.
+3. Audio (SUAVE, desde el 22 dic; Alejandro: «los sonidos son muy malos»): `s = Synth(DUR)`;
+   base musical con `s.song(mood=..., chords=..., bpm=...)` para todo el vídeo o por tramos (`t0`, `dur`) si cambia la emoción
+   (moods: tender sin batería, calm, playful, upbeat; acordes: 'pop', 'warm', 'hope'); efectos suaves SOLO en el momento exacto de la
+   acción con `s.sfx('swoosh'|'pop'|'thud'|'step'|'chime'|'sparkle', t, ganancia)` (ganancia 0,15-0,3; máximo 0,35; pocos efectos);
+   `s.save(wav)`. Nada de pitidos, ondas cuadradas, sierra ni saturación (softaudio.py ya lo garantiza: piano eléctrico, pad, bajo,
+   batería suave, marimba, reverberación). El render normaliza a -14 LUFS y pico <= -1,5 dBTP.
 4. Prueba con `render(frame, '/tmp/x', DUR, stills=[...])` y mira los PNG; después `render(frame, salida.mp4, DUR, wav=wav)`
    (imprime I y Peak: deben salir ≈ -14 LUFS y <= -1,5).
 

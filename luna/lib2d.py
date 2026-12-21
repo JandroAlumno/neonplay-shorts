@@ -393,41 +393,51 @@ def vignette(ctx):
     ctx.rectangle(0, 0, W, H); ctx.set_source(vg); ctx.fill()
 
 # ---------------- audio ----------------
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline'))
+import softaudio as sa
+
 class Synth:
-    """Música y efectos propios. s = Synth(dur); s.add(s.pluck(s.nf(72)), t, gain); ...; s.save('a.wav')"""
-    SR = 44100
+    """Audio suave (21 dic 2026): base musical + efectos suaves sincronizados con la acción.
+    Uso recomendado:
+        s = Synth(DUR)
+        s.song(mood='tender', chords='warm', bpm=92)        # canción de fondo de todo el vídeo (o por tramos con t0/dur)
+        s.sfx('swoosh', 4.0); s.sfx('thud', 7.6); s.sfx('sparkle', 13.8)   # efectos en el momento exacto
+        s.save(wav)
+    Moods: tender (sin batería), calm, playful, upbeat. Acordes: 'pop' (Am F C G), 'warm' (F C Dm G), 'hope' (C G Am F).
+    Efectos: swoosh, pop, thud, step, chime, sparkle (ganancia por defecto baja; no subir de 0,35).
+    Los métodos antiguos (pluck, bell, pad, kick, noise, whoosh) siguen existiendo, pero ya suenan suaves."""
+    SR = sa.SR
     def __init__(self, dur, seed=3):
-        self.N = int(self.SR * dur); self.out = np.zeros(self.N); self.rng = np.random.default_rng(seed)
-    def nf(self, m): return 440.0 * 2 ** ((m - 69) / 12)
-    def _t(self, d): return np.arange(int(self.SR * d)) / self.SR
-    def add(self, sig, t0, gain=1.0):
+        self.dur = dur; self.N = int(self.SR * dur); self.L = np.zeros(self.N); self.R = np.zeros(self.N); self.seed = seed
+        self.rng = np.random.default_rng(seed)
+    def nf(self, m): return sa.mf(m)
+    def add(self, sig, t0, gain=1.0, pan=0.5):
         i = int(t0 * self.SR); j = min(self.N, i + len(sig))
-        if i < self.N: self.out[i:j] += sig[:j - i] * gain
-    def pluck(self, f, d=0.35, dec=9):
-        t = self._t(d); return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * np.exp(-t * dec)
-    def bell(self, f, d=1.2):
-        t = self._t(d); return (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 4)) * np.exp(-t * 3.2)
-    def pad(self, freqs, d):
-        t = self._t(d); s = sum(np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 1.003 * t) for f in freqs)
-        return s * np.minimum(1, t / 0.5) * np.minimum(1, (d - t) / 0.5) / len(freqs)
-    def kick(self):
-        t = self._t(0.3); return np.sin(2 * np.pi * (50 + 90 * np.exp(-t * 30)) * t) * np.exp(-t * 12)
-    def noise(self, d, decay, hp=False):
-        n = self.rng.standard_normal(int(self.SR * d))
-        if hp: n = np.diff(n, prepend=0)
-        return n * np.exp(-np.arange(len(n)) / self.SR * decay)
-    def whoosh(self, d=0.4):
-        n = np.convolve(self.rng.standard_normal(int(self.SR * d)), np.ones(40) / 40, 'same'); t = np.arange(len(n)) / self.SR
-        return n * np.sin(np.pi * t / d) ** 2 * 3
+        if 0 <= i < self.N:
+            self.L[i:j] += sig[:j - i] * gain * (1 - pan) * 2 ** 0.5; self.R[i:j] += sig[:j - i] * gain * pan * 2 ** 0.5
+    def song(self, mood='calm', chords='pop', bpm=96, t0=0.0, dur=None, gain=1.0):
+        d = (self.dur - t0) if dur is None else dur
+        L, R = sa.song(d, bpm=bpm, chords=chords, mood=mood, seed=self.seed + int(t0 * 10))
+        i = int(t0 * self.SR); j = min(self.N, i + len(L))
+        self.L[i:j] += L[:j - i] * gain; self.R[i:j] += R[:j - i] * gain
+    def sfx(self, name, t, gain=0.25, **kw):
+        self.add(sa.SFX[name](**kw), t, min(gain, 0.35))
+    # compatibilidad con guiones antiguos (ahora suaves)
+    def pluck(self, f, d=0.35, dec=9): return sa.marimba(f, max(d, 0.4)) * 0.6
+    def bell(self, f, d=1.2): return sa.epiano(f, d) * 0.6
+    def pad(self, freqs, d): return sa.pad(freqs, d)
+    def kick(self): return sa.softkick()
+    def noise(self, d, decay, hp=False): return sa.lp(self.rng.standard_normal(int(self.SR * d)), 1500) * np.exp(-np.arange(int(self.SR * d)) / self.SR * decay) * 0.4
+    def whoosh(self, d=0.4): return sa.swoosh(d) * 0.6
     def chord(self, name, octave=0):
         C = {'C': [60, 64, 67], 'G': [55, 59, 62], 'Am': [57, 60, 64], 'F': [53, 57, 60], 'Dm': [50, 53, 57], 'E': [52, 56, 59], 'Em': [52, 55, 59]}
         return [m + 12 * octave for m in C[name]]
     def save(self, path, fade=0.6):
-        o = self.out.copy(); n = int(self.SR * fade); o[-n:] *= np.linspace(1, 0, n)
-        o /= np.max(np.abs(o)) * 1.1
+        L, R = sa.master(self.L.copy(), self.R.copy())
+        n = int(self.SR * fade); L[-n:] *= np.linspace(1, 0, n); R[-n:] *= np.linspace(1, 0, n)
         with wave.open(path, 'wb') as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(self.SR)
-            w.writeframes((np.stack([o, o], 1) * 32767).astype(np.int16).tobytes())
+            w.writeframes((np.stack([L, R], 1) * 32767).astype(np.int16).tobytes())
 
 # ---------------- render ----------------
 def render(frame, out, dur, wav=None, stills=None):
