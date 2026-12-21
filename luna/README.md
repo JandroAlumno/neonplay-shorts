@@ -20,6 +20,7 @@ Jandrito las sube a TikTok y YouTube.
 - Objetos y efectos: `dumbbell`, `star`, `heart`, confeti `CONF`, corazones `HEARTS`, `flash`, `vignette`.
 
 ## Reglas
+- GANCHO VISUAL EN EL PRIMER SEGUNDO (desde el 22 dic, por los datos de TikTok del 21 dic: tiran los virales con impacto inmediato tipo «OMG»): el fotograma 0 ya muestra la situación más llamativa (cara de sorpresa enorme en primer plano, algo que se cae o explota, un contraste exagerado), con zoom rápido o golpe de cámara en el segundo 0-1; nada de planos de presentación tranquilos al principio. La emoción (abuela, ternura) debe leerse clara en la cara del personaje.
 - Sin palabras ni texto en pantalla. 18-22 s, 1080x1920, 30 fps. Música y efectos solo sintetizados (sin terceros).
 - Mini-historia cotidiana con planteamiento, problema, giro y final que se siente (ternura, alivio, risa). Mucho movimiento: cámara siempre en marcha, personajes que andan, gesticulan y reaccionan.
 - Varía personajes y escenarios cada día; la abuela es recurrente; Luna, como mucho 1 de las 3.
