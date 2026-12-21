@@ -3,6 +3,14 @@
 Desde el 20 dic 2026, Claude produce **3 historias al día** con este sistema (piloto A elegido por Alejandro).
 Jandrito las sube a TikTok y YouTube.
 
+## Roles (equipo de producción, desde el 21 dic; tabla completa en neonplay/README.md del proyecto)
+Tendencias → Guionista → Voz y sonido → Animación y montaje → Miniatura → (Jandrito: publicación) → (Jandrito recoge datos, Claude los anota).
+- Tendencias: antes de escribir, lee aprendizajes.md e historial.md (datos de TikTok/YouTube) y no repitas historia ni tarea.
+- Guionista: gancho en el fotograma 0, historia completa en ~20 s, final que se siente.
+- Voz y sonido: Synth.song + sfx suaves; guarda videos/luna/<nombre>_guion.txt con el guion escena a escena y sus tiempos.
+- Animación y montaje: hoja de 12 fotogramas + una pasada «más visual».
+- Miniatura: `portada(frame, t, 'videos/luna/<nombre>_portada.jpg')` con el fotograma más llamativo (cara grande, acción en el punto álgido); anota el segundo en historial.md.
+
 ## Cómo se hace una historia
 1. Copia `abuela_gym.py` (ejemplo completo) a `historias/AAAA-MM-DD-HHMM-tema.py`. Usa `from lib2d import *`.
 2. Escribe `frame(ctx, t)`: por planos (`if t < ...`), cada uno con `ctx.save(); camera(ctx, z, cx)`, un escenario,

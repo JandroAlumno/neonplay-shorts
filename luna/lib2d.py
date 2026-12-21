@@ -514,3 +514,9 @@ def contact_sheet(frame, dur, out, n=12, cols=4):
         sc.set_source_rgb(1, 1, 0); sc.set_font_size(26); sc.move_to((i % cols) * tw + 8, (i // cols) * th + 30); sc.show_text(f"{t:.1f}s")
     sheet.write_to_png(out + '.png')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.png', out], check=True); os.remove(out + '.png')
+
+def portada(frame, t, out):
+    """Rol miniatura/portada: guarda el fotograma del segundo t como JPG (out = videos/luna/<nombre>_portada.jpg)."""
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
+    ctx.set_source_rgb(0, 0, 0); ctx.paint(); frame(ctx, t); surf.write_to_png(out + '.png')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.png', '-q:v', '3', out], check=True); os.remove(out + '.png')
