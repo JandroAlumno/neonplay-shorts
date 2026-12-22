@@ -1,0 +1,18 @@
+GUION · 23 dic 2026 · TikTok 12:00 / YouTube 11:00 · EMOCIONAL · sin palabras ni texto · 20 s · 1080x1920
+Código: luna/historias/2026-12-23-1200-videollamada-abuela.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano (videollamada/pantalla congelada, modelo wifi 132 vistas). Final en bucle: mismo encuadre del fotograma 0, resuelto.
+Personajes: abuela y nieta · Escenario: salón (living)
+
+ESCENAS
+0,0-3,4 s  GANCHO. Cara enorme de la abuela (zoom 2,5-3,0 con golpe de cámara) en mitad del problema: sujeta la tablet con la cara de la nieta congelada (rayas de fallo, ruedita cargando), sudor, cara de susto, icono de wifi tachado parpadeando. Tiembla.
+3,4-8,4 s  Busca la señal: anda por el salón, levanta la tablet hacia la ventana, se pone de puntillas, la agita; wifi rojo siempre en pantalla. Cámara siguiéndola.
+8,4-12,0 s Se rinde: baja la tablet, cara triste con lágrima. Suena el timbre (ondas amarillas): levanta la cabeza, cara de sorpresa, mira a la puerta.
+12,0-15,4 s Entra la nieta corriendo; la abuela suelta la tablet (cae al suelo), abre los brazos y la coge en brazos; corazones.
+15,4-20,0 s Final (bucle): mismo encuadre que el fotograma 0. La abuela, feliz y con lágrimas, sostiene la tablet ya con corazón y wifi verde; la nieta en brazos mejilla con mejilla; corazones suben.
+Cortes con destello: 3,4 · 8,4 · 12,0 · 15,4 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 104 bpm (0-8,4) · tender warm 76 bpm (8,4-12,0) · tender hope 88 bpm (12,0-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 1,6 · swoosh 3,4 · step 4,4 y 5,0 · chime 10,7 (timbre) · pop 13,3 · thud 13,5 (tablet al suelo) · sparkle 14,2 · chime 16,8.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,6 (videos/luna/2026-12-23-1200-videollamada-abuela_portada.jpg).

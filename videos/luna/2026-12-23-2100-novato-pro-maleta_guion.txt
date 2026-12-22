@@ -1,0 +1,20 @@
+GUION · 23 dic 2026 · TikTok 21:00 / YouTube 20:00 · NOVATO vs PRO · únicas palabras en pantalla: NOVATO y PRO · 20 s · 1080x1920
+Código: luna/historias/2026-12-23-2100-novato-pro-maleta.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano (la maleta que no cierra) con el novato ya en apuros en el fotograma 0. Final en bucle: último plano = encuadre inicial del novato con la maleta, ahora cerrada.
+Tarea común: hacer la maleta · Escenario: salón (living) · Personajes: hombre (NOVATO) y mujer (PRO)
+
+ESCENAS (pantalla partida 0-15 s)
+NOVATO 0-5 s  Cara enorme (zoom con golpe de cámara), sudor, empuja la tapa de la maleta rebosante de ropa; salen camisetas disparadas.
+NOVATO 5-10 s Se sube encima y salta; la maleta revienta y la ropa vuela (8,2 s).
+NOVATO 10-15 s Derrotado entre la ropa, llora.
+PRO 0-5 s     Coge rollos de ropa del montón y los coloca ordenados en la maleta (un rollo por segundo).
+PRO 5-7 s     Cierra la tapa sin esfuerzo con un dedo; destellos; pulgar arriba.
+PRO 7-15 s    Pasea con la maleta cerrada, sonriente, esperando al novato.
+FINAL 15-20 s (plano único, destello en 15,0) La pro entra, enrolla una camiseta como truco; el novato se levanta y la copia, los rollos entran ordenados, la maleta cierra fácil (18,6 s), confeti y pulgar arriba. Último plano: encuadre del fotograma 0, ahora resuelto.
+Cortes con destello: 5,0 · 10,0 · 15,0 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 112 bpm (0-10) · calm warm 84 bpm (10-15) · upbeat hope 108 bpm (15-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 1,0 · pop 3,1 · swoosh 5,0 · chime 6,3 y sparkle 6,4 (cierra la pro) · thud 8,2 y pop 8,25 (revienta) · pop 17,2 · chime 18,6 · sparkle 18,7.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,0 (videos/luna/2026-12-23-2100-novato-pro-maleta_portada.jpg).

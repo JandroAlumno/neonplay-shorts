@@ -1,0 +1,18 @@
+GUION · 23 dic 2026 · TikTok 18:00 / YouTube 14:00 · EMOCIONAL · sin palabras ni texto · 20 s · 1080x1920
+Código: luna/historias/2026-12-23-1800-cena-quemada-pareja.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano (se quema la cena). Final en bucle: mismo encuadre del fotograma 0, resuelto (sin humo, vela en la sartén).
+Personajes: pareja (hombre y mujer) · Escenario: salón-comedor (living + mesa de aniversario con vela)
+
+ESCENAS
+0,0-3,4 s  GANCHO. Cara enorme del hombre (zoom 2,5-3,0) con hollín y sudor, sartén en llamas en las manos, humo negro subiendo; mesa con platos al fondo.
+3,4-8,4 s  Pánico: abanica el humo con una mano, la sartén deja de arder y la deja en el suelo; ve la mesa de aniversario (vela, platos); se le cae una lágrima.
+8,4-12,2 s Entra ella con una caja de pizza; él la mira con cara de sorpresa y alivio; corazones.
+12,2-15,6 s Ella le limpia el hollín de la cara y le da un beso en la mejilla; ríen; corazones suben; la pizza en la mesa.
+15,6-20,0 s Final (bucle): mismo encuadre que el fotograma 0. Sin humo ni llamas: la sartén lleva una vela encendida; él feliz con hollín; ella pegada a su mejilla; corazones.
+Cortes con destello: 3,4 · 8,4 · 12,2 · 15,6 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 112 bpm (0-8,4) · calm warm 80 bpm (8,4-12,2) · tender hope 88 bpm (12,2-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 0,9 · swoosh 3,4 · step 4,2 y 4,8 · chime 9,8 · pop 10,5 · sparkle 14,1 · pop 14,6 · chime 16,8.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,6 (videos/luna/2026-12-23-1800-cena-quemada-pareja_portada.jpg).
