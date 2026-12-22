@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Seis juegos gratis?
+    SUB: ¿6 juegos gratis?
+    TARJETA: (2.1, 'GRATIS', [('¿6 JUEGOS', 170, (255, 255, 255)), ('GRATIS?', 230, (160, 255, 120))], 'Prime Gaming, diciembre 2026')
+02. VOZ: Con Prime Gaming.
+    SUB: Con Prime Gaming.
+    TARJETA: (2.1, 'PRIME', [('PRIME', 210, (70, 230, 255)), ('GAMING', 190, (255, 255, 255))], 'juegos de PC para reclamar')
+03. VOZ: Tuyos para siempre.
+    SUB: Tuyos para siempre.
+    TARJETA: (2.1, 'SIEMPRE', [('TUYOS PARA', 140, (255, 255, 255)), ('SIEMPRE', 190, (255, 225, 80))], 'se quedan aunque canceles Prime')
+04. VOZ: Dos, desde el tres.
+    SUB: Dos, desde el 3.
+    TARJETA: (2.1, 'DESDE EL 3', [('DOS DESDE', 140, (255, 255, 255)), ('EL 3 DIC', 190, (255, 79, 163))], 'Bloodshed y Warhammer 40,000: Space Marine')
+05. VOZ: Uno nuevo cada semana.
+    SUB: Uno nuevo cada semana.
+    TARJETA: (2.1, 'CADA SEMANA', [('UNO NUEVO', 150, (255, 255, 255)), ('POR SEMANA', 150, (70, 230, 255))], '10 dic ABRISS · 17 dic The Coma 2B')
+06. VOZ: Hoy, uno nuevo.
+    SUB: Hoy, uno nuevo.
+    TARJETA: (2.1, 'HOY', [('HOY', 240, (255, 225, 80)), ('22 DIC', 200, (255, 255, 255))], 'Unrailed!')
+07. VOZ: El último, el veintinueve.
+    SUB: El último, el 29.
+    TARJETA: (2.1, 'EL ÚLTIMO', [('EL 29 DIC', 170, (255, 160, 60))], 'Construction Simulator 3, en GOG')
+08. VOZ: Solo para ordenador.
+    SUB: Solo para ordenador.
+    TARJETA: (2.1, 'PC', [('SOLO PARA', 140, (255, 255, 255)), ('PC', 280, (70, 230, 255))], 'descarga en ordenador')
+09. VOZ: Necesitas Prime.
+    SUB: Necesitas Prime.
+    TARJETA: (2.1, 'REQUISITO', [('NECESITAS', 140, (255, 255, 255)), ('PRIME', 240, (255, 79, 163))], 'suscripción de Amazon Prime activa')
+10. VOZ: Reclámalos ya.
+    SUB: Reclámalos ya.
+    TARJETA: (2.1, 'YA', [('RECLÁMALOS', 150, (160, 255, 120)), ('YA', 250, (255, 255, 255))], 'no los dejes pasar')
+11. VOZ: Sí, seis gratis.
+    SUB: Sí, 6 gratis.
+    TARJETA: (2.1, 'RESPUESTA', [('SÍ: 6', 200, (160, 255, 120)), ('GRATIS', 200, (255, 255, 255))], 'con Prime Gaming')
+12. VOZ: ¿Cuál jugarás primero?
+    SUB: ¿Cuál jugarás primero?
+    TARJETA: (2.1, 'TE LEO', [('¿CUÁL', 170, (255, 255, 255)), ('JUGARÁS?', 160, (255, 225, 80))], 'dilo en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

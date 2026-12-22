@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Casi cuatro mil millones?
+    SUB: ¿Casi 4.000 M$?
+    TARJETA: (2.1, 'DEBATE', [('¿3.790 M$', 180, (160, 255, 120)), ('O 19 M?', 220, (255, 225, 80))], 'dinero o jugadores')
+02. VOZ: Ge Te A seis, un día.
+    SUB: GTA 6, un día.
+    TARJETA: (2.1, 'GTA 6', [('3.790 M$', 200, (160, 255, 120))], 'su primer día, según Take-Two')
+03. VOZ: Dinero.
+    SUB: Dinero.
+    TARJETA: (2.1, 'DINERO', [('CASI', 160, (255, 255, 255)), ('4.000 M$', 190, (160, 255, 120))], 'en un solo día')
+04. VOZ: Fortnite, diecinueve.
+    SUB: Fortnite, 19 M.
+    TARJETA: (2.1, 'FORTNITE', [('19 M', 260, (255, 79, 163))], 'jugadores en el concierto, según Epic')
+05. VOZ: En un concierto.
+    SUB: En un concierto.
+    TARJETA: (2.1, 'CONCIERTO', [('EN UN', 150, (255, 255, 255)), ('CONCIERTO', 170, (70, 230, 255))], 'Out of Time, 5 de diciembre')
+06. VOZ: Roblox: catorce millones.
+    SUB: Roblox: 14 millones.
+    TARJETA: (2.1, 'ROBLOX', [('14 M', 260, (255, 160, 60))], 'a la vez en Steal An Egg')
+07. VOZ: A la vez.
+    SUB: A la vez.
+    TARJETA: (2.1, 'A LA VEZ', [('A LA', 150, (255, 255, 255)), ('VEZ', 260, (255, 225, 80))], 'récord de Roblox en 2026')
+08. VOZ: Tres récords distintos.
+    SUB: Tres récords distintos.
+    TARJETA: (2.1, 'TRES', [('TRES', 200, (255, 255, 255)), ('RÉCORDS', 190, (255, 79, 163))], 'distintos, no iguales')
+09. VOZ: Dinero o jugadores.
+    SUB: Dinero o jugadores.
+    TARJETA: (2.1, 'AVISO', [('DINERO O', 150, (255, 255, 255)), ('JUGADORES', 170, (70, 230, 255))], 'no se miden igual')
+10. VOZ: Ordénalos del uno al tres.
+    SUB: Ordénalos del 1 al 3.
+    TARJETA: (2.1, 'ORDENA', [('ORDÉNALOS', 150, (160, 255, 120)), ('DEL 1 AL 3', 150, (255, 255, 255))], 'tu ranking')
+11. VOZ: ¿Cuál va primero?
+    SUB: ¿Cuál va primero?
+    TARJETA: (2.1, 'RESPUESTA', [('¿CUÁL', 170, (255, 255, 255)), ('VA 1.º?', 190, (255, 225, 80))], 'GTA 6, Fortnite o Roblox')
+12. VOZ: Dilo en comentarios.
+    SUB: Dilo en comentarios.
+    TARJETA: (2.1, 'TE LEO', [('COMENTA', 190, (255, 255, 255)), ('TU TOP 3', 160, (160, 255, 120))], 'en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

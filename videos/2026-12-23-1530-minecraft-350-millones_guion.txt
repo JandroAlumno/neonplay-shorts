@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Trescientos cincuenta?
+    SUB: ¿350 millones?
+    TARJETA: (2.1, 'MINECRAFT', [('¿350', 230, (255, 225, 80)), ('MILLONES?', 170, (255, 255, 255))], 'de copias vendidas')
+02. VOZ: Millones de copias.
+    SUB: Millones de copias.
+    TARJETA: (2.1, 'COPIAS', [('MILLONES', 170, (70, 230, 255)), ('DE COPIAS', 150, (255, 255, 255))], 'más de 350, según Guinness')
+03. VOZ: Récord Guinness.
+    SUB: Récord Guinness.
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 200, (160, 255, 120)), ('GUINNESS', 170, (255, 255, 255))], 'confirmado por Mojang')
+04. VOZ: El más vendido.
+    SUB: El más vendido.
+    TARJETA: (2.1, 'VENTAS', [('EL MÁS', 150, (255, 255, 255)), ('VENDIDO', 200, (255, 79, 163))], 'videojuego de la historia')
+05. VOZ: De la historia.
+    SUB: De la historia.
+    TARJETA: (2.1, 'HISTORIA', [('DE LA', 150, (255, 255, 255)), ('HISTORIA', 200, (70, 230, 255))], 'según Guinness World Records')
+06. VOZ: Trescientos mil
+    SUB: 300.000
+    TARJETA: (2.1, 'NUEVOS', [('300.000', 230, (255, 160, 60))], 'jugadores nuevos')
+07. VOZ: nuevos cada día.
+    SUB: nuevos cada día.
+    TARJETA: (2.1, 'CADA DÍA', [('CADA', 150, (255, 255, 255)), ('DÍA', 260, (255, 225, 80))], 'según la jefa de Xbox, Asha Sharma')
+08. VOZ: Y sigue creciendo.
+    SUB: Y sigue creciendo.
+    TARJETA: (2.1, 'SIGUE', [('SIGUE', 180, (255, 255, 255)), ('CRECIENDO', 160, (160, 255, 120))], 'sin parar')
+09. VOZ: ¿Lo jugaste?
+    SUB: ¿Lo jugaste?
+    TARJETA: (2.1, 'TÚ', [('¿LO', 200, (255, 255, 255)), ('JUGASTE?', 190, (255, 79, 163))], 'millones de mundos')
+10. VOZ: ¿Tu primer mundo?
+    SUB: ¿Tu primer mundo?
+    TARJETA: (2.1, 'TU MUNDO', [('¿TU PRIMER', 150, (255, 255, 255)), ('MUNDO?', 200, (70, 230, 255))], 'cuéntalo')
+11. VOZ: Sí: trescientos cincuenta.
+    SUB: Sí: 350 millones.
+    TARJETA: (2.1, 'RESPUESTA', [('SÍ: MÁS DE', 140, (255, 255, 255)), ('350 M', 230, (255, 225, 80))], 'copias de Minecraft')
+12. VOZ: Dilo en comentarios.
+    SUB: Dilo en comentarios.
+    TARJETA: (2.1, 'TE LEO', [('COMENTA', 190, (255, 255, 255)), ('TU MUNDO', 170, (160, 255, 120))], 'en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Diez veces más?
+    SUB: ¿10 veces más?
+    TARJETA: (2.1, 'COMPARA', [('¿10 VECES', 170, (255, 255, 255)), ('MÁS?', 230, (255, 225, 80))], 'animaciones de NPC en GTA 6')
+02. VOZ: Seiscientas mil animaciones.
+    SUB: 600.000 animaciones.
+    TARJETA: (2.1, 'GTA 6', [('600.000', 230, (70, 230, 255)), ('ANIMACIONES', 120, (255, 255, 255))], 'de NPC, según Rockstar')
+03. VOZ: Para los personajes.
+    SUB: Para los personajes.
+    TARJETA: (2.1, 'NPC', [('PARA LOS', 140, (255, 255, 255)), ('PERSONAJES', 150, (70, 230, 255))], 'entrevista al New York Times')
+04. VOZ: Ge Te A cinco.
+    SUB: GTA 5.
+    TARJETA: (2.1, 'ANTES', [('GTA 5', 260, (255, 79, 163))], 'el juego anterior de la saga')
+05. VOZ: Cincuenta y cinco mil.
+    SUB: 55.000.
+    TARJETA: (2.1, 'GTA 5', [('55.000', 250, (255, 79, 163))], 'animaciones de NPC')
+06. VOZ: Y el del Oeste,
+    SUB: Y Red Dead 2,
+    TARJETA: (2.1, 'EL OESTE', [('RED DEAD', 150, (255, 255, 255)), ('2', 260, (255, 160, 60))], 'Red Dead Redemption 2')
+07. VOZ: trescientas mil.
+    SUB: 300.000.
+    TARJETA: (2.1, 'RDR2', [('300.000', 230, (255, 160, 60))], 'animaciones de NPC')
+08. VOZ: Doble que el Oeste.
+    SUB: Doble que Red Dead.
+    TARJETA: (2.1, 'EL DOBLE', [('EL DOBLE', 190, (160, 255, 120)), ('QUE RDR2', 150, (255, 255, 255))], '600.000 frente a 300.000')
+09. VOZ: Un equipo entero.
+    SUB: Un equipo entero.
+    TARJETA: (2.1, 'EQUIPO', [('UN EQUIPO', 150, (255, 255, 255)), ('ENTERO', 200, (70, 230, 255))], 'en Los Ángeles, solo para NPC')
+10. VOZ: Cada uno, a mano.
+    SUB: Cada uno, a mano.
+    TARJETA: (2.1, 'A MANO', [('CADA UNO', 150, (255, 255, 255)), ('A MANO', 200, (255, 225, 80))], 'según Aaron Garbut, de Rockstar')
+11. VOZ: Sí: diez veces más.
+    SUB: Sí: 10 veces más.
+    TARJETA: (2.1, 'RESPUESTA', [('SÍ: MÁS DE', 140, (255, 255, 255)), ('10 VECES', 180, (255, 225, 80))], '600.000 entre 55.000')
+12. VOZ: ¿Tanto detalle?
+    SUB: ¿Tanto detalle?
+    TARJETA: (2.1, 'TE LEO', [('¿TANTO', 170, (255, 255, 255)), ('DETALLE?', 170, (160, 255, 120))], 'dilo en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

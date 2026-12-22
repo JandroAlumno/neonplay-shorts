@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Treinta y tres mil?
+    SUB: ¿33.000?
+    TARJETA: (2.1, 'GTA 6', [('¿33.000', 230, (255, 225, 80)), ('PERSONAJES?', 140, (255, 255, 255))], 'únicos en GTA 6')
+02. VOZ: Personajes únicos.
+    SUB: Personajes únicos.
+    TARJETA: (2.1, 'ÚNICOS', [('PERSONAJES', 150, (70, 230, 255)), ('ÚNICOS', 220, (255, 255, 255))], 'distintos entre sí')
+03. VOZ: En Ge Te A seis.
+    SUB: En GTA 6.
+    TARJETA: (2.1, 'GTA 6', [('EN GTA 6', 200, (255, 79, 163))], 'el mundo de Leonida')
+04. VOZ: Lo dice Rockstar.
+    SUB: Lo dice Rockstar.
+    TARJETA: (2.1, 'ROCKSTAR', [('LO DICE', 160, (255, 255, 255)), ('ROCKSTAR', 190, (160, 255, 120))], 'Rob Nelson, al Washington Post')
+05. VOZ: Incluso más.
+    SUB: Incluso más.
+    TARJETA: (2.1, 'MÁS', [('Y MÁS', 210, (255, 225, 80)), ('DE 33.000', 170, (255, 255, 255))], '«más de 33.000», dijo')
+06. VOZ: Ninguno de fondo.
+    SUB: Ninguno de fondo.
+    TARJETA: (2.1, 'SIN FONDO', [('NINGUNO', 170, (255, 255, 255)), ('DE FONDO', 170, (70, 230, 255))], '«no hay personajes de fondo»')
+07. VOZ: Interactúan contigo.
+    SUB: Interactúan contigo.
+    TARJETA: (2.1, 'INTERACTÚAN', [('INTERACTÚAN', 130, (255, 160, 60)), ('CONTIGO', 190, (255, 255, 255))], 'por su cuenta, según Nelson')
+08. VOZ: Seiscientas mil animaciones.
+    SUB: 600.000 animaciones.
+    TARJETA: (2.1, 'ANIMACIONES', [('600.000', 230, (70, 230, 255)), ('ANIMACIONES', 120, (255, 255, 255))], 'de NPC, según Rockstar')
+09. VOZ: Rockstar no dice cómo.
+    SUB: Rockstar no dice cómo.
+    TARJETA: (2.1, 'AVISO', [('SIN', 200, (255, 255, 255)), ('EXPLICAR', 190, (255, 79, 163))], 'Rockstar no dice cómo cuenta cada «único»')
+10. VOZ: ¿Los notarías todos?
+    SUB: ¿Los notarías todos?
+    TARJETA: (2.1, 'TÚ', [('¿LOS', 200, (255, 255, 255)), ('NOTARÍAS?', 170, (160, 255, 120))], '¿todos distintos?')
+11. VOZ: Sí: treinta y tres mil.
+    SUB: Sí: 33.000.
+    TARJETA: (2.1, 'RESPUESTA', [('SÍ: MÁS DE', 140, (255, 255, 255)), ('33.000', 220, (255, 225, 80))], 'personajes únicos, dice Rockstar')
+12. VOZ: Dilo en comentarios.
+    SUB: Dilo en comentarios.
+    TARJETA: (2.1, 'TE LEO', [('COMENTA', 190, (255, 255, 255)), ('TU TEORÍA', 150, (160, 255, 120))], 'en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
