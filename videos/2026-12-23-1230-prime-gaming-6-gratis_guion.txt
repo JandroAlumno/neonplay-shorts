@@ -15,9 +15,9 @@ GUION (voz leída / subtítulo en pantalla / tarjeta)
 05. VOZ: Uno nuevo cada semana.
     SUB: Uno nuevo cada semana.
     TARJETA: (2.1, 'CADA SEMANA', [('UNO NUEVO', 150, (255, 255, 255)), ('POR SEMANA', 150, (70, 230, 255))], '10 dic ABRISS · 17 dic The Coma 2B')
-06. VOZ: Hoy, uno nuevo.
-    SUB: Hoy, uno nuevo.
-    TARJETA: (2.1, 'HOY', [('HOY', 240, (255, 225, 80)), ('22 DIC', 200, (255, 255, 255))], 'Unrailed!')
+06. VOZ: El veintidós, otro.
+    SUB: El veintidós, otro.
+    TARJETA: (2.1, 'HOY', [('EL 22', 230, (255, 225, 80)), ('DE DIC', 200, (255, 255, 255))], 'Unrailed!')
 07. VOZ: El último, el veintinueve.
     SUB: El último, el 29.
     TARJETA: (2.1, 'EL ÚLTIMO', [('EL 29 DIC', 170, (255, 160, 60))], 'Construction Simulator 3, en GOG')

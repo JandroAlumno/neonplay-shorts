@@ -15,7 +15,7 @@ SCENES = [
     (2.1, 'SIEMPRE', [('TUYOS PARA', 140, WHITE), ('SIEMPRE', 190, YEL)], 'se quedan aunque canceles Prime'),
     (2.1, 'DESDE EL 3', [('DOS DESDE', 140, WHITE), ('EL 3 DIC', 190, PINK)], 'Bloodshed y Warhammer 40,000: Space Marine'),
     (2.1, 'CADA SEMANA', [('UNO NUEVO', 150, WHITE), ('POR SEMANA', 150, CYAN)], '10 dic ABRISS · 17 dic The Coma 2B'),
-    (2.1, 'HOY', [('HOY', 240, YEL), ('22 DIC', 200, WHITE)], 'Unrailed!'),
+    (2.1, 'HOY', [('EL 22', 230, YEL), ('DE DIC', 200, WHITE)], 'Unrailed!'),
     (2.1, 'EL ÚLTIMO', [('EL 29 DIC', 170, ORANGE)], 'Construction Simulator 3, en GOG'),
     (2.1, 'PC', [('SOLO PARA', 140, WHITE), ('PC', 280, CYAN)], 'descarga en ordenador'),
     (2.1, 'REQUISITO', [('NECESITAS', 140, WHITE), ('PRIME', 240, PINK)], 'suscripción de Amazon Prime activa'),
@@ -23,5 +23,5 @@ SCENES = [
     (2.1, 'RESPUESTA', [('SÍ: 6', 200, LIME), ('GRATIS', 200, WHITE)], 'con Prime Gaming'),
     (2.1, 'TE LEO', [('¿CUÁL', 170, WHITE), ('JUGARÁS?', 160, YEL)], 'dilo en los comentarios'),
 ]
-VOICE = ['¿Seis juegos gratis?', 'Con Prime Gaming.', 'Tuyos para siempre.', 'Dos, desde el tres.', 'Uno nuevo cada semana.', 'Hoy, uno nuevo.', 'El último, el veintinueve.', 'Solo para ordenador.', 'Necesitas Prime.', 'Reclámalos ya.', 'Sí, seis gratis.', '¿Cuál jugarás primero?', '¡Sígueme!']
-SUBS = ['¿6 juegos gratis?', 'Con Prime Gaming.', 'Tuyos para siempre.', 'Dos, desde el 3.', 'Uno nuevo cada semana.', 'Hoy, uno nuevo.', 'El último, el 29.', 'Solo para ordenador.', 'Necesitas Prime.', 'Reclámalos ya.', 'Sí, 6 gratis.', '¿Cuál jugarás primero?', '¡Sígueme!']
+VOICE = ['¿Seis juegos gratis?', 'Con Prime Gaming.', 'Tuyos para siempre.', 'Dos, desde el tres.', 'Uno nuevo cada semana.', 'El veintidós, otro.', 'El último, el veintinueve.', 'Solo para ordenador.', 'Necesitas Prime.', 'Reclámalos ya.', 'Sí, seis gratis.', '¿Cuál jugarás primero?', '¡Sígueme!']
+SUBS = ['¿6 juegos gratis?', 'Con Prime Gaming.', 'Tuyos para siempre.', 'Dos, desde el 3.', 'Uno nuevo cada semana.', 'El veintidós, otro.', 'El último, el 29.', 'Solo para ordenador.', 'Necesitas Prime.', 'Reclámalos ya.', 'Sí, 6 gratis.', '¿Cuál jugarás primero?', '¡Sígueme!']
