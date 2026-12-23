@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Catorce premios?
+    SUB: ¿14 premios?
+    TARJETA: (2.1, '¿14', [('¿14', 260, (255, 225, 80)), ('PREMIOS?', 170, (255, 255, 255))], 'hasta el 2 de enero')
+02. VOZ: Premios de Steam.
+    SUB: Premios de Steam.
+    TARJETA: (2.1, 'PREMIOS', [('PREMIOS', 190, (70, 230, 255)), ('DE STEAM', 170, (255, 255, 255))], 'Steam Awards 2026')
+03. VOZ: Votación abierta.
+    SUB: Votación abierta.
+    TARJETA: (2.1, 'VOTACIÓN', [('VOTACIÓN', 150, (255, 255, 255)), ('ABIERTA', 170, (160, 255, 120))], 'vota tu favorito')
+04. VOZ: Cierra el dos de enero.
+    SUB: Cierra el 2 de enero.
+    TARJETA: (2.1, 'HASTA EL', [('HASTA EL', 150, (255, 255, 255)), ('2 DE ENE', 200, (255, 79, 163))], 'cierra el 2 de enero de 2027')
+05. VOZ: A las diecinueve horas.
+    SUB: A las 19:00 (península).
+    TARJETA: (2.1, '19:00', [('19:00', 240, (255, 225, 80)), ('PENÍNSULA', 130, (255, 255, 255))], '10:00 en Seattle, 19:00 en la península')
+06. VOZ: Cinco juegos del año.
+    SUB: Cinco juegos del año.
+    TARJETA: (2.1, '5 JUEGOS', [('5 JUEGOS', 160, (255, 255, 255)), ('DEL AÑO', 170, (70, 230, 255))], 'finalistas al Juego del Año')
+07. VOZ: Terror, coches y espías.
+    SUB: Forza, RE Requiem, 007…
+    TARJETA: (2.1, 'FORZA 6', [('FORZA 6', 170, (255, 160, 60)), ('RE REQUIEM', 120, (255, 255, 255))], 'Forza, RE Requiem, 007, Crimson Desert, Phantom Blade')
+08. VOZ: Y un salón de la fama.
+    SUB: Y un Hall of Fame.
+    TARJETA: (2.1, 'SALÓN', [('SALÓN', 200, (255, 255, 255)), ('DE LA FAMA', 140, (255, 225, 80))], 'el mejor de los últimos 10 años')
+09. VOZ: Con Ge Te A cinco.
+    SUB: Con GTA 5 y RDR2.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5', 230, (255, 79, 163)), ('Y RDR2', 170, (255, 255, 255))], 'entre los 5 finalistas')
+10. VOZ: ¿Cuál votarías?
+    SUB: ¿Cuál votarías?
+    TARJETA: (2.1, '¿CUÁL', [('¿CUÁL', 200, (255, 255, 255)), ('VOTAS?', 190, (160, 255, 120))], '¿qué juego se lo merece?')
+11. VOZ: Catorce, hasta el dos.
+    SUB: 14 premios, hasta el 2.
+    TARJETA: (2.1, '14 PREMIOS', [('14 PREMIOS', 150, (255, 225, 80)), ('HASTA EL 2', 150, (255, 255, 255))], 'sí: hasta el 2 de enero')
+12. VOZ: Dime tu favorito.
+    SUB: Dime tu favorito.
+    TARJETA: (2.1, 'COMENTA', [('COMENTA', 190, (255, 255, 255)), ('TU VOTO', 180, (160, 255, 120))], 'en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

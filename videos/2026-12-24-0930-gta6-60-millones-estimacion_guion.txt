@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Sesenta millones?
+    SUB: ¿60 millones?
+    TARJETA: (2.1, '¿60', [('¿60', 260, (255, 225, 80)), ('MILLONES?', 150, (255, 255, 255))], 'de copias de GTA 6')
+02. VOZ: Copias vendidas.
+    SUB: Copias vendidas.
+    TARJETA: (2.1, 'COPIAS', [('COPIAS', 200, (70, 230, 255)), ('VENDIDAS', 150, (255, 255, 255))], 'según analistas')
+03. VOZ: Según analistas.
+    SUB: Según analistas.
+    TARJETA: (2.1, 'ES UNA', [('ES UNA', 170, (255, 255, 255)), ('ESTIMACIÓN', 130, (255, 79, 163))], 'de GameDiscoverCo')
+04. VOZ: Casi sesenta millones.
+    SUB: Casi 60 millones.
+    TARJETA: (2.1, 'CASI', [('CASI', 200, (255, 255, 255)), ('60 M', 230, (255, 225, 80))], '58,5 millones, calculan')
+05. VOZ: Cinco mil millones.
+    SUB: 5.000 millones de dólares.
+    TARJETA: (2.1, '5.000 M$', [('5.000 M$', 200, (70, 230, 255)), ('INGRESADOS', 120, (255, 255, 255))], 'unos 5.000 millones de dólares')
+06. VOZ: A finales de noviembre.
+    SUB: A finales de noviembre.
+    TARJETA: (2.1, 'HASTA', [('HASTA', 170, (255, 255, 255)), ('FIN DE NOV', 150, (255, 160, 60))], 'cálculo a finales de noviembre')
+07. VOZ: Nadie lo confirma.
+    SUB: Nadie lo confirma.
+    TARJETA: (2.1, 'NO ES', [('NO ES', 190, (255, 255, 255)), ('OFICIAL', 190, (255, 79, 163))], 'Rockstar y Take-Two no lo confirman')
+08. VOZ: Más de treinta y dos.
+    SUB: Oficial: 32,5 millones.
+    TARJETA: (2.1, 'OFICIAL:', [('OFICIAL:', 170, (255, 255, 255)), ('32,5 M', 230, (160, 255, 120))], 'antes del estreno, según Take-Two')
+09. VOZ: Antes de salir.
+    SUB: Antes de salir.
+    TARJETA: (2.1, 'ANTES DE', [('ANTES DE', 150, (255, 255, 255)), ('SALIR', 210, (70, 230, 255))], 'dato de Take-Two, 20 de noviembre')
+10. VOZ: ¿Serán sesenta millones?
+    SUB: ¿Serán 60 millones?
+    TARJETA: (2.1, '¿SERÁN', [('¿SERÁN', 190, (255, 255, 255)), ('60 M?', 230, (255, 225, 80))], '¿se acercará la cifra real?')
+11. VOZ: Casi, dicen analistas.
+    SUB: Casi, dicen los analistas.
+    TARJETA: (2.1, 'CASI,', [('CASI,', 200, (255, 255, 255)), ('DICEN', 190, (70, 230, 255))], 'los analistas, sin confirmar')
+12. VOZ: Dime si lo tienes.
+    SUB: Dime si lo tienes.
+    TARJETA: (2.1, '¿LO', [('¿LO', 200, (255, 255, 255)), ('TIENES?', 190, (160, 255, 120))], 'cuéntalo en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

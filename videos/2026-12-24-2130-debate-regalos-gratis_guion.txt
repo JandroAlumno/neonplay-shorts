@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Catorce, seis o uno?
+    SUB: ¿14, 6 o 1?
+    TARJETA: (2.1, '¿14, 6', [('¿14, 6', 230, (255, 225, 80)), ('O 1?', 230, (255, 255, 255))], 'regalos gratis: ¿cuál eliges?')
+02. VOZ: Tres regalos gratis.
+    SUB: Tres regalos gratis.
+    TARJETA: (2.1, 'REGALOS', [('REGALOS', 200, (70, 230, 255)), ('GRATIS', 200, (255, 255, 255))], 'tres opciones')
+03. VOZ: Fortnite: catorce regalos.
+    SUB: Fortnite: 14 regalos.
+    TARJETA: (2.1, 'FORTNITE', [('FORTNITE', 170, (255, 79, 163)), ('14 REGALOS', 150, (255, 255, 255))], 'Winterfest: 14 regalos')
+04. VOZ: Hasta el ocho de enero.
+    SUB: Hasta el 8 de enero.
+    TARJETA: (2.1, 'HASTA EL', [('HASTA EL', 150, (255, 255, 255)), ('8 DE ENE', 200, (255, 225, 80))], 'uno al día, hasta el 8 de enero')
+05. VOZ: Prime: seis juegos de PC.
+    SUB: Prime: 6 juegos de PC.
+    TARJETA: (2.1, 'PRIME', [('PRIME', 200, (70, 230, 255)), ('6 JUEGOS', 160, (255, 255, 255))], 'Prime Gaming, juegos de PC')
+06. VOZ: Tuyos para siempre.
+    SUB: Tuyos para siempre.
+    TARJETA: (2.1, 'TUYOS', [('TUYOS', 200, (255, 255, 255)), ('PARA SIEMPRE', 110, (160, 255, 120))], 'si los reclamas')
+07. VOZ: Epic: uno cada día.
+    SUB: Epic: uno cada día.
+    TARJETA: (2.1, 'EPIC', [('EPIC', 220, (255, 160, 60)), ('1 AL DÍA', 170, (255, 255, 255))], 'un juego cada día')
+08. VOZ: Dura veinticuatro horas.
+    SUB: Dura 24 horas.
+    TARJETA: (2.1, 'SOLO', [('SOLO', 200, (255, 255, 255)), ('24 HORAS', 160, (255, 79, 163))], 'cada juego dura 24 horas')
+09. VOZ: Hasta el siete de enero.
+    SUB: Hasta el 7 de enero.
+    TARJETA: (2.1, 'HASTA EL', [('HASTA EL', 150, (255, 255, 255)), ('7 DE ENE', 200, (255, 225, 80))], 'las rebajas de Epic acaban el 7 de enero')
+10. VOZ: ¿Cuál eliges?
+    SUB: ¿Cuál eliges?
+    TARJETA: (2.1, '¿CUÁL', [('¿CUÁL', 200, (255, 255, 255)), ('ELIGES?', 190, (160, 255, 120))], '¿14, 6 o 1?')
+11. VOZ: Catorce, seis o uno.
+    SUB: 14, 6 o 1.
+    TARJETA: (2.1, '14, 6', [('14, 6', 210, (255, 225, 80)), ('O 1', 210, (255, 255, 255))], 'catorce, seis o uno')
+12. VOZ: Ordénalos en comentarios.
+    SUB: Ordénalos en comentarios.
+    TARJETA: (2.1, 'ORDÉNALOS', [('ORDÉNALOS', 150, (255, 255, 255)), ('AQUÍ', 210, (160, 255, 120))], 'en los comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

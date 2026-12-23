@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Veintiún millones?
+    SUB: ¿21 millones?
+    TARJETA: (2.1, '¿21', [('¿21', 260, (255, 225, 80)), ('MILLONES?', 150, (255, 255, 255))], 'de bloques en Roblox')
+02. VOZ: De bloques en Roblox.
+    SUB: De bloques en Roblox.
+    TARJETA: (2.1, 'DE BLOQUES', [('DE BLOQUES', 150, (70, 230, 255)), ('EN ROBLOX', 150, (255, 255, 255))], 'The Great Build')
+03. VOZ: Una torre gigante.
+    SUB: Una torre gigante.
+    TARJETA: (2.1, 'UNA TORRE', [('UNA TORRE', 150, (255, 255, 255)), ('GIGANTE', 190, (255, 79, 163))], 'la torre de la gratitud')
+04. VOZ: De agradecimiento.
+    SUB: De agradecimiento.
+    TARJETA: (2.1, 'GRACIAS', [('GRACIAS', 200, (255, 225, 80)), ('EN BLOQUES', 140, (255, 255, 255))], 'cada bloque, un mensaje de gracias')
+05. VOZ: Un bloque cada hora.
+    SUB: Un bloque cada hora.
+    TARJETA: (2.1, '1 BLOQUE', [('1 BLOQUE', 170, (255, 255, 255)), ('CADA HORA', 160, (70, 230, 255))], 'gratis para cada jugador')
+06. VOZ: Del veinticinco al treinta.
+    SUB: Del 25 al 30 de noviembre.
+    TARJETA: (2.1, 'DEL 25', [('DEL 25', 200, (255, 255, 255)), ('AL 30 NOV', 170, (255, 160, 60))], 'del 25 al 30 de noviembre de 2026')
+07. VOZ: Meta: veinte millones.
+    SUB: Meta: 20 millones.
+    TARJETA: (2.1, 'META:', [('META:', 200, (255, 255, 255)), ('20 M', 240, (255, 225, 80))], '20 millones de bloques')
+08. VOZ: La superaron.
+    SUB: La superaron: 21,6 millones.
+    TARJETA: (2.1, 'SUPERADA', [('SUPERADA', 170, (160, 255, 120)), ('21,6 M', 210, (255, 255, 255))], '21,6 millones de bloques')
+09. VOZ: Casi ocho millones.
+    SUB: Casi 8 millones de jugadores.
+    TARJETA: (2.1, '7,9 M', [('7,9 M', 230, (255, 225, 80)), ('JUGADORES', 140, (255, 255, 255))], '7.935.744 jugadores, según Guinness')
+10. VOZ: Récord Guinness.
+    SUB: Récord Guinness.
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 200, (255, 255, 255)), ('GUINNESS', 160, (70, 230, 255))], 'récord Guinness')
+11. VOZ: Más de veintiún millones.
+    SUB: Sí: más de 21 millones.
+    TARJETA: (2.1, 'SÍ: +21', [('SÍ: +21', 200, (255, 225, 80)), ('MILLONES', 150, (255, 255, 255))], 'más de 21 millones de bloques')
+12. VOZ: ¿Pusiste uno? Comenta.
+    SUB: ¿Pusiste uno? Comenta.
+    TARJETA: (2.1, '¿PUSISTE', [('¿PUSISTE', 170, (255, 255, 255)), ('UNO?', 200, (160, 255, 120))], 'cuéntalo en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
