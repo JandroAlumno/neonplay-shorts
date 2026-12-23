@@ -1,0 +1,17 @@
+GUION · 24 dic 2026 · TikTok 12:00 / YouTube 11:00 · NOVATO vs PRO · únicas palabras en pantalla: NOVATO y PRO · 20 s · 1080x1920
+Código: luna/historias/2026-12-24-1200-novato-pro-regalo.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano (envolver un regalo de Nochebuena: papel torcido y cinta pegada a todo). El novato ya está en apuros en el fotograma 0. Final en bucle: último plano = encuadre del fotograma 0, ahora con el regalo perfecto.
+Personajes: hombre (NOVATO) y mujer (PRO) · Escenario: salón (living), pantalla partida
+
+ESCENAS (izquierda NOVATO | derecha PRO, misma tarea a la vez)
+0,0-5,0 s   GANCHO. NOVATO: cara enorme (zoom 2,0-2,5), sudor, cinta pegada a la cara y a las manos, papel torcido que no cubre la caja. PRO: bombilla de idea (0,2-1,8 s); el papel cae como cortina sobre la caja (0,5-3,6), tira de cinta, cinta amarilla en cruz (3,6-4,2) y lazo que salta (4,2-4,9) con destellos.
+5,0-10,0 s  NOVATO aprieta con todo el cuerpo y salta; a los 8,2 s el regalo explota en trocitos de papel y él cae. PRO pasea con su regalo terminado y pulgar arriba.
+10,0-15,0 s NOVATO derrotado entre los restos, con lágrima, levanta la mano pidiendo ayuda. PRO lo anima con la mano (mira hacia su lado).
+15,0-20,0 s REMATE (bucle). NOVATO se levanta, copia el truco (papel que cae, cinta, lazo a los 17,9 s) y confeti; zoom al encuadre del fotograma 0, ahora sonriendo con el regalo perfecto y pulgar arriba. PRO aplaude y sube corazones.
+Cortes con destello: 5,0 · 10,0 · 15,0 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 112 bpm (0-10) · calm warm 84 bpm (10-15) · upbeat hope 108 bpm (15-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · swoosh 0,9 · pop 1,0 · pop 3,1 · chime 4,4 · sparkle 4,5 · thud 8,2 · pop 8,25 · swoosh 15,9 · pop 17,9 · chime 18,1 · sparkle 18,2.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,6 (videos/luna/2026-12-24-1200-novato-pro-regalo_portada.jpg).

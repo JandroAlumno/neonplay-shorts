@@ -1,0 +1,18 @@
+GUION · 24 dic 2026 · TikTok 18:00 / YouTube 14:00 · EMOCIONAL · sin palabras ni texto · 20 s · 1080x1920
+Código: luna/historias/2026-12-24-1800-nochebuena-abuela-prisa.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano, RELOJ/PRISA (llega tarde a Nochebuena; el despertador suena en el fotograma 0). Final en bucle: mismo encuadre de cara enorme de la abuela, ahora con gorro, la nieta en brazos y el reloj en verde con corazón.
+Personajes: abuela y nieta · Escenario: parque al atardecer con nieve (park)
+
+ESCENAS
+0,0-4,0 s   GANCHO. Cara enorme de la abuela (zoom 2,5-2,9) corriendo con un regalo en los brazos, sudor y cara de agobio; despertador gigante rojo sonando (manecillas girando) arriba a la derecha.
+4,0-8,4 s   Ve a su nieta enfadada esperando en el banco; corre más, tropieza con una piedra (5,5-6,9 s), el regalo vuela y lo recoge; el reloj se pone amarillo (tarde).
+8,4-12,0 s  Llega sin aliento; la nieta le da la espalda y llora; ella le ofrece el regalo; al abrirlo (10,4 s) salen dos gorros de Papá Noel y destellos; la nieta pasa de triste a sorprendida y feliz.
+12,0-15,4 s Se ponen los gorros, la nieta salta a sus brazos, abrazo y corazones; el reloj pasa a verde con corazón.
+15,4-20,0 s Final (bucle): mismo encuadre que el fotograma 0 (zoom 2,2-2,5 sobre su cara): abuela feliz con gorro, nieta en brazos con gorro, reloj en calma con corazón, corazones subiendo y nieve.
+Cortes con destello: 4,0 · 8,4 · 12,0 · 15,4 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 116 bpm (0-8,4) · tender warm 78 bpm (8,4-12) · tender hope 88 bpm (12-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 1,4 · swoosh 4,0 · thud 5,5 (tropiezo) · chime 6,9 · step 8,0 · pop 10,4 · sparkle 10,5 · pop 12,6 · chime 13,3 · sparkle 16,8.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,6 (videos/luna/2026-12-24-1800-nochebuena-abuela-prisa_portada.jpg).

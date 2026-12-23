@@ -1,0 +1,19 @@
+GUION · 24 dic 2026 · TikTok 21:00 / YouTube 20:00 · EMOCIONAL · sin palabras ni texto · 20 s · 1080x1920
+Código: luna/historias/2026-12-24-2100-cafe-papa-hija.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano, SE DERRAMA EL CAFÉ (papá vierte sin querer el café sobre el dibujo de su hija; caras enormes y sudor en el fotograma 0). Final en bucle: mismo encuadre, ahora con la flor en el dibujo y la taza derecha.
+Personajes: padre (oficinista) e hija · Escenario: oficina de noche (office, night 0,55)
+
+ESCENAS
+0,0-3,6 s   GANCHO. Zoom 2,5-2,1: la hija con su dibujo de Nochebuena en las manos y cara de susto; papá (cara de pánico, sudor) inclina la taza y el café cae en chorro sobre el dibujo; la mancha crece.
+3,6-8,0 s   La hija llora con el dibujo empapado y goteando; papá baja la taza, culpable (cara de esfuerzo y luego triste).
+8,0-10,5 s  Papá se arrodilla a su altura y le limpia la lágrima; ella pasa de triste a una sonrisa; corazón.
+10,5-14,0 s Plano detalle del dibujo: una mano con rotulador convierte la mancha en una flor con carita (pétalos uno a uno, tallo y hojas); destellos.
+14,0-15,6 s Ella se ríe y salta a sus brazos; abrazo y corazones; el dibujo con flor al lado.
+15,6-20,0 s Final (bucle): mismo encuadre que el fotograma 0: ella feliz con la flor en el dibujo, papá feliz con la taza derecha, corazones.
+Cortes con destello: 3,6 · 8,0 · 10,5 · 14,0 · 15,6 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 108 bpm (0-8) · tender warm 74 bpm (8-15,6) · tender hope 86 bpm (15,6-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 0,9 · pop 2,2 · swoosh 3,6 · step 8,3 · chime 9,7 · pop 11,1 / 11,9 / 12,7 (pétalos) · sparkle 13,3 · pop 14,3 · chime 14,6 · sparkle 17,0.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,6 (videos/luna/2026-12-24-2100-cafe-papa-hija_portada.jpg).
