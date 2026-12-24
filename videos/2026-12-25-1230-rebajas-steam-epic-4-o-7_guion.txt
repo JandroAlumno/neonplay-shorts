@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Cuatro o siete de enero?
+    SUB: ¿4 o 7 de enero?
+    TARJETA: (2.1, '¿4 O 7', [('¿4 O 7', 230, (255, 225, 80)), ('DE ENERO?', 170, (255, 255, 255))], 'rebajas de invierno de 2027')
+02. VOZ: Dos tiendas, dos fechas.
+    SUB: Dos tiendas, dos fechas.
+    TARJETA: (2.1, 'DOS', [('DOS', 220, (255, 255, 255)), ('TIENDAS', 190, (70, 230, 255))], 'dos fechas de cierre')
+03. VOZ: Steam acaba el cuatro.
+    SUB: Steam acaba el 4.
+    TARJETA: (2.1, 'STEAM', [('STEAM', 220, (70, 230, 255)), ('4 DE ENE', 200, (255, 225, 80))], 'las rebajas acaban el 4 de enero')
+04. VOZ: Empezó el diecisiete.
+    SUB: Empezó el 17 de diciembre.
+    TARJETA: (2.1, 'EMPEZÓ', [('EL 17', 220, (160, 255, 120)), ('DE DIC', 180, (255, 255, 255))], 'Steam empezó el 17 de diciembre')
+05. VOZ: Epic acaba el siete.
+    SUB: Epic acaba el 7.
+    TARJETA: (2.1, 'EPIC', [('EPIC', 230, (255, 160, 60)), ('7 DE ENE', 200, (255, 225, 80))], 'sus rebajas acaban el 7 de enero')
+06. VOZ: Tres días más que Steam.
+    SUB: Tres días más que Steam.
+    TARJETA: (2.1, '3 DÍAS', [('3 DÍAS', 230, (255, 79, 163)), ('MÁS', 190, (255, 255, 255))], 'Epic aguanta tres días más')
+07. VOZ: Anota las fechas.
+    SUB: Anota las fechas.
+    TARJETA: (2.1, 'ANOTA', [('ANOTA', 210, (255, 255, 255)), ('LAS FECHAS', 130, (70, 230, 255))], 'para no perderlas')
+08. VOZ: Compara precios antes.
+    SUB: Compara precios antes.
+    TARJETA: (2.1, 'COMPARA', [('COMPARA', 190, (255, 255, 255)), ('PRECIOS', 180, (160, 255, 120))], 'cada tienda tiene sus ofertas')
+09. VOZ: Los precios cambian.
+    SUB: Los precios cambian.
+    TARJETA: (2.1, 'PRECIOS', [('PRECIOS', 180, (255, 255, 255)), ('DISTINTOS', 150, (255, 225, 80))], 'según la tienda y el juego')
+10. VOZ: ¿Cuál usas más?
+    SUB: ¿Cuál usas más?
+    TARJETA: (2.1, '¿CUÁL', [('¿CUÁL', 200, (255, 255, 255)), ('USAS MÁS?', 150, (255, 79, 163))], '¿Steam o Epic?')
+11. VOZ: Cuatro o siete de enero.
+    SUB: 4 o 7 de enero.
+    TARJETA: (2.1, '¿4 O 7', [('¿4 O 7', 230, (255, 225, 80)), ('DE ENERO?', 170, (255, 255, 255))], '4 de enero Steam, 7 de enero Epic')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DÍMELO', [('DÍMELO', 200, (255, 255, 255)), ('ABAJO', 200, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

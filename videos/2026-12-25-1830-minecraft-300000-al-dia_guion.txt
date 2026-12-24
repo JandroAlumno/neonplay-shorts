@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Trescientos mil al día?
+    SUB: ¿300.000 al día?
+    TARJETA: (2.1, '¿300.000', [('¿300.000', 200, (255, 225, 80)), ('AL DÍA?', 200, (255, 255, 255))], 'jugadores nuevos de Minecraft')
+02. VOZ: Jugadores nuevos de cubos.
+    SUB: Jugadores nuevos de Minecraft.
+    TARJETA: (2.1, 'MINECRAFT', [('MINECRAFT', 160, (160, 255, 120)), ('NUEVOS', 200, (255, 255, 255))], 'jugadores que lo prueban')
+03. VOZ: Más de trescientos mil.
+    SUB: Más de 300.000.
+    TARJETA: (2.1, 'MÁS DE', [('MÁS DE', 170, (255, 255, 255)), ('300.000', 220, (255, 225, 80))], 'cada día, de media')
+04. VOZ: Cada día, de media.
+    SUB: Cada día, de media.
+    TARJETA: (2.1, 'CADA DÍA', [('CADA', 200, (255, 255, 255)), ('DÍA', 230, (70, 230, 255))], 'de media')
+05. VOZ: Lo dice Xbox.
+    SUB: Lo dice Xbox.
+    TARJETA: (2.1, 'LO DICE', [('LO DICE', 190, (255, 255, 255)), ('XBOX', 230, (160, 255, 120))], 'su directora ejecutiva')
+06. VOZ: Unos nueve millones al mes.
+    SUB: Unos 9 millones al mes.
+    TARJETA: (2.1, '9 M', [('UNOS 9 M', 200, (255, 225, 80)), ('AL MES', 190, (255, 255, 255))], 'cálculo propio: 300.000 por 30')
+07. VOZ: Ge Te A seis: treinta y dos.
+    SUB: GTA 6: 32,5 millones.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6', 230, (70, 230, 255)), ('32,5 M', 230, (160, 255, 120))], 'copias vendidas antes de salir')
+08. VOZ: Antes de salir.
+    SUB: Antes de salir.
+    TARJETA: (2.1, 'ANTES', [('ANTES DE', 150, (255, 255, 255)), ('SALIR', 210, (255, 79, 163))], 'dato de Take-Two')
+09. VOZ: Ciento ocho días.
+    SUB: Los alcanza en 108 días.
+    TARJETA: (2.1, '108 DÍAS', [('108 DÍAS', 200, (255, 225, 80)), ('Y LISTO', 170, (255, 255, 255))], 'cálculo propio, en el mejor caso')
+10. VOZ: ¿Fuiste uno de ellos?
+    SUB: ¿Fuiste uno de ellos?
+    TARJETA: (2.1, '¿FUISTE', [('¿FUISTE', 190, (255, 255, 255)), ('UNO?', 230, (160, 255, 120))], '¿uno de los 300.000?')
+11. VOZ: ¿Trescientos mil al día?
+    SUB: ¿300.000 al día?
+    TARJETA: (2.1, '¿300.000', [('¿300.000', 200, (255, 225, 80)), ('AL DÍA?', 200, (255, 255, 255))], 'jugadores nuevos')
+12. VOZ: Cuéntame tu primer mundo.
+    SUB: Cuéntame tu primer mundo.
+    TARJETA: (2.1, 'TU MUNDO', [('TU PRIMER', 150, (255, 255, 255)), ('MUNDO', 200, (160, 255, 120))], 'cuéntalo en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

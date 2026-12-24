@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Trece años, veintiuna horas?
+    SUB: ¿13 años por 21 horas?
+    TARJETA: (2.1, '¿13 AÑOS', [('¿13 AÑOS', 210, (255, 225, 80)), ('= 21 HORAS?', 140, (255, 255, 255))], 'espera frente a speedrun')
+02. VOZ: Del dos mil trece.
+    SUB: GTA 5: 2013.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5', 230, (70, 230, 255)), ('2013', 230, (255, 255, 255))], 'el anterior GTA')
+03. VOZ: Y este, dos mil veintiséis.
+    SUB: GTA 6: 2026.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6', 230, (70, 230, 255)), ('2026', 230, (255, 225, 80))], 'estreno el 19 de noviembre')
+04. VOZ: Trece años de espera.
+    SUB: 13 años de espera.
+    TARJETA: (2.1, '13 AÑOS', [('13 AÑOS', 210, (255, 225, 80)), ('DE ESPERA', 150, (255, 255, 255))], 'entre uno y otro')
+05. VOZ: Récord de speedrun.
+    SUB: Récord de speedrun.
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 210, (255, 255, 255)), ('SPEEDRUN', 150, (255, 79, 163))], 'terminarlo lo más rápido')
+06. VOZ: Casi veintidós horas.
+    SUB: 21 horas, 38 minutos.
+    TARJETA: (2.1, '21 H 38', [('21 H', 230, (160, 255, 120)), ('38 MIN', 200, (255, 255, 255))], 'récord Any% en PS5')
+07. VOZ: En Pe Ese cinco.
+    SUB: En PS5.
+    TARJETA: (2.1, 'PS5', [('EN PS5', 200, (70, 230, 255)), ('ANY%', 200, (255, 255, 255))], 'sin trucos de otros juegos')
+08. VOZ: El dieciséis de diciembre.
+    SUB: El 16 de diciembre.
+    TARJETA: (2.1, '16 DIC', [('EL 16', 210, (255, 255, 255)), ('DE DIC', 190, (255, 225, 80))], 'la fecha del récord')
+09. VOZ: Menos de dos horas por año.
+    SUB: Menos de 2 horas por año.
+    TARJETA: (2.1, 'MENOS DE', [('MENOS DE', 150, (255, 255, 255)), ('2 H POR AÑO', 130, (255, 160, 60))], 'cálculo propio: 21,6 h entre 13 años')
+10. VOZ: ¿Valió la espera?
+    SUB: ¿Valió la espera?
+    TARJETA: (2.1, '¿VALIÓ', [('¿VALIÓ', 200, (255, 255, 255)), ('LA ESPERA?', 160, (160, 255, 120))], 'trece años de espera')
+11. VOZ: Trece años, veintiuna horas.
+    SUB: 13 años, 21 horas.
+    TARJETA: (2.1, '¿13 AÑOS', [('¿13 AÑOS', 210, (255, 225, 80)), ('= 21 HORAS?', 140, (255, 255, 255))], 'espera frente a speedrun')
+12. VOZ: Dime tu opinión.
+    SUB: Dime tu opinión.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 150, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

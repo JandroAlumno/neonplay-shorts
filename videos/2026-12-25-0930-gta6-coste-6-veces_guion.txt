@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Seis veces más caro?
+    SUB: ¿6 veces más caro?
+    TARJETA: (2.1, '¿6 VECES', [('¿6 VECES', 210, (255, 225, 80)), ('MÁS CARO?', 170, (255, 255, 255))], 'GTA 6 frente a GTA 5')
+02. VOZ: Ge Te A cinco costó
+    SUB: GTA 5 costó...
+    TARJETA: (2.1, 'GTA 5', [('GTA 5', 230, (70, 230, 255)), ('COSTÓ', 150, (255, 255, 255))], 'coste estimado en 2013')
+03. VOZ: Doscientos sesenta y cinco.
+    SUB: 265 millones de dólares.
+    TARJETA: (2.1, '265 M$', [('265 M$', 230, (160, 255, 120)), ('EN 2013', 150, (255, 255, 255))], 'unos 265 millones de dólares')
+04. VOZ: Ge Te A seis: mil millones.
+    SUB: GTA 6: 1.000 millones.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6', 230, (70, 230, 255)), ('1.000 M$', 200, (255, 225, 80))], 'estimación: 1.000 millones o más')
+05. VOZ: O hasta mil quinientos.
+    SUB: O hasta 1.500.
+    TARJETA: (2.1, 'HASTA', [('HASTA', 170, (255, 255, 255)), ('1.500 M$', 200, (255, 160, 60))], 'según análisis de prensa')
+06. VOZ: Es una estimación.
+    SUB: Es una estimación.
+    TARJETA: (2.1, 'ES UNA', [('ES UNA', 170, (255, 255, 255)), ('ESTIMACIÓN', 130, (255, 79, 163))], 'no es cifra oficial')
+07. VOZ: Rockstar no da cifra.
+    SUB: Rockstar no da cifra.
+    TARJETA: (2.1, 'ROCKSTAR', [('ROCKSTAR', 170, (255, 255, 255)), ('SIN CIFRA', 150, (255, 79, 163))], 'la empresa no ha dado el coste')
+08. VOZ: De cuatro a seis veces.
+    SUB: De 4 a 6 veces.
+    TARJETA: (2.1, 'DE 4 A 6', [('DE 4 A 6', 200, (255, 225, 80)), ('VECES', 200, (255, 255, 255))], 'más que GTA 5, nominalmente')
+09. VOZ: Según estimaciones.
+    SUB: Según estimaciones.
+    TARJETA: (2.1, 'SEGÚN', [('SEGÚN', 200, (255, 255, 255)), ('ESTIMACIONES', 110, (70, 230, 255))], 'prensa y analistas')
+10. VOZ: ¿Merece la pena?
+    SUB: ¿Merece la pena?
+    TARJETA: (2.1, '¿MERECE', [('¿MERECE', 190, (255, 255, 255)), ('LA PENA?', 170, (160, 255, 120))], 'tanto dinero por un juego')
+11. VOZ: ¿Seis veces más caro?
+    SUB: ¿6 veces más caro?
+    TARJETA: (2.1, '¿6 VECES', [('¿6 VECES', 210, (255, 225, 80)), ('MÁS CARO?', 170, (255, 255, 255))], '265 millones frente a 1.000-1.500')
+12. VOZ: Dime si lo vale.
+    SUB: Dime si lo vale.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('SI LO VALE', 150, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
