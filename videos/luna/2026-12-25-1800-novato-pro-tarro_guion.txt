@@ -1,0 +1,17 @@
+GUION · 25 dic 2026 · TikTok 18:00 / YouTube 14:00 · NOVATO vs PRO · únicas palabras en pantalla: NOVATO y PRO · 20 s · 1080x1920
+Código: luna/historias/2026-12-25-1800-novato-pro-tarro.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano, TARRO QUE NO SE ABRE (el novato ya sufre en el fotograma 0: cara enorme, roja, líneas de esfuerzo). Final en bucle: el último plano repite su encuadre inicial con el tarro abierto.
+Personajes: hombre (NOVATO) y mujer (PRO) · Escenario: salón (living), pantalla partida
+
+ESCENAS (misma tarea en las dos mitades)
+0,0-5,0 s   NOVATO: zoom 2,3-2,1, aprieta el tarro con cara enorme, roja, vapor por las orejas y sudor. PRO: golpea la tapa con una cuchara (bombilla de idea 0,2 s) tres golpecitos y a los 2,4 s la tapa sale volando (pop, estrellas).
+5,0-10,0 s  NOVATO: salta y lo da todo; a los 8,2 s lanza el tarro al suelo y se queda con cara de pena. PRO: prueba la mermelada con la cuchara y pasea.
+10,0-15,0 s NOVATO: sentado y derrotado junto al tarro cerrado, lágrima; levanta un dedo a los 13 s. PRO: pasea, come y le anima con la cuchara.
+15,0-20,0 s NOVATO: copia el truco, golpecitos con la cuchara, la tapa sale volando a los 17,0 s y sonríe con el tarro abierto en el encuadre del fotograma 0. PRO: aplaude, pulgar arriba y corazones.
+Cortes con destello: 5,0 · 10,0 · 15,0 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 112 bpm (0-10) · calm warm 84 bpm (10-15) · upbeat hope 108 bpm (15-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 1,0 · pop 1,5 · pop 2,0 · pop 2,4 · sparkle 2,6 · swoosh 4,9 · thud 8,7 · chime 16,4 · pop 17,0 · sparkle 17,2 · chime 18,6.
+Audio: -14,0 LUFS, pico -2,1 dBFS.
+PORTADA: segundo 0,0 (videos/luna/2026-12-25-1800-novato-pro-tarro_portada.jpg).

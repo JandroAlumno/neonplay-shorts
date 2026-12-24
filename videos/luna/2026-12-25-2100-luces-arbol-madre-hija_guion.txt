@@ -1,0 +1,18 @@
+GUION · 25 dic 2026 · TikTok 21:00 / YouTube 20:00 · EMOCIONAL · sin palabras ni texto · 20 s · 1080x1920
+Código: luna/historias/2026-12-25-2100-luces-arbol-madre-hija.py
+PATRÓN DE GANCHO: problema instantáneo cotidiano, LUCES DEL ÁRBOL QUE NO ENCIENDEN (chispa en el enchufe, madre sudando y niña llorando con cara enorme en el fotograma 0). Familia «aparato que falla». Final en bucle: mismo encuadre del fotograma 0, resuelto (luces apagadas, pero la estrella de papel de plata brilla).
+Personajes: madre e hija · Escenario: salón (living) con árbol de Navidad
+
+ESCENAS
+0,0-4,4 s   GANCHO. Zoom 2,5-2,2: la madre con el enchufe en la mano y chispas, cara de esfuerzo; la hija llorando; bombillas grises del árbol que parpadean sin encender.
+4,4-8,8 s   La madre se hunde derrotada; la hija corre a por algo (4,4-5,8 s) y vuelve (7,2 s) con una estrella de papel de plata que hizo ella.
+8,8-12,0 s  La madre levanta a la hija (9,2 s); la niña pone la estrella en la punta (10,6 s): brilla sola, halo cálido sobre todo el salón; la madre llora de alegría.
+12,0-15,4 s Abrazo bajo la estrella, corazones.
+15,4-20,0 s Final (bucle): mismo encuadre que el fotograma 0 (zoom 2,2-2,5), madre e hija felices, estrella brillando y corazones subiendo.
+Cortes con destello: 4,4 · 8,8 · 12,0 · 15,4 s.
+
+SONIDO (suave, Synth.song / Synth.sfx; sin voz)
+Música: playful pop 112 bpm (0-8,8) · tender warm 76 bpm (8,8-12) · tender hope 88 bpm (12-20).
+Efectos: thud 0,05 s (0,28) = problema en el segundo 0 · pop 1,2 · pop 2,3 · swoosh 4,4 · step 5,6 · chime 6,6 · swoosh 9,5 · chime 10,6 · sparkle 10,7 · pop 12,6 · chime 13,3 · sparkle 16,8.
+Audio: -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,6 (videos/luna/2026-12-25-2100-luces-arbol-madre-hija_portada.jpg).
