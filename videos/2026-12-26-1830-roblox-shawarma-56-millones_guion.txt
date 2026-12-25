@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Cincuenta y seis millones?
+    SUB: ¿56 millones?
+    TARJETA: (2.1, '56 M', [('56 M', 230, (255, 225, 80)), ('VS 240.000', 150, (255, 255, 255))], 'búsquedas de shawarma en Roblox')
+02. VOZ: Buscaron shawarma en Roblox.
+    SUB: Buscaron shawarma en Roblox.
+    TARJETA: (2.1, 'SHAWARMA', [('BUSCARON', 150, (255, 255, 255)), ('SHAWARMA', 150, (255, 160, 60))], 'en Roblox')
+03. VOZ: Doscientas cuarenta mil.
+    SUB: Antes: unas 240.000.
+    TARJETA: (2.1, '2025', [('EN 2025', 150, (255, 255, 255)), ('240.000', 200, (70, 230, 255))], 'unas 240.000 búsquedas')
+04. VOZ: Ahora, cincuenta y seis.
+    SUB: Ahora: más de 56 millones.
+    TARJETA: (2.1, '2026', [('EN 2026', 150, (255, 255, 255)), ('56 M', 230, (160, 255, 120))], 'más de 56 millones')
+05. VOZ: Más de doscientas veces.
+    SUB: Más de 200 veces.
+    TARJETA: (2.1, '+200', [('MÁS DE', 150, (255, 255, 255)), ('200 VECES', 200, (255, 225, 80))], 'cálculo: 56 M entre 240.000')
+06. VOZ: Ochenta y cinco por cien.
+    SUB: El 85 % acabó jugando.
+    TARJETA: (2.1, 'EL 85 %', [('EL 85 %', 200, (255, 79, 163)), ('JUGÓ', 150, (255, 255, 255))], 'de quienes lo buscaron')
+07. VOZ: Un quiosco de shawarma.
+    SUB: Scary Shawarma Kiosk.
+    TARJETA: (2.1, 'QUIOSCO', [('SCARY', 150, (70, 230, 255)), ('SHAWARMA', 150, (255, 255, 255)), ('KIOSK', 150, (70, 230, 255))], 'Scary Shawarma Kiosk: The ANOMALY')
+08. VOZ: El Mundial: ocho millones.
+    SUB: Mundial y FIFA: 8 millones.
+    TARJETA: (2.1, 'MUNDIAL', [('MUNDIAL', 150, (255, 255, 255)), ('8 M', 230, (160, 255, 120))], 'búsquedas de FIFA y Mundial')
+09. VOZ: Datos de Roblox.
+    SUB: Datos de Roblox Replay 2026.
+    TARJETA: (2.1, 'REPLAY', [('DATOS DE', 150, (255, 255, 255)), ('ROBLOX', 170, (70, 230, 255))], 'Roblox Replay 2026')
+10. VOZ: ¿Lo buscaste tú?
+    SUB: ¿Lo buscaste tú?
+    TARJETA: (2.1, '¿LO', [('¿LO', 170, (255, 255, 255)), ('BUSCASTE TÚ?', 130, (160, 255, 120))], 'cuéntalo')
+11. VOZ: ¿Cincuenta y seis millones?
+    SUB: ¿56 millones?
+    TARJETA: (2.1, '56 M', [('56 M', 230, (255, 225, 80)), ('VS 240.000', 150, (255, 255, 255))], 'búsquedas de shawarma, 2026 frente a 2025')
+12. VOZ: Dime qué buscas.
+    SUB: Dime qué buscas.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('QUÉ BUSCAS', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

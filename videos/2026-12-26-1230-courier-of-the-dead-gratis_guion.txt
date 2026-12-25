@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Terror gratis hasta el tres?
+    SUB: ¿Terror gratis hasta el 3?
+    TARJETA: (2.1, '¿TERROR', [('¿TERROR', 170, (255, 255, 255)), ('GRATIS', 210, (160, 255, 120)), ('HASTA EL 3?', 140, (255, 225, 80))], 'plazo hasta el 3 de enero de 2027')
+02. VOZ: Un juego de terror.
+    SUB: Courier of the Dead.
+    TARJETA: (2.1, 'COURIER', [('COURIER', 170, (70, 230, 255)), ('OF THE DEAD', 130, (255, 255, 255))], 'un juego de terror')
+03. VOZ: Gratis en Epic Games.
+    SUB: Gratis en Epic Games.
+    TARJETA: (2.1, 'EPIC', [('GRATIS EN', 130, (255, 255, 255)), ('EPIC GAMES', 150, (70, 230, 255))], 'en la tienda de PC')
+04. VOZ: Hasta el tres de enero.
+    SUB: Hasta el 3 de enero.
+    TARJETA: (2.1, '3 ENE', [('HASTA EL', 130, (255, 255, 255)), ('3 ENE', 230, (160, 255, 120))], 'enero de 2027')
+05. VOZ: Reclámalo y es tuyo.
+    SUB: Reclámalo y es tuyo.
+    TARJETA: (2.1, 'RECLÁMALO', [('RECLÁMALO', 150, (255, 225, 80)), ('Y ES TUYO', 140, (255, 255, 255))], 'se queda en tu biblioteca')
+06. VOZ: Es para PC.
+    SUB: Es para PC.
+    TARJETA: (2.1, 'PC', [('SOLO', 150, (255, 255, 255)), ('PC', 230, (70, 230, 255))], 'en Epic Games Store')
+07. VOZ: Mensajero de los muertos.
+    SUB: Mensajero de los muertos.
+    TARJETA: (2.1, 'MENSAJERO', [('MENSAJERO', 150, (255, 79, 163)), ('DE LOS', 110, (255, 255, 255)), ('MUERTOS', 160, (255, 79, 163))], 'eso significa el título')
+08. VOZ: Mira bien la fecha.
+    SUB: Mira bien la fecha.
+    TARJETA: (2.1, 'FECHA', [('MIRA BIEN', 140, (255, 255, 255)), ('LA FECHA', 150, (255, 225, 80))], 'comprueba el plazo en la tienda')
+09. VOZ: Fecha según webs.
+    SUB: Fecha según webs de ofertas.
+    TARJETA: (2.1, 'SEGÚN', [('FECHA SEGÚN', 130, (255, 255, 255)), ('WEBS', 190, (70, 230, 255))], 'puede cambiar: confírmalo en Epic')
+10. VOZ: ¿Lo vas a reclamar?
+    SUB: ¿Lo vas a reclamar?
+    TARJETA: (2.1, '¿LO', [('¿LO VAS A', 130, (255, 255, 255)), ('RECLAMAR?', 160, (160, 255, 120))], 'cuéntalo')
+11. VOZ: ¿Terror gratis hasta el tres?
+    SUB: ¿Terror gratis hasta el 3?
+    TARJETA: (2.1, '¿TERROR', [('¿TERROR', 170, (255, 255, 255)), ('GRATIS', 210, (160, 255, 120)), ('HASTA EL 3?', 140, (255, 225, 80))], 'hasta el 3 de enero de 2027')
+12. VOZ: Dime si te atreves.
+    SUB: Dime si te atreves.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('SI TE ATREVES', 120, (255, 79, 163))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

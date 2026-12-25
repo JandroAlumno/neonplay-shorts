@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Seis contra uno coma siete?
+    SUB: ¿6 M contra 1,7 M?
+    TARJETA: (2.1, '¿6 M VS', [('¿6 M VS', 210, (255, 225, 80)), ('1,7 M?', 210, (255, 255, 255))], 'espectadores a la vez')
+02. VOZ: Viéndolo a la vez.
+    SUB: Viéndolo a la vez.
+    TARJETA: (2.1, 'A LA VEZ', [('VIENDO', 170, (255, 255, 255)), ('A LA VEZ', 190, (70, 230, 255))], 'GTA 6 en directo')
+03. VOZ: Más de seis millones.
+    SUB: Más de 6 millones.
+    TARJETA: (2.1, '+6 M', [('MÁS DE', 150, (255, 255, 255)), ('6 MILLONES', 190, (160, 255, 120))], 'dato preliminar del 18 de noviembre')
+04. VOZ: Entre tres plataformas.
+    SUB: Entre tres plataformas.
+    TARJETA: (2.1, '3 SITIOS', [('EN 3', 150, (255, 255, 255)), ('PLATAFORMAS', 130, (70, 230, 255))], 'YouTube, Twitch y Kick')
+05. VOZ: El anterior: uno coma siete.
+    SUB: El anterior: 1,7 millones.
+    TARJETA: (2.1, '1,7 M', [('ANTERIOR', 150, (255, 255, 255)), ('1,7 M', 230, (255, 160, 60))], 'el récord de espectadores')
+06. VOZ: Era de otro juego.
+    SUB: Era de Valorant, de 2020.
+    TARJETA: (2.1, 'VALORANT', [('ERA DE', 150, (255, 255, 255)), ('VALORANT', 170, (255, 79, 163))], 'beta cerrada de 2020')
+07. VOZ: Más del triple.
+    SUB: Más del triple.
+    TARJETA: (2.1, 'TRIPLE', [('MÁS DEL', 150, (255, 255, 255)), ('TRIPLE', 210, (255, 225, 80))], '6 millones frente a 1,7')
+08. VOZ: Y récord en Twitch.
+    SUB: Récord en Twitch: 3,3 M.
+    TARJETA: (2.1, 'TWITCH', [('TWITCH', 170, (70, 230, 255)), ('3,3 M', 220, (160, 255, 120))], 'récord de Twitch para un juego')
+09. VOZ: Cifras aproximadas.
+    SUB: Cifras aproximadas.
+    TARJETA: (2.1, 'APROX.', [('CIFRAS', 150, (255, 255, 255)), ('APROXIMADAS', 110, (255, 79, 163))], 'según Streams Charts, cambian según la fuente')
+10. VOZ: ¿Fuiste uno de ellos?
+    SUB: ¿Fuiste uno de ellos?
+    TARJETA: (2.1, '¿FUISTE?', [('¿FUISTE', 170, (255, 255, 255)), ('UNO DE ELLOS?', 120, (160, 255, 120))], 'cuéntalo')
+11. VOZ: ¿Seis contra uno coma siete?
+    SUB: ¿6 M contra 1,7 M?
+    TARJETA: (2.1, '¿6 M VS', [('¿6 M VS', 210, (255, 225, 80)), ('1,7 M?', 210, (255, 255, 255))], '6 millones frente a 1,7 millones')
+12. VOZ: Dime dónde lo viste.
+    SUB: Dime dónde lo viste.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('DÓNDE LO VISTE', 100, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

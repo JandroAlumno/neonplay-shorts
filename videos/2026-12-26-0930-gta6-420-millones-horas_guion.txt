@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Cuatrocientos veinte?
+    SUB: ¿420 millones?
+    TARJETA: (2.1, '¿420 M', [('¿420 M', 210, (255, 225, 80)), ('DE HORAS?', 170, (255, 255, 255))], 'GTA 6 en directo')
+02. VOZ: Horas vistas en directo.
+    SUB: Horas vistas en directo.
+    TARJETA: (2.1, 'HORAS', [('HORAS', 190, (255, 255, 255)), ('VISTAS', 190, (70, 230, 255))], 'en Twitch, YouTube y Kick')
+03. VOZ: En una sola semana.
+    SUB: En una sola semana.
+    TARJETA: (2.1, 'SOLO', [('SOLO', 150, (255, 255, 255)), ('7 DÍAS', 220, (160, 255, 120))], 'la primera semana')
+04. VOZ: Cuatrocientos veinte.
+    SUB: 420 millones de horas.
+    TARJETA: (2.1, '420 M', [('420 M', 230, (255, 225, 80)), ('DE HORAS', 150, (255, 255, 255))], 'según Streams Charts')
+05. VOZ: Casi el triple.
+    SUB: Casi 3 veces el récord.
+    TARJETA: (2.1, 'CASI', [('CASI', 150, (255, 255, 255)), ('3 VECES', 210, (255, 160, 60))], 'el récord anterior')
+06. VOZ: Lo tenía otro juego.
+    SUB: Lo tenía Valorant (2020).
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 170, (255, 255, 255)), ('ANTERIOR', 150, (255, 79, 163))], 'Valorant, beta cerrada de 2020')
+07. VOZ: Tres plataformas sumadas.
+    SUB: Twitch, YouTube y Kick.
+    TARJETA: (2.1, '3 SITIOS', [('TWITCH', 150, (70, 230, 255)), ('YOUTUBE', 140, (255, 79, 163)), ('KICK', 150, (160, 255, 120))], 'tres plataformas sumadas')
+08. VOZ: Récord en lanzamientos.
+    SUB: Récord de lanzamiento.
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 190, (255, 225, 80)), ('DE LANZAMIENTO', 100, (255, 255, 255))], 'en streaming')
+09. VOZ: No son de Rockstar.
+    SUB: Datos de Streams Charts.
+    TARJETA: (2.1, 'NO OFICIAL', [('DATOS DE', 150, (255, 255, 255)), ('STREAMS', 160, (70, 230, 255)), ('CHARTS', 160, (70, 230, 255))], 'no son cifras de Rockstar')
+10. VOZ: ¿Lo viste en directo?
+    SUB: ¿Lo viste en directo?
+    TARJETA: (2.1, '¿LO VISTE?', [('¿LO VISTE', 170, (255, 255, 255)), ('EN DIRECTO?', 150, (160, 255, 120))], 'cuéntalo')
+11. VOZ: ¿Cuatrocientos veinte?
+    SUB: ¿420 millones?
+    TARJETA: (2.1, '¿420 M', [('¿420 M', 210, (255, 225, 80)), ('DE HORAS?', 170, (255, 255, 255))], '420 millones de horas vistas en 7 días')
+12. VOZ: Dime si lo viste.
+    SUB: Dime si lo viste.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('SI LO VISTE', 140, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Cuatrocientos? ¿Catorce?
+    SUB: ¿420 M? ¿14 M?
+    TARJETA: (2.1, '¿420 M?', [('¿420 M?', 200, (255, 225, 80)), ('¿14 M?', 200, (70, 230, 255))], '¿y 56 M? ¿cuál flipa más?')
+02. VOZ: Ge Te A seis, en directo.
+    SUB: GTA 6, en directo.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6', 230, (70, 230, 255)), ('EN DIRECTO', 130, (255, 255, 255))], 'horas vistas en una semana')
+03. VOZ: Cuatrocientos veinte.
+    SUB: 420 millones de horas.
+    TARJETA: (2.1, '420 M', [('420 M', 230, (255, 225, 80)), ('DE HORAS', 150, (255, 255, 255))], 'en la primera semana')
+04. VOZ: Roblox y el shawarma.
+    SUB: Roblox y el shawarma.
+    TARJETA: (2.1, 'ROBLOX', [('ROBLOX', 200, (255, 79, 163)), ('SHAWARMA', 150, (255, 255, 255))], 'búsquedas en 2026')
+05. VOZ: Cincuenta y seis millones.
+    SUB: 56 millones de búsquedas.
+    TARJETA: (2.1, '56 M', [('56 M', 230, (160, 255, 120)), ('BÚSQUEDAS', 130, (255, 255, 255))], 'más de 56 millones')
+06. VOZ: Y catorce millones a la vez.
+    SUB: Y 14 millones a la vez.
+    TARJETA: (2.1, '14 M', [('14 M', 230, (255, 160, 60)), ('A LA VEZ', 150, (255, 255, 255))], 'Steal An Egg en Roblox, 19 de septiembre')
+07. VOZ: ¿Cuál flipa más?
+    SUB: ¿Cuál flipa más?
+    TARJETA: (2.1, '¿CUÁL?', [('¿CUÁL', 170, (255, 255, 255)), ('FLIPA MÁS?', 150, (255, 225, 80))], 'tú decides')
+08. VOZ: Ordénalas en comentarios.
+    SUB: Ordénalas en comentarios.
+    TARJETA: (2.1, 'ORDÉNALAS', [('ORDÉNALAS', 150, (255, 255, 255)), ('1, 2 Y 3', 170, (160, 255, 120))], 'en comentarios')
+09. VOZ: Datos de este año.
+    SUB: Datos de 2026.
+    TARJETA: (2.1, '2026', [('DATOS DE', 150, (255, 255, 255)), ('ESTE AÑO', 150, (70, 230, 255))], 'Streams Charts y Roblox Replay 2026')
+10. VOZ: ¿Qué cifra manda?
+    SUB: ¿Qué cifra manda?
+    TARJETA: (2.1, '¿QUÉ CIFRA?', [('¿QUÉ CIFRA', 150, (255, 255, 255)), ('MANDA?', 200, (160, 255, 120))], 'cuéntalo')
+11. VOZ: ¿Cuatrocientos? ¿Catorce?
+    SUB: ¿420 M? ¿14 M?
+    TARJETA: (2.1, '¿420 M?', [('¿420 M?', 200, (255, 225, 80)), ('¿14 M?', 200, (70, 230, 255))], '¿y 56 M? ¿cuál flipa más?')
+12. VOZ: Vota en comentarios.
+    SUB: Vota en comentarios.
+    TARJETA: (2.1, 'VOTA', [('VOTA', 220, (255, 255, 255)), ('EN COMENTARIOS', 100, (160, 255, 120))], 'tu cifra favorita')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
