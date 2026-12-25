@@ -1,0 +1,9 @@
+2026-12-26 12:00 · EMOCIONAL · «Se escapa el globo» (abuela y nieta, parque) · 20 s · sin palabras ni texto
+GANCHO: llanto de la nieta en primer plano (zoom 2,9→2,5) con el globo rojo subiendo; abuela con cara de susto.
+0,0-3,2 s  Fotograma 0: cara enorme de la nieta llorando, globo escapándose, abuela con las manos en la cabeza. SFX: swoosh 0,1 (g 0,22).
+3,2-7,4    Plano abierto: el globo sube; la abuela corre y salta dos veces sin alcanzarlo (thud 4,9 y 6,2, g 0,2); acaba cansada y triste.
+7,4-11,6   Giro: la abuela se acuerda (bombilla, pop 8,5), saca un globo amarillo arrugado y lo infla soplando (pop 9,7 y 10,5); la nieta deja de llorar y mira.
+11,6-15,2  Se lo da (chime 11,5; pop 12,9 + sparkle 13,0), la nieta salta de alegría y abrazo con corazones (chime 14,6).
+15,2-20,0  Bucle: mismo encuadre del fotograma 0, ahora con la nieta feliz y el globo amarillo con corazón; el rojo, diminuto en el cielo (sparkle 16,8).
+MÚSICA: s.song playful/pop 112 bpm 0-7,4 · tender/warm 76 bpm 7,4-11,6 · tender/hope 88 bpm 11,6-20. Audio suave, -14,0 LUFS, pico -2,5 dBFS.
+PORTADA: segundo 0,4.

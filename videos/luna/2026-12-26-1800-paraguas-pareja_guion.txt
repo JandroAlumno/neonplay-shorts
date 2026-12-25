@@ -1,0 +1,9 @@
+2026-12-26 18:00 · EMOCIONAL · «Tormenta y paraguas del revés» (pareja, parque bajo la lluvia) · 20 s · sin palabras ni texto
+GANCHO: susto/problema instantáneo: el paraguas se da la vuelta; él con cara enorme de pánico, ella llorando.
+0,0-3,6 s  Fotograma 0: cara enorme de él con el paraguas invertido, lluvia y viento; ella con las manos en la cabeza. SFX: thud 0,05 (g 0,28, trueno).
+3,6-8,0    Plano abierto: el viento los arrastra por el parque (swoosh 3,5); él suelta el paraguas, que rueda por el suelo (thud 7,0); los dos empapados y tristes.
+8,0-11,4   Giro: ella se ríe, recoge el paraguas y lo da la vuelta (pop 10,6 + sparkle 10,65); él pasa de triste a asombro y sonrisa.
+11,4-15,4  Bajo el paraguas: saltan en el charco (pop 12,6), escampa, sale el arcoíris (chime 13,6) y corazones.
+15,4-20,0  Bucle: mismo encuadre del fotograma 0, resuelto: paraguas bien abierto, sol y arcoíris, ella a su lado feliz (sparkle 17,0).
+MÚSICA: s.song playful/pop 118 bpm 0-8 · tender/warm 72 bpm 8-11,4 · tender/hope 90 bpm 11,4-20. Audio suave, -14,0 LUFS, pico -2,3 dBFS.
+PORTADA: segundo 0,4.

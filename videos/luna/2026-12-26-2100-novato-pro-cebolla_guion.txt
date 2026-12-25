@@ -1,0 +1,8 @@
+2026-12-26 21:00 · NOVATO vs PRO · «Cortar una cebolla» (hombre NOVATO y mujer PRO, cocina, pantalla partida) · 20 s · únicas palabras en pantalla: NOVATO y PRO
+GANCHO: el novato ya llora a chorros en el fotograma 0 (cara enorme, lágrimas en abanico, trozos volando); la pro corta con gafas de bucear y sonríe.
+0,0-5,0 s  Los dos cortan la cebolla. Novato: lágrimas a chorros, trozos volando. Pro: gafas de bucear, tranquila, la echa a la sartén. SFX: thud 0,05 (g 0,26); pops de corte 0,9 / 1,7 / 2,5 (g 0,13); swoosh 4,9.
+5,0-10,0   Novato ciego: suelta el cuchillo, se tapa los ojos, tantea y la cebolla cae al suelo (thud 6,6). Pro sofríe con vapor.
+10,0-15,0  Novato derrotado en la encimera; mira a su derecha (bombilla, pop 11,7), ve las gafas de la pro (chime 12,6) y se las pone (pop 13,6 + sparkle 13,7). Pro le hace el gesto de pulgar.
+15,0-20,0  Bucle: encuadre del fotograma 0 del novato, ahora con gafas, sin una lágrima y feliz, cortando bien; pro con el pulgar; corazones (chime 16,4; sparkle 18,0).
+MÚSICA: s.song playful/pop 114 bpm 0-10 · calm/warm 84 bpm 10-15 · upbeat/hope 108 bpm 15-20. Audio suave, -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,0.
