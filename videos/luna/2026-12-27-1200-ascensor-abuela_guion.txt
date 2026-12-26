@@ -1,0 +1,9 @@
+2026-12-27 12:00 · EMOCIONAL · «Ascensor parado» (abuela y nieta, ascensor) · 20 s · sin palabras ni texto
+GANCHO (patrón: problema instantáneo con SUSTO en la cara): fotograma 0 = cara enorme de la abuela (zoom 4,3, más de la mitad del ancho) con las manos en las mejillas, ojos como platos, sudor, sacudida y luz roja parpadeando; la nieta llora a su lado.
+0,0-3,6 s  Zoom hacia atrás desde la cara (0,5-1,4 s) y la abuela pulsa botones a toda prisa; la nieta llora. Luz roja y parpadeos oscuros. SFX: thud 0,05 (g 0,28); pop 1,6 y 2,1 (g 0,12).
+3,6-7,6    Sacudida del ascensor (thud 4,6, g 0,22); pulsa la alarma (pop 5,2 y 5,8) y nadie contesta; se agacha y abraza a la nieta, las dos tristes.
+7,6-12,0   Giro: bombilla de idea (chime 7,9); se agacha y le enseña a jugar a las palmas; la nieta deja de llorar, mira, imita y se ríe (pops de palmada 8,2 / 8,87 / 9,53 / 10,2 g 0,10; sparkle 11,0).
+12,0-15,4  Juegan y saltan; la luz pasa a verde, el ascensor arranca y se abren las puertas con luz cálida (chime 13,1 + sparkle 13,3); al final se dan cuenta y se sorprenden.
+15,4-20,0  Bucle: encuadre del fotograma 0 (cara enorme de la abuela), ahora feliz y con la nieta en brazos, mejilla con mejilla; puertas abiertas, corazones (chime 16,0; sparkle 17,8).
+MÚSICA: s.song calm/pop 66 bpm 0-7,6 · tender/warm 82 bpm 7,6-15,4 · tender/hope 90 bpm 15,4-20. Audio suave, -14,0 LUFS, pico -3,1 dBFS.
+PORTADA: segundo 0,0.

@@ -1,0 +1,8 @@
+2026-12-27 18:00 · NOVATO vs PRO · «Doblar una sábana bajera» (hombre NOVATO y mujer PRO, salón, pantalla partida) · 20 s · únicas palabras en pantalla: NOVATO y PRO
+GANCHO (patrón: problema instantáneo, el novato ya enredado): fotograma 0 = cara enorme del novato con sudor, ojos cerrados de esfuerzo, sábana hecha un bulto hasta el cuello y el elástico colgando de las manos y la cabeza; la pro sostiene su sábana con calma.
+0,0-5,0 s  Novato: lucha con la sábana, el elástico se le pega a las manos (pop 2,6, g 0,14). Pro: dobla esquina con esquina en tres pasos (pops 1,8 / 3,0 / 4,2, g 0,10) y queda un paquete con corazón (sparkle 4,7). SFX: thud 0,05 (g 0,26); swoosh 4,9.
+5,0-10,0   Novato: la hace un ovillo, lo tira al suelo (thud 6,9) y se sienta derrotado. Pro: enseña el paquete y le hace el gesto del pulgar.
+10,0-15,0  Novato mira a la pro, idea (pop 11,0), recoge el ovillo y copia el truco: tres dobleces (chime 12,4; pops 13,0 / 13,9 / 14,6; sparkle 14,9).
+15,0-20,0  Bucle: encuadre del fotograma 0 del novato, ahora feliz y con el paquete doblado con corazón; pro con el pulgar; corazones (chime 16,4; sparkle 18,0).
+MÚSICA: s.song playful/pop 114 bpm 0-10 · calm/warm 84 bpm 10-15 · upbeat/hope 108 bpm 15-20. Audio suave, -14,0 LUFS, pico -2,2 dBFS.
+PORTADA: segundo 0,0.

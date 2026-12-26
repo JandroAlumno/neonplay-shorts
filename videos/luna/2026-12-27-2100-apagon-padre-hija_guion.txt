@@ -1,0 +1,9 @@
+2026-12-27 21:00 · EMOCIONAL · «Se va la luz» (padre e hija, salón de noche) · 20 s · sin palabras ni texto
+GANCHO (patrón: problema instantáneo con LLANTO y SUSTO en la cara): fotograma 0 = cara enorme de la hija llorando en la penumbra (zoom 3,7, la oscuridad parpadea) y el padre en pánico a su lado.
+0,0-3,6 s  Se apaga la luz; el padre se palpa los bolsillos, encuentra el móvil y se ilumina la cara desde abajo. SFX: thud 0,05 (g 0,28); swoosh 0,3 (g 0,12); pop 1,9 y chime 2,2 (g 0,12); thud 3,1 (g 0,22) cuando la hija se asusta.
+3,6-7,6    La hija grita; el padre se da cuenta, idea (pop 5,4 + sparkle 5,9) y apunta el haz a la pared: aparece un puntito de luz.
+7,6-12,0   El puntito baila por la pared; la hija sonríe, lo persigue y salta para atraparlo (pops 8,6 y 9,9; thud 11,2).
+12,0-15,6  Lo atrapa entre las manos (pop 12,6 + sparkle 12,8), corre y se lo guarda en el bolsillo del padre; vuelve la luz (chime 14,3 + sparkle 14,6) y él la coge en brazos.
+15,6-20,0  Bucle: encuadre del fotograma 0, ahora con luz cálida; hija feliz mejilla con mejilla con el padre; corazones (chime 16,2; sparkle 18,0).
+MÚSICA: s.song calm/warm 66 bpm 0-7,6 · playful/pop 104 bpm 7,6-12 · tender/warm 80 bpm 12-15,6 · tender/hope 90 bpm 15,6-20. Audio suave, -14,0 LUFS, pico -2,0 dBFS.
+PORTADA: segundo 3,2 (susto de la hija y padre iluminado desde abajo).
