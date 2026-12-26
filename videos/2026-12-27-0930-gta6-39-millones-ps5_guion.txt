@@ -15,9 +15,9 @@ GUION (voz leída / subtítulo en pantalla / tarjeta)
 05. VOZ: Diecisiete coma cuatro horas.
     SUB: 17,4 horas de media.
     TARJETA: (2.1, '17,4 H', [('MEDIA DE', 150, (255, 255, 255)), ('17,4 H', 220, (255, 160, 60))], 'por jugador')
-06. VOZ: Seiscientos ochenta y tres.
-    SUB: 683 millones de horas.
-    TARJETA: (2.1, '683 M H', [('SUMAN', 150, (255, 255, 255)), ('683 M H', 200, (255, 225, 80))], 'millones de horas jugadas')
+06. VOZ: Setenta y ocho mil años.
+    SUB: 78.000 años de horas.
+    TARJETA: (2.1, '78.000', [('78.000', 200, (255, 225, 80)), ('AÑOS', 200, (255, 255, 255))], 'casi: 683 millones de horas, cálculo')
 07. VOZ: Sin contar Xbox.
     SUB: Sin contar Xbox.
     TARJETA: (2.1, 'SIN XBOX', [('SIN', 150, (255, 255, 255)), ('XBOX', 220, (160, 255, 120))], 'solo cuenta PlayStation 5')
