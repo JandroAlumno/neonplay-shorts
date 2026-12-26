@@ -8,7 +8,8 @@ import sys, os, math, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..'))
 from lib2d import *
-spec = importlib.util.spec_from_file_location('gall', os.path.join(HERE, '2026-12-26-piloto-narrado-galletas-abuela.py'))
+# funciona igual desde luna/pilotos/ o copiado a luna/historias/ (cocina, cámara y estilo salen siempre del piloto de las galletas)
+spec = importlib.util.spec_from_file_location('gall', os.path.join(HERE, '..', 'pilotos', '2026-12-26-piloto-narrado-galletas-abuela.py'))
 G = importlib.util.module_from_spec(spec); spec.loader.exec_module(G)
 track, spline, eio, eout, ein, eback = G.track, G.spline, G.eio, G.eout, G.ein, G.eback
 face_at, walker, world_to_local, word_times = G.face_at, G.walker, G.world_to_local, G.word_times

@@ -1,10 +1,11 @@
-# Historias 2D sin palabras (Luna en Pánico)
+# Historias 2D (Luna en Pánico)
 
 Desde el 20 dic 2026, Claude produce **3 historias al día** con este sistema (piloto A elegido por Alejandro).
+**Desde las historias del 28 dic: 1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL sin palabras + 1 NOVATO vs PRO** (ver «Reparto diario»).
 Jandrito las sube a TikTok y YouTube.
 
 ## PRUEBA 7 DÍAS: primer fotograma emocional (vídeos del 27 dic 2026 al 2 ene 2027; aprobada por Alejandro el 26 dic)
-Siguen siendo 3 historias al día. El esfuerzo que se ahorra en gaming (2 al día en vez de 5) va SOLO a mejorar el fotograma 0, no a hacer más vídeos.
+Siguen siendo 3 historias al día. En la rubbish narrada, el fotograma 0 es la cara de la abuela justo antes del gag. El esfuerzo que se ahorra en gaming (2 al día en vez de 5) va SOLO a mejorar el fotograma 0, no a hacer más vídeos.
 - Fotograma 0 = primer plano de la cara con la emoción ya en su punto (llanto con `tear`, miedo o pánico con `sweat`, ojos y boca muy abiertos).
   La cara ocupa al menos la mitad del ancho (zoom ~3,5-4,5 sobre la cara; el 27 dic se usó 4,3 y 3,7), en el tercio superior, sin nada encima.
   El problema se intuye en un borde. El plano se abre hacia ~0,8 s.
@@ -45,10 +46,32 @@ Tendencias → Guionista → Voz y sonido → Animación y montaje → Miniatura
 ## Reglas
 - PRIORIDAD GANCHO (desde los vídeos del 23 dic, aprobado por Alejandro): la historia empieza EN MITAD DEL PROBLEMA, sin presentación. Fotograma 0 = cara grande (zoom 1,6-2 sobre la cara), emoción exagerada (wow/strain/sad con sudor o lágrima) y el conflicto ya visible (algo se rompe, se congela, se cae, llega tarde). Situaciones cotidianas muy reconocibles con problema instantáneo (modelo: wifi congelado). Repetir patrones que funcionan en vez de variar al azar. El final enlaza con el primer plano (misma cara/encuadre, ahora resuelto) para el bucle. Anota en la nota del día el patrón de gancho usado.
 - GANCHO VISUAL EN EL PRIMER SEGUNDO (desde el 22 dic, por los datos de TikTok del 21 dic: tiran los virales con impacto inmediato tipo «OMG»): el fotograma 0 ya muestra la situación más llamativa (cara de sorpresa enorme en primer plano, algo que se cae o explota, un contraste exagerado), con zoom rápido o golpe de cámara en el segundo 0-1; nada de planos de presentación tranquilos al principio. La emoción (abuela, ternura) debe leerse clara en la cara del personaje.
-- Sin palabras ni texto en pantalla. 18-22 s, 1080x1920, 30 fps. Música y efectos solo sintetizados (sin terceros).
+- EMOCIONAL y NOVATO vs PRO: sin palabras ni texto en pantalla, 18-22 s, 1080x1920, 30 fps. La RUBBISH NARRADA dura unos 15 s y lleva voz en off que pone Jandrito (ver su formato). Música y efectos solo sintetizados (sin terceros).
 - Mini-historia cotidiana con planteamiento, problema, giro y final que se siente (ternura, alivio, risa). Mucho movimiento: cámara siempre en marcha, personajes que andan, gesticulan y reaccionan.
-- Varía personajes y escenarios cada día; la abuela es recurrente; Luna, como mucho 1 de las 3.
+- Varía personajes y escenarios cada día. La abuela es recurrente: sale siempre en la rubbish narrada y puede salir también en la emocional. Luna, como mucho 1 de las 3.
 - Reutiliza la librería: añadir personajes o escenarios nuevos cuesta uso; hazlo solo cuando la historia lo necesite y anótalo.
+
+## Reparto diario (desde las historias del 28 dic 2026; decisión de Alejandro del 26 dic: «1 rubbish narrada al día, resto como ahora»)
+1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL sin palabras + 1 NOVATO vs PRO.
+
+## Formato RUBBISH NARRADA (1 de las 3 historias diarias desde el 28 dic; modelo: «El moño cohete», aprobado por Alejandro el 26 dic)
+Historia rápida y absurda de la abuela, «que la veas, te rías y te olvides». Sin moraleja ni ternura y sin pausas largas.
+- Unos 15 s (14-16 s). El GAG visual absurdo llega en los primeros 2 s (en el modelo, el estornudo y el moño cohete a los 0,5 s). Fotograma 0: primer plano de la abuela justo antes del gag.
+- La historia es gag → consecuencia → remate tonto: el gag rebota de forma más absurda todavía. En el modelo, la nieta le devuelve el moño… con sus coletas. El último plano vuelve al encuadre del fotograma 0 para el bucle.
+- La abuela lo cuenta en primera persona, con voz en off seca y pícara: 4-6 frases cortas de 1,2-2,5 s cada una (unas 4 sílabas por segundo). La primera frase entra después del gag (hacia 1,1 s). Las frases comentan lo que ya se ha visto.
+- El vídeo va SIN voz y SIN subtítulos: Jandrito pone la voz (no lleva subtítulos). Se entrega `videos/luna/<nombre>_guion.txt` con cada frase y su inicio y fin exactos (±0,1 s), lo que se ve en cada una y los efectos.
+- Música playful más baja, que baja otros 8 dB durante cada frase. Efectos en el gag y en el remate. Audio final con limitador (no saturación), unos -14 LUFS y pico <= -1,5 dBFS.
+- PLANTILLA: copia `luna/pilotos/2026-12-26-piloto-rubbish-mono-abuela.py` a `luna/historias/AAAA-MM-DD-HHMM-tema-rubbish.py`. Ya trae cocina, cámara continua (spline), easing con anticipación, contorno, luz y sombras, `styled2` (extras con contorno), `burst`, `puff`, `speed_lines`, `arc_path`, guion y mezcla de audio. Sale en `videos/luna/` y no en `pilotos/`, y no hace falta el `_palabras.srt`. Cambia la historia; reutiliza la cocina o los escenarios de `lib2d.py`.
+- Sigue la REVISIÓN DE FALLOS GRÁFICOS de abajo.
+
+## Revisión de fallos gráficos fotograma a fotograma (OBLIGATORIA en las 3 historias desde el 28 dic)
+Además de la revisión de siempre, mira `contact_sheet(frame, DUR, '/tmp/hoja.jpg', n=24, cols=6)` y los fotogramas del gag y del remate a tamaño completo. Busca y corrige:
+- Manos y brazos que cruzan la cara o el cuerpo, brazos en cruz o en diagonal sin motivo, manos que no tocan lo que agarran y brazos que no llegan. Los brazos de la nieta son cortos: no llega a su cabeza ni a la encimera.
+- Objetos que atraviesan cuerpos o quedan dibujados delante cuando deberían ir detrás. El orden de dibujo importa.
+- Caras tapadas por efectos (estallidos, humo, corazones, líneas de velocidad), caras cortadas por el borde y parpadeos en el fotograma 0.
+- Proporciones: personajes, objetos y peinados a escala, y pelo o accesorios que tapan los ojos o las gafas.
+- Cambios bruscos: caras que saltan sin parpadeo, pasos que patinan y objetos que aparecen o desaparecen de golpe.
+Máximo 2 pasadas de corrección por vídeo. Anota en la nota del día qué fallos corregiste.
 
 ## Formato NOVATO vs PRO (desde el 22 dic, 1 de las 3 historias diarias)
 Idea del tutorial de @martivegara.yt que pasó Alejandro. Dos muñecos hacen la MISMA tarea cotidiana a la vez en pantalla partida:
