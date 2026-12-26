@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Doce coma ocho o diecinueve?
+    SUB: ¿12,8 M o 19 M?
+    TARJETA: (2.1, '¿12,8 M O', [('¿12,8 M O', 190, (255, 225, 80)), ('19 M?', 230, (255, 255, 255))], 'conciertos: Roblox y Fortnite')
+02. VOZ: Conciertos virtuales.
+    SUB: Conciertos virtuales.
+    TARJETA: (2.1, 'CONCIERTOS', [('CONCIERTOS', 150, (255, 255, 255)), ('VIRTUALES', 150, (70, 230, 255))], 'Roblox contra Fortnite')
+03. VOZ: Doce coma ocho millones.
+    SUB: 12,8 millones.
+    TARJETA: (2.1, 'ROBLOX', [('ROBLOX', 200, (70, 230, 255)), ('12,8 M', 230, (160, 255, 120))], 'a la vez con Bruno Mars')
+04. VOZ: Con Bruno Mars.
+    SUB: Con Bruno Mars.
+    TARJETA: (2.1, 'BRUNO MARS', [('EN ENERO', 150, (255, 255, 255)), ('BRUNO MARS', 130, (255, 79, 163))], 'en Steal a Brainrot')
+05. VOZ: Récord Guinness.
+    SUB: Récord Guinness.
+    TARJETA: (2.1, 'GUINNESS', [('RÉCORD', 160, (255, 255, 255)), ('GUINNESS', 150, (255, 225, 80))], 'según Roblox')
+06. VOZ: El otro: diecinueve millones.
+    SUB: El otro: 19 millones.
+    TARJETA: (2.1, 'DIECINUEVE', [('EL OTRO', 150, (255, 255, 255)), ('19 M', 230, (255, 160, 60))], 'jugadores, según Epic')
+07. VOZ: Con Drake.
+    SUB: Con Drake.
+    TARJETA: (2.1, 'DRAKE', [('CON', 150, (255, 255, 255)), ('DRAKE', 220, (255, 79, 163))], '5 de diciembre, final de capítulo')
+08. VOZ: No se miden igual.
+    SUB: No se miden igual.
+    TARJETA: (2.1, 'DISTINTO', [('NO SE MIDEN', 100, (255, 255, 255)), ('IGUAL', 210, (255, 79, 163))], 'a la vez frente a jugadores del evento')
+09. VOZ: Cifras de las empresas.
+    SUB: Cifras de las empresas.
+    TARJETA: (2.1, 'SIN AUDITAR', [('CIFRAS DE', 130, (255, 255, 255)), ('LAS EMPRESAS', 100, (255, 79, 163))], 'Roblox y Epic')
+10. VOZ: ¿Cuál fue mejor?
+    SUB: ¿Cuál fue mejor?
+    TARJETA: (2.1, '¿CUÁL?', [('¿CUÁL', 150, (255, 255, 255)), ('FUE MEJOR?', 150, (160, 255, 120))], 'dime tu favorito')
+11. VOZ: ¿Doce coma ocho o diecinueve?
+    SUB: ¿12,8 M o 19 M?
+    TARJETA: (2.1, '¿12,8 M O', [('¿12,8 M O', 190, (255, 225, 80)), ('19 M?', 230, (255, 255, 255))], 'conciertos: Roblox y Fortnite')
+12. VOZ: Dime tu concierto.
+    SUB: Dime tu concierto.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU CONCIERTO', 100, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

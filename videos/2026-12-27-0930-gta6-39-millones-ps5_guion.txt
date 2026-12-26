@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Treinta y nueve millones?
+    SUB: ¿39 millones en PS5?
+    TARJETA: (2.1, '¿39 M EN', [('¿39 M EN', 210, (255, 225, 80)), ('PS5?', 230, (255, 255, 255))], 'jugadores únicos, según Sony')
+02. VOZ: Solo en PlayStation.
+    SUB: Solo en PlayStation 5.
+    TARJETA: (2.1, 'SOLO PS5', [('SOLO EN', 150, (255, 255, 255)), ('PS5', 230, (70, 230, 255))], 'GTA 6 en PlayStation 5')
+03. VOZ: Treinta y nueve millones.
+    SUB: 39 millones.
+    TARJETA: (2.1, '39 M', [('39 M', 230, (160, 255, 120)), ('JUGADORES', 120, (255, 255, 255))], 'más de 39 millones únicos')
+04. VOZ: Según Sony.
+    SUB: Según Sony.
+    TARJETA: (2.1, 'SEGÚN SONY', [('SEGÚN', 150, (255, 255, 255)), ('SONY', 200, (255, 79, 163))], 'blog de PlayStation, 23 de noviembre')
+05. VOZ: Diecisiete coma cuatro horas.
+    SUB: 17,4 horas de media.
+    TARJETA: (2.1, '17,4 H', [('MEDIA DE', 150, (255, 255, 255)), ('17,4 H', 220, (255, 160, 60))], 'por jugador')
+06. VOZ: Seiscientos ochenta y tres.
+    SUB: 683 millones de horas.
+    TARJETA: (2.1, '683 M H', [('SUMAN', 150, (255, 255, 255)), ('683 M H', 200, (255, 225, 80))], 'millones de horas jugadas')
+07. VOZ: Sin contar Xbox.
+    SUB: Sin contar Xbox.
+    TARJETA: (2.1, 'SIN XBOX', [('SIN', 150, (255, 255, 255)), ('XBOX', 220, (160, 255, 120))], 'solo cuenta PlayStation 5')
+08. VOZ: Y récord a la vez.
+    SUB: Y récord a la vez.
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 180, (70, 230, 255)), ('A LA VEZ', 130, (255, 255, 255))], 'el mayor de PlayStation')
+09. VOZ: Sony no da la cifra.
+    SUB: Sony no da la cifra.
+    TARJETA: (2.1, 'SIN CIFRA', [('SONY NO', 150, (255, 255, 255)), ('DA LA CIFRA', 110, (255, 79, 163))], 'solo dice que es récord')
+10. VOZ: ¿Cuántas horas llevas?
+    SUB: ¿Cuántas horas llevas?
+    TARJETA: (2.1, '¿Y TÚ?', [('¿CUÁNTAS', 150, (255, 255, 255)), ('HORAS LLEVAS?', 100, (160, 255, 120))], 'dime tu cifra')
+11. VOZ: ¿Treinta y nueve millones?
+    SUB: ¿39 millones en PS5?
+    TARJETA: (2.1, '¿39 M EN', [('¿39 M EN', 210, (255, 225, 80)), ('PS5?', 230, (255, 255, 255))], 'jugadores únicos, según Sony')
+12. VOZ: Dime tu cifra.
+    SUB: Dime tu cifra.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU CIFRA', 150, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

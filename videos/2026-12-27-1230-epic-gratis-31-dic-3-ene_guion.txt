@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Treinta y uno o tres?
+    SUB: ¿31 de dic. o 3 de ene.?
+    TARJETA: (2.1, '¿31 DIC O', [('¿31 DIC O', 190, (255, 225, 80)), ('3 ENE?', 230, (255, 255, 255))], 'dos juegos gratis, dos fechas')
+02. VOZ: Dos juegos gratis.
+    SUB: Dos juegos gratis.
+    TARJETA: (2.1, 'GRATIS', [('2 JUEGOS', 160, (255, 255, 255)), ('GRATIS', 220, (160, 255, 120))], 'en Epic Games Store')
+03. VOZ: Uno acaba el treinta y uno.
+    SUB: Uno acaba el 31 de dic.
+    TARJETA: (2.1, 'BUNNYHOP', [('BUNNYHOP', 170, (70, 230, 255)), ('31 DIC', 230, (255, 225, 80))], 'hasta las 23:00, hora peninsular')
+04. VOZ: Es un conejo tranquilo.
+    SUB: Es un conejo tranquilo.
+    TARJETA: (2.1, 'UN CONEJO', [('UN CONEJO', 150, (255, 255, 255)), ('EN SU VALLE', 120, (255, 79, 163))], 'plataformas tranquilo, PC y Mac')
+05. VOZ: El otro es de terror.
+    SUB: El otro es de terror.
+    TARJETA: (2.1, 'TERROR', [('OTRO DE', 150, (255, 255, 255)), ('TERROR', 200, (255, 79, 163))], 'Courier of the Dead')
+06. VOZ: Acaba el tres de enero.
+    SUB: Acaba el 3 de enero.
+    TARJETA: (2.1, '3 ENE', [('HASTA EL', 150, (255, 255, 255)), ('3 ENE', 230, (255, 160, 60))], 'según webs de ofertas')
+07. VOZ: Son tuyos para siempre.
+    SUB: Son tuyos para siempre.
+    TARJETA: (2.1, 'PARA SIEMPRE', [('PARA', 150, (255, 255, 255)), ('SIEMPRE', 200, (160, 255, 120))], 'si los reclamas, son tuyos')
+08. VOZ: Reclámalos ya.
+    SUB: Reclámalos ya.
+    TARJETA: (2.1, 'RECLAMA', [('RECLÁMALOS', 130, (255, 225, 80)), ('YA', 230, (255, 255, 255))], 'con cuenta gratis de Epic')
+09. VOZ: Mira la fecha en Epic.
+    SUB: Mira la fecha en Epic.
+    TARJETA: (2.1, 'COMPRUEBA', [('MIRA LA', 150, (255, 255, 255)), ('FECHA', 200, (255, 79, 163))], 'en la tienda de Epic, según el país')
+10. VOZ: ¿Cuál bajas primero?
+    SUB: ¿Cuál bajas primero?
+    TARJETA: (2.1, '¿CUÁL?', [('¿CUÁL', 150, (255, 255, 255)), ('PRIMERO?', 170, (160, 255, 120))], 'cuéntalo')
+11. VOZ: ¿Treinta y uno o tres?
+    SUB: ¿31 de dic. o 3 de ene.?
+    TARJETA: (2.1, '¿31 DIC O', [('¿31 DIC O', 190, (255, 225, 80)), ('3 ENE?', 230, (255, 255, 255))], 'dos juegos gratis, dos fechas')
+12. VOZ: Dime cuál eliges.
+    SUB: Dime cuál eliges.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('CUÁL ELIGES', 120, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

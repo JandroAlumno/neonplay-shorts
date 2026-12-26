@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Treinta y nueve o diecinueve?
+    SUB: ¿39 M o 19 M?
+    TARJETA: (2.1, '¿39 M O', [('¿39 M O', 200, (255, 225, 80)), ('19 M?', 230, (255, 255, 255))], 'GTA 6 en PS5 o Drake en Fortnite')
+02. VOZ: Debate de cifras.
+    SUB: Debate de cifras.
+    TARJETA: (2.1, 'DEBATE', [('DEBATE', 200, (70, 230, 255)), ('DE CIFRAS', 150, (255, 255, 255))], 'ordénalas en comentarios')
+03. VOZ: Treinta y nueve millones.
+    SUB: 39 millones, PlayStation.
+    TARJETA: (2.1, '39 M', [('39 M', 230, (255, 225, 80)), ('GTA 6 EN PS5', 110, (255, 255, 255))], 'jugadores únicos, según Sony')
+04. VOZ: Ciento treinta millones.
+    SUB: 130 millones, Roblox.
+    TARJETA: (2.1, '130 M', [('130 M', 230, (160, 255, 120)), ('ROBLOX', 150, (70, 230, 255))], 'usuarios activos al día')
+05. VOZ: Doce coma ocho millones.
+    SUB: 12,8 millones, Roblox.
+    TARJETA: (2.1, '12,8 M', [('12,8 M', 230, (255, 160, 60)), ('BRUNO MARS', 120, (255, 255, 255))], 'a la vez en Roblox, récord Guinness')
+06. VOZ: Diecinueve millones, Drake.
+    SUB: 19 millones, Drake.
+    TARJETA: (2.1, '19 M', [('19 M', 230, (255, 79, 163)), ('DRAKE', 150, (255, 255, 255))], 'en el concierto de Fortnite, según Epic')
+07. VOZ: Setenta y ocho mil años.
+    SUB: 78.000 años.
+    TARJETA: (2.1, '78.000', [('78.000', 200, (255, 225, 80)), ('AÑOS', 200, (255, 255, 255))], 'de horas de GTA 6 en PS5, cálculo')
+08. VOZ: Ordénalas del uno al cinco.
+    SUB: Ordénalas del 1 al 5.
+    TARJETA: (2.1, 'TÚ ORDENAS', [('TÚ ORDENAS', 110, (255, 255, 255)), ('LAS 5', 230, (70, 230, 255))], 'del uno al cinco')
+09. VOZ: Cifras de sus empresas.
+    SUB: Cifras de sus empresas.
+    TARJETA: (2.1, 'SUS CIFRAS', [('CIFRAS', 150, (255, 255, 255)), ('DE SUS EMPRESAS', 90, (255, 79, 163))], 'Sony, Roblox y Epic')
+10. VOZ: ¿Cuál flipa más?
+    SUB: ¿Cuál flipa más?
+    TARJETA: (2.1, '¿CUÁL?', [('¿CUÁL', 150, (255, 255, 255)), ('FLIPA MÁS?', 160, (160, 255, 120))], 'tú decides')
+11. VOZ: ¿Treinta y nueve o diecinueve?
+    SUB: ¿39 M o 19 M?
+    TARJETA: (2.1, '¿39 M O', [('¿39 M O', 200, (255, 225, 80)), ('19 M?', 230, (255, 255, 255))], 'GTA 6 en PS5 o Drake en Fortnite')
+12. VOZ: Ordénalas en comentarios.
+    SUB: Ordénalas en comentarios.
+    TARJETA: (2.1, 'ORDÉNALAS', [('ORDÉNALAS', 130, (255, 255, 255)), ('YA', 220, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

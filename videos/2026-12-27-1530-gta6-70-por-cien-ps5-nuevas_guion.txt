@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Setenta por cien?
+    SUB: ¿70 por ciento?
+    TARJETA: (2.1, '¿70 % DE', [('¿70 % DE', 190, (255, 225, 80)), ('PS5 NUEVAS?', 150, (255, 255, 255))], 'empezaron con GTA 6')
+02. VOZ: De consolas nuevas.
+    SUB: De consolas nuevas.
+    TARJETA: (2.1, 'CONSOLAS', [('CONSOLAS', 150, (255, 255, 255)), ('NUEVAS', 210, (70, 230, 255))], 'recién conectadas a internet')
+03. VOZ: Empezó con Ge Te A seis.
+    SUB: Empezó con GTA 6.
+    TARJETA: (2.1, 'EL 70 %', [('EL 70 %', 200, (160, 255, 120)), ('GTA 6', 230, (255, 225, 80))], 'fue su primer juego')
+04. VOZ: Según Sony.
+    SUB: Según Sony.
+    TARJETA: (2.1, 'SEGÚN SONY', [('SEGÚN', 150, (255, 255, 255)), ('SONY', 200, (255, 79, 163))], 'comunicado del 23 de noviembre')
+05. VOZ: Récord en un día.
+    SUB: Récord en un día.
+    TARJETA: (2.1, 'RÉCORD', [('RÉCORD', 180, (255, 160, 60)), ('EN UN DÍA', 130, (255, 255, 255))], 'más consolas nuevas conectadas')
+06. VOZ: Desde su lanzamiento.
+    SUB: Desde su lanzamiento.
+    TARJETA: (2.1, 'DESDE EL', [('DESDE EL', 130, (255, 255, 255)), ('LANZAMIENTO', 110, (70, 230, 255))], 'de la PS5, salvo fiestas de fin de año')
+07. VOZ: Treinta y nueve millones.
+    SUB: 39 millones.
+    TARJETA: (2.1, '39 M', [('39 M', 230, (255, 225, 80)), ('JUGADORES', 130, (255, 255, 255))], 'únicos en PS5')
+08. VOZ: Setenta y ocho mil años.
+    SUB: 78.000 años.
+    TARJETA: (2.1, '78.000', [('CASI', 150, (255, 255, 255)), ('78.000 AÑOS', 130, (255, 160, 60))], '683 millones de horas, cálculo')
+09. VOZ: Cifras de Sony.
+    SUB: Cifras de Sony.
+    TARJETA: (2.1, 'DE SONY', [('CIFRAS', 150, (255, 255, 255)), ('DE SONY', 200, (255, 79, 163))], 'no son de Rockstar')
+10. VOZ: ¿Fue tu caso?
+    SUB: ¿Fue tu caso?
+    TARJETA: (2.1, '¿FUE TU CASO?', [('¿FUE TU', 150, (255, 255, 255)), ('CASO?', 200, (160, 255, 120))], '¿empezaste tu PS5 con GTA 6?')
+11. VOZ: ¿Setenta por cien?
+    SUB: ¿70 por ciento?
+    TARJETA: (2.1, '¿70 % DE', [('¿70 % DE', 190, (255, 225, 80)), ('PS5 NUEVAS?', 150, (255, 255, 255))], 'empezaron con GTA 6')
+12. VOZ: Dime tu primer juego.
+    SUB: Dime tu primer juego.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU PRIMER JUEGO', 90, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
