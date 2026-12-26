@@ -3,6 +3,16 @@
 Desde el 20 dic 2026, Claude produce **3 historias al día** con este sistema (piloto A elegido por Alejandro).
 Jandrito las sube a TikTok y YouTube.
 
+## PRUEBA 7 DÍAS: primer fotograma emocional (vídeos del 27 dic 2026 al 2 ene 2027; aprobada por Alejandro el 26 dic)
+Siguen siendo 3 historias al día. El esfuerzo que se ahorra en gaming (2 al día en vez de 5) va SOLO a mejorar el fotograma 0, no a hacer más vídeos.
+- Fotograma 0 = primer plano de la cara con la emoción ya en su punto (llanto con `tear`, miedo o pánico con `sweat`, ojos y boca muy abiertos).
+  La cara ocupa al menos la mitad del ancho (zoom ~3,5-4,5 sobre la cara; el 27 dic se usó 4,3 y 3,7), en el tercio superior, sin nada encima.
+  El problema se intuye en un borde. El plano se abre hacia ~0,8 s.
+- La emoción está en la cara, no en un objeto: un móvil, reloj o pantalla puede salir, pero nunca como protagonista del fotograma 0.
+- Pasada extra solo del fotograma 0 (máximo 1 por vídeo, además de las de revisión): `render(frame, '/tmp/f0', DUR, stills=[0.0, 0.5])`,
+  mírala a tamaño completo y pregúntate si la emoción se entiende en 0,3 s en un móvil. Si no: más zoom, más lágrima o sudor, más contraste en la cara.
+- En historial.md anota por historia: zoom del fotograma 0, emoción y ancho aproximado de la cara.
+
 ## Roles (equipo de producción, desde el 21 dic; tabla completa en neonplay/README.md del proyecto)
 Tendencias → Guionista → Voz y sonido → Animación y montaje → Miniatura → (Jandrito: publicación) → (Jandrito recoge datos, Claude los anota).
 - Tendencias: antes de escribir, lee aprendizajes.md e historial.md (datos de TikTok/YouTube) y no repitas historia ni tarea.
