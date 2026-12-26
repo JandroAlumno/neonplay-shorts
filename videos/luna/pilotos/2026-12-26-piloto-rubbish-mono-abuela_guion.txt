@@ -1,0 +1,46 @@
+PILOTO RUBBISH CONTENT · «El moño cohete» · abuela en primera persona · 15,4 s · 1080x1920 · 30 fps
+NO PUBLICAR: demo para Alejandro. El vídeo va SIN voz y SIN subtítulos: los pone Jandrito con estos tiempos.
+
+VOZ: abuela pícara y seca, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas.
+No hay voz antes de 1,15 s: el gag (estornudo + moño cohete en 0,5 s) va solo con el sonido.
+Empieza cada frase en su segundo (±0,1 s) y acaba antes del «fin». «…» = pausa de ~0,3 s.
+
+FRASES (inicio – fin · texto · qué se ve)
+ 1.15 –  2.55 s · Estornudé. Adiós, moño.
+                 (la abuela, ya sin moño, se toca la cabeza (el estornudo y el moño cohete son en 0,5 s))
+ 4.85 –  6.05 s · Aterrizó en mi nieta.
+                 (el moño cae del cielo y aterriza en la cabeza de la nieta (4,66 s))
+ 6.45 –  8.25 s · Le dije: «Devuélvemelo».
+                 (la abuela la señala muy seria; la nieta se toca el moño, contenta, y luego hace pucheros)
+10.70 – 13.20 s · Y me lo devolvió… con intereses.
+                 (la nieta estornuda (9,4 s): el moño y sus dos coletas vuelan a la cabeza de la abuela (10,3-10,54 s))
+13.50 – 15.00 s · Ahora soy tendencia.
+                 (primer plano final de la abuela con moño y dos coletas, haciendo «te lo dije» con la mano)
+
+SUBTÍTULOS PALABRA A PALABRA (inicio – fin · palabra); también en _palabras.srt y _frases.srt
+ 1.15 –  1.77  Estornudé.
+ 1.77 –  2.24  Adiós,
+ 2.24 –  2.55  moño.
+ 4.85 –  5.45  Aterrizó
+ 5.45 –  5.60  en
+ 5.60 –  5.75  mi
+ 5.75 –  6.05  nieta.
+ 6.45 –  6.65  Le
+ 6.65 –  7.05  dije:
+ 7.05 –  8.25  «Devuélvemelo».
+10.70 – 10.88  Y
+10.88 – 11.07  me
+11.07 – 11.25  lo
+11.25 – 11.98  devolvió…
+12.28 – 12.47  con
+12.47 – 13.20  intereses.
+13.50 – 14.14  Ahora
+14.14 – 14.36  soy
+14.36 – 15.00  tendencia.
+
+ZONA SEGURA DE SUBTÍTULOS: franja y 1450-1650 px, centrados, máximo 3 palabras a la vez.
+Si la voz grabada va a otro ritmo, sincroniza con el audio real (p. ej., transcriptor de CapCut), no con esta tabla.
+
+MÚSICA: playful/pop 124 bpm, baja 8 dB en cada frase. Efectos: estornudo 0,45-0,55 (swoosh+pop), caída 4,05 y aterrizaje 4,66,
+estornudo de la nieta 9,38-9,42, tres «pop» al llegar moño y coletas 10,30 · 10,42 · 10,54, sparkle 10,95, chime 13,5, pasos 2,45-3,6.
+PORTADA: segundo 0,62 (estallido del estornudo con el moño saliendo disparado).
