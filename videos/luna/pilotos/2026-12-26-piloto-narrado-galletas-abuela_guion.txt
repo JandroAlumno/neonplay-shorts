@@ -1,0 +1,73 @@
+PILOTO NARRADO · «Las galletas quemadas» · abuela en primera persona · 27,5 s · 1080x1920 · 30 fps
+NO PUBLICAR: demo para Alejandro. El vídeo va SIN voz y SIN subtítulos: los pone Jandrito con estos tiempos.
+
+VOZ: abuela, cálida y tranquila, como contándoselo a alguien en la cocina; sonriendo en la última frase.
+Empieza cada frase en su segundo exacto (tolerancia ±0,15 s) y no pases del «fin»: después viene acción sin voz.
+«…» = pausa breve (~0,3 s). Ritmo aproximado: 4 sílabas por segundo.
+
+FRASES (inicio – fin · texto · qué se ve)
+ 0.35 –  3.05 s · Ay… se me han quemado las galletas.
+                 (primer plano de la abuela agobiada, humo del horno; la cámara se aleja a la cocina)
+ 5.00 –  7.40 s · Eran la receta de mi madre.
+                 (abre el horno (nube de humo) y saca la bandeja de galletas negras; la deja en la encimera)
+ 7.90 – 10.70 s · Y justo entonces… llegó mi nieta.
+                 (entra la nieta por la derecha, huele y se sorprende; la abuela la mira pillada)
+11.00 – 12.70 s · Yo quise esconderlas…
+                 (la abuela tapa la bandeja con el paño de cuadros y sonríe forzada)
+16.00 – 18.80 s · Pero se comió una… y sonrió.
+                 (tras la pausa del mordisco (12,7-16,0 sin voz: la nieta levanta el paño, coge una, cruje en 14,4), salta feliz con el pulgar arriba)
+19.20 – 22.40 s · «Abuela, saben a tu casa», me dijo.
+                 (la nieta la abraza; a la abuela se le escapa una lágrima de alegría y se la seca)
+23.30 – 26.40 s · Las cosas buenas no tienen que salir perfectas.
+                 (la cámara vuelve despacio al primer plano de la abuela, ahora feliz (bucle con el principio))
+
+SUBTÍTULOS PALABRA A PALABRA (inicio – fin · palabra); también en _palabras.srt y _frases.srt
+ 0.35 –  0.57  Ay…
+ 0.87 –  1.09  se
+ 1.09 –  1.30  me
+ 1.30 –  1.52  han
+ 1.52 –  2.18  quemado
+ 2.18 –  2.40  las
+ 2.40 –  3.05  galletas.
+ 5.00 –  5.48  Eran
+ 5.48 –  5.72  la
+ 5.72 –  6.44  receta
+ 6.44 –  6.68  de
+ 6.68 –  6.92  mi
+ 6.92 –  7.40  madre.
+ 7.90 –  8.13  Y
+ 8.13 –  8.58  justo
+ 8.58 –  9.26  entonces…
+ 9.56 – 10.02  llegó
+10.02 – 10.25  mi
+10.25 – 10.70  nieta.
+11.00 – 11.20  Yo
+11.20 – 11.60  quise
+11.60 – 12.40  esconderlas…
+16.00 – 16.42  Pero
+16.42 – 16.62  se
+16.62 – 17.25  comió
+17.25 – 17.67  una…
+17.97 – 18.18  y
+18.18 – 18.80  sonrió.
+19.20 – 20.00  «Abuela,
+20.00 – 20.53  saben
+20.53 – 20.80  a
+20.80 – 21.07  tu
+21.07 – 21.60  casa»,
+21.60 – 21.87  me
+21.87 – 22.40  dijo.
+23.30 – 23.52  Las
+23.52 – 23.96  cosas
+23.96 – 24.41  buenas
+24.41 – 24.63  no
+24.63 – 25.07  tienen
+25.07 – 25.29  que
+25.29 – 25.74  salir
+25.74 – 26.40  perfectas.
+
+ZONA SEGURA DE SUBTÍTULOS: franja y 1450-1650 px, centrados, máximo 3 palabras a la vez.
+Si la voz real dura más o menos, ajusta cada palabra al audio grabado (p. ej., con el transcriptor de CapCut), no a esta tabla.
+
+MÚSICA: tender/warm 72 bpm (0-15,6 s) y tender/hope 80 bpm (15,4-27,5 s), baja 9 dB en cada frase. Efectos suaves: swoosh 0,1 · thud 3,95 (puerta del horno) · swoosh 4,05 (humo) · pop 6,45 · swoosh 10,95 (paño) · pop 11,4 · thud+pop 14,42 (crujido) · sparkle 15,9 · chime 19,5 · pasos 7,5-9,9.
+PORTADA: segundo 0,0 (cara de la abuela agobiada con humo).

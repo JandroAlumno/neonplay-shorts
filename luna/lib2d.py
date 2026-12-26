@@ -175,14 +175,15 @@ def person(ctx, P):
     k = P['kind']; c = cfg(P)
     ctx.save(); ctx.translate(P['x'] + P.get('shake', 0), P.get('y', FLOOR)); ctx.scale(P.get('s', 1), P.get('s', 1))
     crouch = P.get('crouch', 0.0); wph = P.get('walk', None); lift = P.get('lift', 0.0)
-    bob = -abs(math.sin(wph)) * 7 if wph is not None else 0
+    amp = P.get('walk_amp', 1.0)  # 0-1: amplitud del paso (para arrancar y parar sin saltos); por defecto 1 = igual que siempre
+    bob = -abs(math.sin(wph)) * 7 * amp if wph is not None else 0
     drop = crouch * 55
     hipy = c['hip'] + drop + bob - lift; shy = c['sh'] + drop * 1.1 + bob - lift; hcy = c['hc'] + drop * 1.1 + bob - lift
     ctx.save(); ctx.scale(1, 0.18); circle(ctx, 0, 0, c.get('shadow', 70), (0, 0, 0, 0.25 if lift < 1 and not P.get('dangle') else 0)); ctx.restore()
     for sx in (-1, 1):
         fx = sx * 22; fy = -lift
         if wph is not None:
-            fx += sx * math.sin(wph) * 26; fy -= max(0, sx * math.cos(wph)) * 14
+            fx += sx * math.sin(wph) * 26 * amp; fy -= max(0, sx * math.cos(wph)) * 14 * amp
         if P.get('dangle'):
             fy = hipy + 70 + math.sin(P['dangle'] + sx) * 6; fx = sx * 16 + math.sin(P['dangle'] * 1.3 + sx) * 10
         hx = sx * 22
