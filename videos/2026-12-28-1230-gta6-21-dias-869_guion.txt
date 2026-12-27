@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Veintiún días?
+    SUB: ¿21 días?
+    TARJETA: (2.1, '21 DÍAS', [('21 DÍAS', 190, (255, 225, 80)), ('VS 869', 190, (255, 255, 255)), ('×41', 230, (160, 255, 120))], 'GTA 6 frente a GTA 5, 60 M de copias')
+02. VOZ: Ochocientos sesenta y nueve.
+    SUB: Y 869 días.
+    TARJETA: (2.1, '869 DÍAS', [('GTA 5:', 150, (255, 255, 255)), ('869 DÍAS', 200, (255, 160, 60))], 'para llegar a 60 millones')
+03. VOZ: Cuarenta y una veces.
+    SUB: 41 veces más rápido.
+    TARJETA: (2.1, '×41', [('×41', 260, (160, 255, 120)), ('MÁS RÁPIDO', 120, (255, 255, 255))], '869 entre 21: cálculo propio')
+04. VOZ: Sesenta millones de copias.
+    SUB: 60 millones de copias.
+    TARJETA: (2.1, '60 M', [('60 M', 260, (255, 225, 80)), ('DE COPIAS', 130, (255, 255, 255))], 'GTA 6, en 21 días')
+05. VOZ: Es una estimación.
+    SUB: Es una estimación.
+    TARJETA: (2.1, 'ESTIMACIÓN', [('ES UNA', 150, (255, 255, 255)), ('ESTIMACIÓN', 140, (255, 79, 163))], 'de Alinea Analytics')
+06. VOZ: Sin confirmar.
+    SUB: Sin confirmar.
+    TARJETA: (2.1, 'SIN CONFIRMAR', [('SIN', 150, (255, 255, 255)), ('CONFIRMAR', 150, (70, 230, 255))], 'Take-Two y Rockstar no lo confirman')
+07. VOZ: Más de dos años.
+    SUB: Más de dos años.
+    TARJETA: (2.1, '2 AÑOS+', [('GTA 5:', 150, (255, 255, 255)), ('2 AÑOS+', 200, (255, 160, 60))], '869 días son más de dos años')
+08. VOZ: Nada oficial aún.
+    SUB: Nada oficial aún.
+    TARJETA: (2.1, 'OFICIAL', [('OFICIAL', 170, (160, 255, 120)), ('NO HAY', 150, (255, 255, 255))], 'cifra confirmada nueva')
+09. VOZ: ¿Será real?
+    SUB: ¿Será real?
+    TARJETA: (2.1, '¿REAL?', [('¿SERÁ', 150, (255, 255, 255)), ('REAL?', 220, (255, 79, 163))], 'dato estimado, no oficial')
+10. VOZ: ¿Tú lo crees?
+    SUB: ¿Tú lo crees?
+    TARJETA: (2.1, '¿Y TÚ?', [('¿LO', 150, (255, 255, 255)), ('CREES?', 220, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Veintiún días?
+    SUB: ¿21 días?
+    TARJETA: (2.1, '21 DÍAS', [('21 DÍAS', 190, (255, 225, 80)), ('VS 869', 190, (255, 255, 255)), ('×41', 230, (160, 255, 120))], 'GTA 6 frente a GTA 5, 60 M de copias')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

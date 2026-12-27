@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Catorce millones?
+    SUB: ¿14 millones?
+    TARJETA: (2.1, '14 M VS 13 M', [('14 M VS 13 M', 150, (255, 225, 80)), ('SOLO +1 M', 170, (160, 255, 120))], 'Roblox: dos juegos, pico a la vez')
+02. VOZ: Contra trece millones.
+    SUB: Contra 13 millones.
+    TARJETA: (2.1, '13 M', [('CONTRA', 130, (255, 255, 255)), ('13 M', 250, (70, 230, 255))], 'Steal a Brainrot')
+03. VOZ: Solo un millón más.
+    SUB: Solo 1 millón más.
+    TARJETA: (2.1, '+1 M', [('SOLO', 150, (255, 255, 255)), ('+1 M', 250, (160, 255, 120))], 'de diferencia')
+04. VOZ: Dos juegos de Roblox.
+    SUB: Dos juegos de Roblox.
+    TARJETA: (2.1, 'DOS JUEGOS', [('DOS JUEGOS', 140, (255, 255, 255)), ('DE ROBLOX', 150, (255, 79, 163))], 'Steal An Egg y Steal a Brainrot')
+05. VOZ: Más de catorce millones.
+    SUB: Más de 14 millones.
+    TARJETA: (2.1, '14 M+', [('MÁS DE', 130, (255, 255, 255)), ('14 M', 250, (255, 225, 80))], 'Steal An Egg')
+06. VOZ: Y trece millones.
+    SUB: Y 13 millones.
+    TARJETA: (2.1, '13 M', [('Y', 120, (255, 255, 255)), ('13 M', 250, (70, 230, 255))], 'Steal a Brainrot')
+07. VOZ: Jugadores a la vez.
+    SUB: Jugadores a la vez.
+    TARJETA: (2.1, 'A LA VEZ', [('JUGADORES', 130, (255, 255, 255)), ('A LA VEZ', 150, (255, 160, 60))], 'pico de cada juego')
+08. VOZ: Diecinueve de septiembre.
+    SUB: 19 de septiembre.
+    TARJETA: (2.1, '19 SEP', [('19 SEP', 220, (255, 225, 80)), ('EL PICO', 150, (255, 255, 255))], 'Steal An Egg, 2026')
+09. VOZ: Según Roblox.
+    SUB: Según Roblox.
+    TARJETA: (2.1, 'ROBLOX', [('SEGÚN', 140, (255, 255, 255)), ('ROBLOX', 190, (255, 79, 163))], 'Roblox Replay 2026')
+10. VOZ: ¿Cuál juegas tú?
+    SUB: ¿Cuál juegas tú?
+    TARJETA: (2.1, '¿CUÁL?', [('¿CUÁL', 150, (255, 255, 255)), ('JUEGAS TÚ?', 130, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Catorce millones?
+    SUB: ¿14 millones?
+    TARJETA: (2.1, '14 M VS 13 M', [('14 M VS 13 M', 150, (255, 225, 80)), ('SOLO +1 M', 170, (160, 255, 120))], 'Roblox: dos juegos, pico a la vez')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU JUEGO', 150, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
