@@ -1,0 +1,9 @@
+EMOCIONAL sin palabras · «El osito descosido» · madre e hija · salón · 20 s · 1080x1920 · 30 fps · sin voz ni texto
+FOTOGRAMA 0: primer plano de la hija llorando (zoom 3,9, cara ~52 % del ancho, tercio superior) con el osito en brazos y el brazo colgando de un hilo en el borde de abajo. El plano se abre hacia 0,6-1,6 s.
+0,0-3,4  La hija llora (lágrima) con el osito descosido; el brazo se balancea de un hilo con algodón.
+3,4-8,0  La madre llega por la derecha, se arrodilla y la hija le da el osito (5,6-6,2 s); la hija, ya sin llorar, mira con ojos como platos.
+8,0-12,6 La madre cose el brazo con hilo rosa (puntadas en cruz progresivas); la hija sonríe al final; corazones (11,9 s).
+12,6-16,0 El osito entero saluda con el brazo; la hija salta de alegría y abraza a su madre.
+16,0-20,0 BUCLE: vuelve al encuadre del fotograma 0, ahora feliz, con el osito entero con parche de corazón y corazones flotando.
+AUDIO: calm/warm 82 bpm (0-8 s), tender/hope 88 bpm (8-16 s), upbeat/hope 100 bpm (16-20 s). Efectos suaves: thud 0,05 · pasos 3,6/4,0/4,4 · pop 5,8 · chime 8,6 · pops de puntadas 9,6/10,4/11,2 · sparkle 11,9 · pop 12,7 · sparkle 14,3 · chime 16,4 · sparkle 18,0.
+PORTADA: segundo 0,0 (cara llorando con el osito roto). -14,0 LUFS, pico -2,0 dBFS.

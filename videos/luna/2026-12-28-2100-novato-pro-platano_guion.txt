@@ -1,0 +1,8 @@
+NOVATO vs PRO · «Pelar un plátano» · hombre (NOVATO) y mujer (PRO) · salón, pantalla partida · 20 s · 1080x1920 · 30 fps · únicas palabras en pantalla: NOVATO y PRO
+FOTOGRAMA 0: primer plano de la cara del novato (zoom 3,3, ~68 % del ancho de su mitad, ~34 % del total), sudor, ojos y dientes apretados, el plátano hecho puré entre sus manos; la pro, enfrente, con el plátano entero.
+0-5     Novato: aprieta y el plátano se le hace puré (trozos volando). Pro: pellizca el extremo y abre tres tiras (1,6-3,6 s); estrellitas.
+5-10    Novato: tira el puré al suelo y se sienta derrotado, llorando; asoma un plátano nuevo a su lado. Pro: enseña el plátano pelado y anima con el pulgar.
+10-15   Novato: mira a la pro, idea (bombilla), se levanta, coge el plátano, lo pellizca y lo abre con el truco. Pro: pulgar y gesto.
+15-20   BUCLE: encuadre del fotograma 0, el novato feliz con el plátano pelado y corazones; la pro con corazones.
+AUDIO: playful/pop 112 bpm (0-10 s), calm/warm 84 bpm (10-15 s), upbeat/hope 108 bpm (15-20 s). Efectos suaves: thud 0,05 y 6,4 · pops 1,4/2,6/3,4/11,0/12,9/13,5/14,1 · sparkle 3,8 y 14,6 · chime 12,4/16,4 · sparkle 18,0. Flashes de corte en 5, 10 y 15 s.
+PORTADA: segundo 0,0 (novato con el plátano hecho puré). -14,0 LUFS, pico -2,2 dBFS.
