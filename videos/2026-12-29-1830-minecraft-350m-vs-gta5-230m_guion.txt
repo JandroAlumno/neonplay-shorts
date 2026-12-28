@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: Trescientos cincuenta
+    SUB: 350
+    TARJETA: (2.1, '350 M', [('350 M', 230, (255, 225, 80)), ('VS 230 M', 200, (255, 255, 255)), ('+120 M', 210, (160, 255, 120))], 'Minecraft frente a GTA 5, copias vendidas')
+02. VOZ: Contra doscientos treinta.
+    SUB: Contra 230.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5:', 150, (255, 255, 255)), ('230 M', 230, (255, 160, 60))], 'copias vendidas, según Take-Two')
+03. VOZ: Ciento veinte millones más.
+    SUB: 120 millones más.
+    TARJETA: (2.1, '+120 M', [('+120 M', 240, (160, 255, 120)), ('DE DIFERENCIA', 110, (255, 255, 255))], '350 menos 230: cálculo propio')
+04. VOZ: Minecraft, el más vendido.
+    SUB: Minecraft, el más vendido.
+    TARJETA: (2.1, 'MINECRAFT', [('MINECRAFT', 130, (70, 230, 255)), ('350 M', 230, (160, 255, 120))], 'el más vendido de la historia')
+05. VOZ: Cifra de Mojang.
+    SUB: Cifra de Mojang.
+    TARJETA: (2.1, 'MOJANG', [('CIFRA', 150, (255, 255, 255)), ('DE MOJANG', 140, (70, 230, 255))], 'récord Guinness')
+06. VOZ: Cifra de Take-Two.
+    SUB: Cifra de Take-Two.
+    TARJETA: (2.1, 'TAKE-TWO', [('GTA 5:', 150, (255, 255, 255)), ('TAKE-TWO', 150, (255, 79, 163))], 'más de 230 millones')
+07. VOZ: Salió en dos mil trece.
+    SUB: Salió en 2013.
+    TARJETA: (2.1, 'EN 2013', [('GTA 5', 150, (255, 255, 255)), ('SALIÓ EN 2013', 100, (255, 160, 60))], 'y sigue vendiendo')
+08. VOZ: ¿Quién gana?
+    SUB: ¿Quién gana?
+    TARJETA: (2.1, '¿QUIÉN GANA?', [('¿QUIÉN', 150, (255, 255, 255)), ('GANA?', 220, (255, 79, 163))], 'el más vendido')
+09. VOZ: ¿Minecraft o GTA?
+    SUB: ¿Minecraft o GTA?
+    TARJETA: (2.1, '¿CUÁL?', [('¿MINECRAFT', 130, (160, 255, 120)), ('O GTA?', 200, (255, 255, 255))], 'elige uno')
+10. VOZ: ¿Tú cuál juegas?
+    SUB: ¿Tú cuál juegas?
+    TARJETA: (2.1, '¿TÚ?', [('¿TÚ', 150, (255, 255, 255)), ('CUÁL JUEGAS?', 130, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: Trescientos cincuenta
+    SUB: 350
+    TARJETA: (2.1, '350 M', [('350 M', 230, (255, 225, 80)), ('VS 230 M', 200, (255, 255, 255)), ('+120 M', 210, (160, 255, 120))], 'Minecraft frente a GTA 5, copias vendidas')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

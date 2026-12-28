@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Noventa y nueve?
+    SUB: ¿99?
+    TARJETA: (2.1, '99 VS 97', [('99 VS 97', 200, (255, 225, 80)), ('+2 PUNTOS', 170, (160, 255, 120))], 'GTA 6 frente a GTA 5 en Metacritic')
+02. VOZ: Contra noventa y siete.
+    SUB: Contra 97.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5:', 150, (255, 255, 255)), ('97', 260, (255, 160, 60))], 'nota de la crítica en Metacritic')
+03. VOZ: Dos puntos más.
+    SUB: 2 puntos más.
+    TARJETA: (2.1, '+2', [('+2', 280, (160, 255, 120)), ('PUNTOS', 140, (255, 255, 255))], '99 menos 97: cálculo propio')
+04. VOZ: Ge Te A seis: noventa y nueve.
+    SUB: GTA 6: 99.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6:', 150, (255, 255, 255)), ('99', 280, (255, 225, 80))], 'nota de la crítica en Metacritic')
+05. VOZ: Es la nota máxima.
+    SUB: Es la nota máxima.
+    TARJETA: (2.1, 'MÁXIMO', [('NOTA', 150, (255, 255, 255)), ('MÁXIMA', 170, (70, 230, 255))], 'en Metacritic, junto a Ocarina of Time')
+06. VOZ: Ocarina: noventa y nueve.
+    SUB: Ocarina: 99.
+    TARJETA: (2.1, 'OCARINA', [('OCARINA', 150, (70, 230, 255)), ('OF TIME', 120, (255, 255, 255)), ('99', 230, (160, 255, 120))], 'Zelda, 1998: empata con GTA 6')
+07. VOZ: Es nota de críticos.
+    SUB: Es nota de críticos.
+    TARJETA: (2.1, 'CRÍTICOS', [('NOTA DE', 140, (255, 255, 255)), ('CRÍTICOS', 170, (255, 79, 163))], 'no es la de los jugadores')
+08. VOZ: Empate histórico.
+    SUB: Empate histórico.
+    TARJETA: (2.1, 'RÉCORD', [('EMPATE', 170, (160, 255, 120)), ('HISTÓRICO', 140, (255, 255, 255))], 'la nota más alta de Metacritic')
+09. VOZ: ¿Merece un noventa y nueve?
+    SUB: ¿Merece un 99?
+    TARJETA: (2.1, '¿99?', [('¿MERECE', 150, (255, 255, 255)), ('UN 99?', 220, (255, 79, 163))], 'GTA 6 en Metacritic')
+10. VOZ: ¿Qué nota le das?
+    SUB: ¿Qué nota le das?
+    TARJETA: (2.1, '¿TU NOTA?', [('¿QUÉ NOTA', 130, (255, 255, 255)), ('LE DAS?', 200, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Noventa y nueve?
+    SUB: ¿99?
+    TARJETA: (2.1, '99 VS 97', [('99 VS 97', 200, (255, 225, 80)), ('+2 PUNTOS', 170, (160, 255, 120))], 'GTA 6 frente a GTA 5 en Metacritic')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
