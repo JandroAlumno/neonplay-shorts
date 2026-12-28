@@ -1,0 +1,9 @@
+EMOCIONAL · El corazon en la mano · 20 s · 29 dic 21:00 · sin palabras ni texto
+FOTOGRAMA 0: hija llorando en primer plano (zoom 3,9, cara ~52 % del ancho, lagrimas), la mano de su madre la agarra en el borde izquierdo (primer dia de cole).
+0-3,4 s  Llanto; el plano se abre hacia 0,8 s.
+3,4-8,4 s La madre se arrodilla y le dibuja un corazon rosa en la palma con rotulador; la hija deja de llorar.
+8,4-12,6 s La hija le dibuja otro a su madre; las manos se juntan con estrellas.
+12,6-16,2 s La hija camina hacia la puerta, mira atras, vuelve corriendo y la madre la abraza (corazones).
+16,2-20 s Bucle: encuadre del fotograma 0, hija feliz con el corazon en la mano.
+SFX: thud 0,05; step 3,6; pop 4,5/5,4; sparkle 6,3; chime 8,9; pop 9,8; sparkle 11,8; steps 13,0-13,8; pop 15,2; chime 16,0; sparkle 17,6. Musica: calm 82 bpm, tender 88, upbeat 100.
+PORTADA: segundo 0,3. Mezcla: -14,0 LUFS, pico -2,0 dBFS.

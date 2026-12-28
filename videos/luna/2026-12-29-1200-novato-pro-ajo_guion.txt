@@ -1,0 +1,8 @@
+NOVATO vs PRO · pelar un ajo · 20 s · 29 dic 12:00 · sin voz, solo etiquetas NOVATO / PRO
+FOTOGRAMA 0: novato en primer plano (zoom 3,3, esfuerzo con sudor, cara ~73 % de su mitad), dientes de ajo con piel pegada a los dedos. Pro serena con el ajo en las manos.
+0-5 s  Novato pelea con el ajo (piel pegada, dientes saltando). Pro junta dos cuencos de acero con el ajo dentro y los agita (0,8-3,0 s); los abre (3,0-3,6 s): dientes pelados + estrellas.
+5-10 s Novato tira el ajo, se sienta derrotado con lagrimas; un ajo entero aparece a su lado. Pro sonrie y le da un bocado/pulgar.
+10-15 s Novato ve a la pro, idea (bombilla 11,0 s), coge el ajo, lo mete entre dos cuencos y agita (12,4-13,6 s) y lo abre pelado.
+15-20 s Bucle: encuadre del fotograma 0, novato feliz con ajo pelado; corazones.
+SFX (ganancias 0,1-0,24): thud 0,05; pop 1,4/2,6/3,4; sparkle 3,8; thud 6,4; pop 11,0; chime 12,4; pops 12,9/13,5/14,1; sparkle 14,6; chime 16,4; sparkle 18,0. Musica: playful 112 bpm, calm 84, upbeat 108.
+PORTADA: segundo 0,3. Mezcla: -14,0 LUFS, pico -2,2 dBFS.

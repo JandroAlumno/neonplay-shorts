@@ -1,0 +1,22 @@
+RUBBISH NARRADA · «El globo de techo» · abuela en primera persona · 15,2 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+TONO DE VOZ (Jandrito): abuela pícara y seca, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa.
+SIN VOZ antes de 1,15 s: el gag (globo gigante que la sube al techo, a 0,5 s) va solo con el sonido.
+Empieza cada frase en su segundo (±0,1 s) y acaba ANTES del «fin» (nunca después). Sin voz entre frases.
+
+FRASES (inicio – fin · texto · qué se ve)
+ 1.15 –  3.05 s · Soplé un globito de nada.
+                 (la abuela, con el globo ya enorme sobre ella, está pegada al techo colgando de la mano (el gag es a 0,5 s: se le hincha el globo de golpe y sube))
+ 3.50 –  5.75 s · Mi nieta, con un tenedor.
+                 (la nieta entra con un tenedor en la mano y mira hacia arriba; se prepara para lanzarlo)
+ 6.35 –  7.75 s · Y pum. Al suelo.
+                 (el tenedor revienta el globo (6,15 s) y la abuela cae al suelo (6,6 s) con un jirón de globo en la mano)
+ 9.20 – 11.00 s · Ella, uno chiquitito.
+                 (la nieta saca un globito amarillo del bolsillo, lo sopla (8,9 s) y sale disparada hacia arriba como un cohete; atraviesa el techo (9,55 s))
+12.00 – 14.40 s · Ahora tengo claraboya.
+                 (primer plano final de la abuela, con el techo roto y polvo cayendo, sonriendo de lado)
+
+MÚSICA: playful/pop 124 bpm, baja 8 dB en cada frase. Efectos: globo 0,45-0,9 (swoosh+pop), choque con el techo 1,85, pop del globo 6,15,
+aterrizaje 6,6, pop del globito 7,28, despegue 8,95, estallido del techo 9,55-9,6, chime 12,0, pasos 2,45-3,6.
+GAG: segundo 0,5 (el globo se hincha de golpe y la sube). REMATE: segundo 8,95-9,55 (la nieta sale disparada por el techo). PORTADA: segundo 1,0.
