@@ -1,0 +1,22 @@
+RUBBISH NARRADA · «El hueso de aceituna» · la ABUELA cuenta en primera persona · 15,4 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOZ (una sola): ABUELA = voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa.
+SIN VOZ antes de 1,15 s: el gag (hueso disparado a 0,5 s, rebote en el reloj y la nevera) va solo con el sonido.
+Empieza cada frase en su segundo (±0,1 s) y acaba ANTES del «fin» (nunca después). Sin voz entre frases. La última acaba a 14,30 s (el vídeo dura 15,4 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+ABUELA (voz de chica) ·  1.15 –  3.05 s · Escupí un hueso. Error.
+                 (se ve: (solo suena el gag: a 0,5 s la abuela escupe un hueso de aceituna que rebota en el reloj 1,0 s y en la nevera 1,4 s; cae sobre la nieta que acaba de entrar)) · tono: seca, resignada
+ABUELA (voz de chica) ·  3.55 –  5.55 s · Rebotó hasta mi nieta.
+                 (se ve: el hueso le da en la cabeza a la nieta (2,45 s): estrellitas sobre su cabeza, cara de enfado; saca una aceituna del bolsillo (4,65 s)) · tono: seca, con un suspiro
+ABUELA (voz de chica) ·  6.05 –  7.55 s · Ella quiso vengarse.
+                 (se ve: la nieta, con la aceituna en la boca, hincha los mofletes cada vez más y apunta a su abuela) · tono: pícara, bajando la voz
+ABUELA (voz de chica) ·  9.75 – 11.95 s · Me clavó una aceituna.
+                 (se ve: a 8,9 s la nieta escupe la aceituna ENTERA y se le clava a la abuela en la frente a 9,45 s; la abuela se toca el lado de la cabeza) · tono: seca, incrédula
+ABUELA (voz de chica) · 12.90 – 14.30 s · Revancha.
+                 (se ve: primer plano final de la abuela con la aceituna en la frente, mofletes hinchados otra vez y mirada decidida (mismo encuadre que el fotograma 0)) · tono: una sola palabra, pícara y desafiante
+
+MÚSICA: playful/pop 124 bpm, baja 8 dB en cada frase. Efectos: swoosh+pop del gag 0,45-0,5, golpes en el reloj 1,0 y la nevera 1,4, bonk en la nieta 2,45,
+sparkle 2,55, pop del bolsillo 4,65, escupitajo 8,9 (swoosh+pop), clavada 9,45, chime 13,0, pasos 1,3-2,3.
+GAG: segundo 0,5 (el hueso sale disparado). REMATE: segundos 8,9-9,45 (la aceituna entera se le clava en la frente). PORTADA: segundo 0,9 (mejor, ver nota).

@@ -1,0 +1,22 @@
+EMOCIONAL narrada · «Perdí a mi nieta en el súper» · 17.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: ABUELA = voz de CHICA, seca y pícara (como en la demo aprobada) | NIETA = voz de NIÑA pequeña, alegre
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 15.60 s (el vídeo dura 17.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+ABUELA (voz de CHICA, seca y pícara (como en la demo aprobada)) ·  1.15 –  3.05 s · Perdí a mi nieta en el súper.
+                 (se ve: primer plano de la abuela en pánico, sudando, manos en las mejillas; el carrito vacío al borde) · tono: seca, asustada pero sin gritar
+ABUELA (voz de CHICA, seca y pícara (como en la demo aprobada)) ·  3.55 –  5.35 s · Miré en el congelador.
+                 (se ve: se asoma al congelador abierto, sale vaho frío) · tono: seca, rápida
+ABUELA (voz de CHICA, seca y pícara (como en la demo aprobada)) ·  5.85 –  7.45 s · Y hasta en mi bolso.
+                 (se ve: abre su bolso y mira dentro con cara de agobio) · tono: pícara, un poco absurda
+NIETA (voz de NIÑA pequeña, alegre) ·  8.95 – 10.35 s · ¡Abuela, para ti!
+                 (se ve: la nieta llega corriendo con un osito en la mano y se lo ofrece) · tono: alegre, de niña pequeña
+ABUELA (voz de CHICA, seca y pícara (como en la demo aprobada)) · 11.40 – 13.00 s · Casi me da algo.
+                 (se ve: la abuela se agacha, la abraza y le caen lágrimas de alivio) · tono: seca, con la voz algo temblona
+ABUELA (voz de CHICA, seca y pícara (como en la demo aprobada)) · 14.00 – 15.60 s · Ya no la suelto.
+                 (se ve: primer plano final (encuadre del fotograma 0): aliviada, con la nieta en brazos) · tono: tierna pero seca, sonriendo
+
+MÚSICA: calm/warm 84 bpm → tender 90 bpm → upbeat 100 bpm desde 14,6 s; baja 8 dB en cada frase. Efectos: golpe 0,05; congelador 3,5-3,9; bolso 6,4; nieta llega 8,5; abrazo 11,4-11,7; chime 14,7.
+GANCHO: fotograma 0 (primer plano en pánico). GIRO: segundo 8,9 (llega la nieta con el osito). FINAL: segundo 14,6 (mismo encuadre del 0, aliviada y con la nieta en brazos). PORTADA: segundo 0,6.

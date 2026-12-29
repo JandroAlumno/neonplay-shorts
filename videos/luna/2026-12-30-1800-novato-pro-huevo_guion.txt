@@ -1,0 +1,23 @@
+NOVATO vs PRO con voces · «El huevo duro» · 18.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: NOVATO = voz de HOMBRE, presumida y luego quejica | PRO = voz de MUJER, seca y pícara
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 17.20 s (el vídeo dura 18.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  1.15 –  2.85 s · Esto es facilísimo.
+                 (se ve: novato en primer plano, sudando, apretando un huevo duro que se le deshace; cascarillas volando) · tono: presumido, a punto de perder la paciencia
+PRO (voz de MUJER, seca y pícara) ·  3.35 –  5.00 s · Ese huevo no tiene cura.
+                 (se ve: la pro (a la derecha) pela su huevo al instante, lisito, y la estrella) · tono: seca, sin mirarle
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  5.60 –  6.90 s · Se me pega todo.
+                 (se ve: el novato tira el huevo hecho puré y se sienta derrotado) · tono: quejica, hundido
+PRO (voz de MUJER, seca y pícara) · 10.40 – 11.90 s · Agua. Vaso. Agita.
+                 (se ve: el novato tiene una idea y la pro muestra el truco: el huevo en un vaso con agua) · tono: seca, tres golpes de voz
+NOVATO (voz de HOMBRE, presumida y luego quejica) · 14.45 – 15.65 s · ¿Y ya está?
+                 (se ve: el novato ve su huevo perfectamente pelado, boquiabierto y feliz) · tono: sorprendido, alegre
+PRO (voz de MUJER, seca y pícara) · 16.10 – 17.20 s · Ya está.
+                 (se ve: la pro asiente con el pulgar arriba) · tono: seca, un punto pícara
+
+PANTALLA PARTIDA con las etiquetas NOVATO (izquierda) y PRO (derecha), únicas palabras en pantalla. MÚSICA: playful 112 bpm → calm 84 (10 s) → upbeat 108 (15 s); baja 8 dB en cada frase.
+Efectos: golpe 0,05; pops de cascarillas 1,4-3,4; sparkle del truco de la pro 3,8; golpe del huevo tirado 6,4; idea 11,0; vaso 12,4-13,6; sparkle huevo pelado 14,4; chime 15,0.
+GANCHO: fotograma 0 (el novato en apuros con el huevo hecho puré). REMATE: segundo 14,4 (huevo perfecto). FINAL: segundo 15,0 (mismo encuadre del 0, feliz). PORTADA: segundo 0,6.
