@@ -1,8 +1,19 @@
 # Historias 2D (Luna en Pánico)
 
 Desde el 20 dic 2026, Claude produce **3 historias al día** con este sistema (piloto A elegido por Alejandro).
-**Desde las historias del 28 dic: 1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL sin palabras + 1 NOVATO vs PRO** (ver «Reparto diario»).
+**Desde las historias del 30 dic (ejecución de las 12:17 del 29 dic): las 3 llevan VOZ: 1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL narrada + 1 NOVATO vs PRO con voces** (ver «TODAS CON VOZ» y «Reparto diario»). Del 28 al 29 dic la emocional y el novato iban sin palabras.
 Jandrito las sube a TikTok y YouTube.
+
+## TODAS CON VOZ (decisión de Alejandro del 29 dic 2026; desde las historias del 30 dic)
+Literal: «quiero que todos los vídeos tengan voz porque se quedan mejor». Motivo: la dentadura (primera rubbish narrada) hizo 968 vistas y 33,4 % se queda en YouTube, mejor que las sin palabras.
+- Las 3 historias diarias llevan voz. El vídeo sale SIN voz y SIN subtítulos: Jandrito pone la voz desde el guion. No se generan .srt ni `caption`.
+- Guion exacto en `videos/luna/<nombre>_guion.txt`: cada frase con quién la dice, su texto, su inicio y fin EXACTOS (±0,1 s), qué se ve y el tono. Nunca voz antes del primer golpe visual; la última frase acaba antes del fin.
+- Voces: la ABUELA siempre con voz de chica, como en la demo aprobada (seca y pícara). El resto, con voz acorde al personaje y anotada en el guion: nieta/hija voz de niña, madre voz de mujer, padre/hombre/novato voz de hombre, pro según su muñeco (mujer u hombre).
+- Frases cortas de 1,2-2,5 s (unas 4 sílabas/s), 4-6 por vídeo, que comentan lo que ya se ha visto. Música que baja 8 dB durante cada frase (como en la plantilla rubbish) y limitador final: ~-14 LUFS, pico <= -1,5 dBFS.
+- Se mantiene: gag o golpe visual en los primeros 2 s, ritmo rápido, sin pausas largas, final que vuelve al encuadre del fotograma 0, y la REVISIÓN DE FALLOS GRÁFICOS fotograma a fotograma en las 3.
+- EMOCIONAL narrada: 15-20 s; la cuenta en primera persona el personaje que tiene el problema (o la abuela), con frases cortas y algo de humor; ternura al final sin moraleja larga. Fotograma 0 con la emoción en la cara, como hasta ahora.
+- NOVATO vs PRO con voces: 15-20 s; el novato se queja o presume en frases cortas y el pro responde seco; las etiquetas NOVATO y PRO siguen siendo las únicas palabras en pantalla.
+- Plantilla para las 3: la mezcla de voz por frases de `luna/pilotos/2026-12-26-piloto-rubbish-mono-abuela.py` (LINES con inicio y fin, ducking y limitador). Lo ya producido y programado para el 29 dic no se rehace.
 
 ## PRUEBA 7 DÍAS: primer fotograma emocional (vídeos del 27 dic 2026 al 2 ene 2027; aprobada por Alejandro el 26 dic)
 Siguen siendo 3 historias al día. En la rubbish narrada, el fotograma 0 es la cara de la abuela justo antes del gag. El esfuerzo que se ahorra en gaming (2 al día en vez de 5) va SOLO a mejorar el fotograma 0, no a hacer más vídeos.
@@ -46,19 +57,19 @@ Tendencias → Guionista → Voz y sonido → Animación y montaje → Miniatura
 ## Reglas
 - PRIORIDAD GANCHO (desde los vídeos del 23 dic, aprobado por Alejandro): la historia empieza EN MITAD DEL PROBLEMA, sin presentación. Fotograma 0 = cara grande (zoom 1,6-2 sobre la cara), emoción exagerada (wow/strain/sad con sudor o lágrima) y el conflicto ya visible (algo se rompe, se congela, se cae, llega tarde). Situaciones cotidianas muy reconocibles con problema instantáneo (modelo: wifi congelado). Repetir patrones que funcionan en vez de variar al azar. El final enlaza con el primer plano (misma cara/encuadre, ahora resuelto) para el bucle. Anota en la nota del día el patrón de gancho usado.
 - GANCHO VISUAL EN EL PRIMER SEGUNDO (desde el 22 dic, por los datos de TikTok del 21 dic: tiran los virales con impacto inmediato tipo «OMG»): el fotograma 0 ya muestra la situación más llamativa (cara de sorpresa enorme en primer plano, algo que se cae o explota, un contraste exagerado), con zoom rápido o golpe de cámara en el segundo 0-1; nada de planos de presentación tranquilos al principio. La emoción (abuela, ternura) debe leerse clara en la cara del personaje.
-- EMOCIONAL y NOVATO vs PRO: sin palabras ni texto en pantalla, 18-22 s, 1080x1920, 30 fps. La RUBBISH NARRADA dura unos 15 s y lleva voz en off que pone Jandrito (ver su formato). Música y efectos solo sintetizados (sin terceros).
+- Desde las historias del 30 dic las 3 llevan voz que pone Jandrito (ver «TODAS CON VOZ»): rubbish ~15 s, emocional y novato vs pro 15-20 s, 1080x1920, 30 fps, sin subtítulos ni más texto en pantalla que NOVATO/PRO. (Del 22 al 29 dic la emocional y el novato iban sin palabras, 18-22 s.) Música y efectos solo sintetizados (sin terceros).
 - Mini-historia cotidiana con planteamiento, problema, giro y final que se siente (ternura, alivio, risa). Mucho movimiento: cámara siempre en marcha, personajes que andan, gesticulan y reaccionan.
 - Varía personajes y escenarios cada día. La abuela es recurrente: sale siempre en la rubbish narrada y puede salir también en la emocional. Luna, como mucho 1 de las 3.
 - Reutiliza la librería: añadir personajes o escenarios nuevos cuesta uso; hazlo solo cuando la historia lo necesite y anótalo.
 
 ## Reparto diario (desde las historias del 28 dic 2026; decisión de Alejandro del 26 dic: «1 rubbish narrada al día, resto como ahora»)
-1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL sin palabras + 1 NOVATO vs PRO.
+1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL narrada + 1 NOVATO vs PRO con voces (todas con voz desde las historias del 30 dic; hasta el 29 dic la emocional iba sin palabras).
 
 ## Formato RUBBISH NARRADA (1 de las 3 historias diarias desde el 28 dic; modelo: «El moño cohete», aprobado por Alejandro el 26 dic)
 Historia rápida y absurda de la abuela, «que la veas, te rías y te olvides». Sin moraleja ni ternura y sin pausas largas.
 - Unos 15 s (14-16 s). El GAG visual absurdo llega en los primeros 2 s (en el modelo, el estornudo y el moño cohete a los 0,5 s). Fotograma 0: primer plano de la abuela justo antes del gag.
 - La historia es gag → consecuencia → remate tonto: el gag rebota de forma más absurda todavía. En el modelo, la nieta le devuelve el moño… con sus coletas. El último plano vuelve al encuadre del fotograma 0 para el bucle.
-- La abuela lo cuenta en primera persona, con voz en off seca y pícara: 4-6 frases cortas de 1,2-2,5 s cada una (unas 4 sílabas por segundo). La primera frase entra después del gag (hacia 1,1 s). Las frases comentan lo que ya se ha visto.
+- La abuela lo cuenta en primera persona, con voz de chica seca y pícara (como la demo aprobada): 4-6 frases cortas de 1,2-2,5 s cada una (unas 4 sílabas por segundo). La primera frase entra después del gag (hacia 1,1 s). Las frases comentan lo que ya se ha visto.
 - El vídeo va SIN voz y SIN subtítulos: Jandrito pone la voz (no lleva subtítulos). Se entrega `videos/luna/<nombre>_guion.txt` con cada frase y su inicio y fin exactos (±0,1 s), lo que se ve en cada una y los efectos.
 - Música playful más baja, que baja otros 8 dB durante cada frase. Efectos en el gag y en el remate. Audio final con limitador (no saturación), unos -14 LUFS y pico <= -1,5 dBFS.
 - PLANTILLA: copia `luna/pilotos/2026-12-26-piloto-rubbish-mono-abuela.py` a `luna/historias/AAAA-MM-DD-HHMM-tema-rubbish.py`. Ya trae cocina, cámara continua (spline), easing con anticipación, contorno, luz y sombras, `styled2` (extras con contorno), `burst`, `puff`, `speed_lines`, `arc_path`, guion y mezcla de audio. Sale en `videos/luna/` y no en `pilotos/`, y no hace falta el `_palabras.srt`. Cambia la historia; reutiliza la cocina o los escenarios de `lib2d.py`.
@@ -86,4 +97,4 @@ Ejemplos de tareas: doblar una sábana bajera, llevar 6 bolsas de la compra, lev
    todos los planos? ¿algo cortado o tapado? ¿el final se siente? ¿es lo bastante visual?
 3. Haz UNA pasada de correcciones («hazlo más visual»: más zoom, más gesto, más reacción, efecto en el momento clave) y
    vuelve a generar la hoja. Máximo 2 pasadas por vídeo para no disparar el uso.
-4. Subtítulos sincronizados `caption(ctx, cues, t)` solo si un vídeo lleva voz (por ahora las historias van sin voz).
+4. Sin subtítulos: aunque las historias llevan voz (la pone Jandrito), no se usa `caption`.
