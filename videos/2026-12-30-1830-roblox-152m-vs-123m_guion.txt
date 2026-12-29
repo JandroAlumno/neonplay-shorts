@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Ciento cincuenta y dos?
+    SUB: ¿152?
+    TARJETA: (2.1, '152 M', [('152 M', 230, (255, 225, 80)), ('VS 123 M', 190, (255, 160, 60)), ('-29 M', 150, (160, 255, 120))], 'Roblox: usuarios diarios, pico frente a ahora')
+02. VOZ: Contra ciento veintitrés.
+    SUB: Contra 123.
+    TARJETA: (2.1, '123 M', [('123 M', 240, (255, 160, 60)), ('AHORA', 140, (255, 255, 255))], 'usuarios activos diarios, 2.º trimestre 2026')
+03. VOZ: Veintinueve millones menos.
+    SUB: 29 millones menos.
+    TARJETA: (2.1, '-29 M', [('-29 M', 260, (160, 255, 120)), ('MENOS', 140, (255, 255, 255))], '152 menos 123: cálculo propio')
+04. VOZ: Pico: dos mil veinticinco.
+    SUB: Pico: 2025.
+    TARJETA: (2.1, 'PICO', [('PICO:', 150, (255, 255, 255)), ('152 M', 230, (255, 225, 80))], '3.er trimestre de 2025')
+05. VOZ: Ahora, ciento veintitrés.
+    SUB: Ahora, 123.
+    TARJETA: (2.1, 'AHORA', [('AHORA:', 150, (255, 255, 255)), ('123 M', 230, (255, 160, 60))], '2.º trimestre de 2026')
+06. VOZ: Son usuarios diarios.
+    SUB: Son usuarios diarios.
+    TARJETA: (2.1, 'DIARIOS', [('USUARIOS', 140, (255, 255, 255)), ('DIARIOS', 170, (70, 230, 255))], 'media diaria de cada trimestre')
+07. VOZ: Bajan tres trimestres.
+    SUB: Bajan tres trimestres.
+    TARJETA: (2.1, '3 SEGUIDOS', [('3', 260, (255, 79, 163)), ('TRIMESTRES', 120, (255, 255, 255)), ('A LA BAJA', 120, (255, 255, 255))], 'según los resultados de Roblox')
+08. VOZ: Sube un diez por ciento.
+    SUB: Sube un 10 %.
+    TARJETA: (2.1, '+10 %', [('+10 %', 250, (160, 255, 120)), ('VS 2025', 140, (255, 255, 255))], 'frente al mismo trimestre del año pasado')
+09. VOZ: ¿Se enfría Roblox?
+    SUB: ¿Se enfría Roblox?
+    TARJETA: (2.1, '¿SE ENFRÍA?', [('¿SE ENFRÍA', 140, (255, 255, 255)), ('ROBLOX?', 200, (255, 79, 163))], '152 M frente a 123 M')
+10. VOZ: ¿Tú sigues jugando?
+    SUB: ¿Tú sigues jugando?
+    TARJETA: (2.1, '¿JUEGAS?', [('¿SIGUES', 150, (255, 255, 255)), ('JUGANDO?', 190, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Ciento cincuenta y dos?
+    SUB: ¿152?
+    TARJETA: (2.1, '152 M', [('152 M', 230, (255, 225, 80)), ('VS 123 M', 190, (255, 160, 60)), ('-29 M', 150, (160, 255, 120))], 'Roblox: usuarios diarios, pico frente a ahora')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

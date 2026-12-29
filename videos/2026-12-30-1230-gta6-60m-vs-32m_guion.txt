@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Sesenta millones?
+    SUB: ¿60 millones?
+    TARJETA: (2.1, '60 M', [('60 M', 230, (255, 225, 80)), ('VS 32,5 M', 170, (255, 160, 60)), ('CASI EL DOBLE', 105, (160, 255, 120))], 'GTA 6: estimación a 21 días frente a reservas')
+02. VOZ: Treinta y dos coma cinco.
+    SUB: 32,5.
+    TARJETA: (2.1, '32,5 M', [('32,5 M', 240, (255, 160, 60)), ('RESERVAS', 140, (255, 255, 255))], 'cifra oficial antes del estreno')
+03. VOZ: Casi el doble.
+    SUB: Casi el doble.
+    TARJETA: (2.1, 'DOBLE', [('CASI', 150, (255, 255, 255)), ('EL DOBLE', 190, (160, 255, 120))], '60 entre 32,5: cálculo propio')
+04. VOZ: Ge Te A seis: veintiún días.
+    SUB: GTA 6: 21 días.
+    TARJETA: (2.1, '21 DÍAS', [('GTA 6:', 150, (255, 255, 255)), ('21 DÍAS', 220, (255, 225, 80))], 'del estreno a la estimación')
+05. VOZ: Sesenta, según Alinea.
+    SUB: 60, según Alinea.
+    TARJETA: (2.1, 'ALINEA', [('ALINEA', 190, (70, 230, 255)), ('60 M', 230, (255, 225, 80))], 'copias vendidas, según su estimación')
+06. VOZ: Es solo una estimación.
+    SUB: Es solo una estimación.
+    TARJETA: (2.1, 'ESTIMADO', [('SOLO', 150, (255, 255, 255)), ('ESTIMADO', 170, (255, 79, 163))], 'no es cifra oficial')
+07. VOZ: La otra es oficial.
+    SUB: La otra es oficial.
+    TARJETA: (2.1, 'OFICIAL', [('LA OTRA', 150, (255, 255, 255)), ('OFICIAL', 190, (160, 255, 120))], 'Take-Two, 20 de noviembre')
+08. VOZ: Eran reservas.
+    SUB: Eran reservas.
+    TARJETA: (2.1, 'RESERVAS', [('ERAN', 150, (255, 255, 255)), ('RESERVAS', 170, (255, 160, 60))], 'antes del estreno')
+09. VOZ: ¿Te cuadra el doble?
+    SUB: ¿Te cuadra el doble?
+    TARJETA: (2.1, '¿DOBLE?', [('¿TE CUADRA', 130, (255, 255, 255)), ('EL DOBLE?', 190, (255, 79, 163))], 'GTA 6: 60 M frente a 32,5 M')
+10. VOZ: ¿Te lo crees?
+    SUB: ¿Te lo crees?
+    TARJETA: (2.1, '¿CREÍBLE?', [('¿TE LO', 150, (255, 255, 255)), ('CREES?', 220, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Sesenta millones?
+    SUB: ¿60 millones?
+    TARJETA: (2.1, '60 M', [('60 M', 230, (255, 225, 80)), ('VS 32,5 M', 170, (255, 160, 60)), ('CASI EL DOBLE', 105, (160, 255, 120))], 'GTA 6: estimación a 21 días frente a reservas')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
