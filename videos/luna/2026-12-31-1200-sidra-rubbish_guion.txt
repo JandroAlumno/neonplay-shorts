@@ -1,0 +1,24 @@
+RUBBISH NARRADA · «La sidra» · la ABUELA cuenta en primera persona · 15.4 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: ABUELA = voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 14.30 s (el vídeo dura 15.4 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  1.15 –  2.75 s · Abrí la sidra. Error.
+                 (se ve: cae el corcho disparado (golpe visual a 0,5 s): el corcho sale disparado, golpea el reloj (1,0 s) y se clava en el armario (1,5 s); el chorro de sidra la lanza hacia atrás por la espuma) · tono: seca, resignada
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  3.25 –  4.75 s · Salí disparada.
+                 (se ve: la abuela patina hacia atrás por la espuma del suelo, con la botella chorreando, hasta pararse bajo el armario) · tono: seca, rápida
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  5.35 –  7.10 s · Mi nieta vino a ayudar.
+                 (se ve: la nieta entra, resbala en la espuma, se desliza sentada y se estrella contra la abuela (4,5 s): estrellitas sobre las dos) · tono: pícara, bajando la voz
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  7.60 –  9.00 s · El corcho, arriba.
+                 (se ve: la cámara sube al armario: el corcho sigue clavado arriba; abajo, las dos mareadas) · tono: seca, incrédula
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) · 10.30 – 11.95 s · Cayó en la botella.
+                 (se ve: a 9,0 s el corcho se desclava, cae y entra justo en el cuello de la botella (9,8 s) con destello; la abuela, boquiabierta y luego feliz) · tono: seca, como sorprendida de su propia suerte
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) · 12.90 – 14.30 s · Feliz Nochevieja.
+                 (se ve: primer plano final (mismo encuadre que el fotograma 0): mofletes hinchados otra vez empujando el corcho de la botella) · tono: pícara, brindando con una sonrisa
+
+SIN VOZ antes de 1,15 s: el gag (corcho disparado a 0,5 s, rebote en el reloj y el armario) va solo con el sonido.
+MÚSICA: playful/pop 124 bpm, baja 8 dB en cada frase. Efectos: swoosh+pop del gag 0,45-0,5, golpe en el reloj 1,0 y en el armario 1,5, patinada 0,7, resbalón 3,4,
+choque 4,5, corcho que cae 9,0, plop en la botella 9,8 (pop+chime), chime 13,0, pasos 10,5-12,5.
+GAG: segundo 0,5 (el corcho sale disparado). REMATE: segundos 9,0-9,8 (el corcho cae justo en la botella). PORTADA: segundo 0,6.

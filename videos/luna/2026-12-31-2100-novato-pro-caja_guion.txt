@@ -1,0 +1,23 @@
+NOVATO vs PRO con voces · «La caja pesada» · 18.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: NOVATO = voz de HOMBRE, presumida y luego quejica | PRO = voz de MUJER, seca y pícara
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 17.20 s (el vídeo dura 18.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  1.15 –  2.85 s · Yo solo la levanto.
+                 (se ve: novato en primer plano, sudando, abrazando una caja enorme que no puede levantar; las rodillas le tiemblan) · tono: presumido, sin aire
+PRO (voz de MUJER, seca y pícara) ·  3.35 –  5.00 s · No la levantes, campeón.
+                 (se ve: la pro (a la derecha) pone una toalla bajo su caja y la desliza con un dedo) · tono: seca, sin mirarle
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  5.60 –  7.00 s · Me rindo, ya está.
+                 (se ve: el novato deja caer la caja y se sienta derrotado a su lado) · tono: quejica, hundido
+PRO (voz de MUJER, seca y pícara) · 10.40 – 11.90 s · Una toalla debajo.
+                 (se ve: el novato tiene una idea y la pro muestra el truco: una toalla bajo la caja) · tono: seca, sin darle importancia
+NOVATO (voz de HOMBRE, presumida y luego quejica) · 14.45 – 15.65 s · ¿Con un dedo?
+                 (se ve: el novato empuja la caja con un dedo y se desliza sola; boquiabierto y feliz) · tono: sorprendido, alegre
+PRO (voz de MUJER, seca y pícara) · 16.10 – 17.20 s · Con un dedo.
+                 (se ve: la pro asiente con el pulgar arriba) · tono: seca, un punto pícara
+
+PANTALLA PARTIDA con las etiquetas NOVATO (izquierda) y PRO (derecha), únicas palabras en pantalla. MÚSICA: playful 112 bpm → calm 84 (10 s) → upbeat 108 (15 s); baja 8 dB en cada frase.
+Efectos: golpe 0,05; pasos que patinan 1,2-1,6; toalla de la pro 0,7 y 2,0; sparkle del truco 3,5; golpe al rendirse 6,2; idea 11,0; toalla bajo la caja 12,5-13,0; deslizamiento 13,8; sparkle 14,4; chime 15,0.
+GANCHO: fotograma 0 (el novato en apuros empujando la caja). REMATE: segundo 13,8-14,4 (la caja se desliza con un dedo). FINAL: segundo 15,0 (mismo encuadre del 0, feliz). PORTADA: segundo 0,6.

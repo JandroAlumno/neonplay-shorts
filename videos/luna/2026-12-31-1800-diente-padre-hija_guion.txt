@@ -1,0 +1,22 @@
+EMOCIONAL narrada · «Se me cayó un diente» · 17.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: HIJA = voz de NIÑA pequeña (llorona al principio, luego alegre) | PADRE = voz de HOMBRE, suave y un poco pícaro
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 15.80 s (el vídeo dura 17.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  1.15 –  2.75 s · Se me cayó un diente.
+                 (se ve: primer plano de la hija llorando, con el dientecito en la mano y su padre agarrándola) · tono: llorona, con hipo, voz de niña
+PADRE (voz de HOMBRE, suave y un poco pícaro) ·  3.60 –  5.00 s · Dámelo, tranquila.
+                 (se ve: el padre se arrodilla y le coge el diente con suavidad) · tono: suave, cercano, voz de hombre
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  6.00 –  7.60 s · Sacó algo de mi oreja.
+                 (se ve: el padre le acaba de sacar una moneda dorada de detrás de la oreja; ella deja de llorar, boquiabierta) · tono: sorprendida, ya sin llorar
+PADRE (voz de HOMBRE, suave y un poco pícaro) ·  8.60 – 10.00 s · Pasó el ratoncito.
+                 (se ve: ella sostiene la moneda y salta de alegría; el padre sonríe) · tono: pícaro, guiñando la voz
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 11.20 – 12.70 s · Dejé de llorar.
+                 (se ve: la hija corre hacia su padre arrodillado y se abraza a él) · tono: alegre, voz de niña
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 14.10 – 15.80 s · Mi papá es un mago.
+                 (se ve: primer plano final (encuadre del fotograma 0): feliz, con la moneda en la mano) · tono: tierna, orgullosa
+
+MÚSICA: calm/warm 82 bpm → tender 90 bpm (desde 6,4 s) → upbeat 100 bpm desde 14,2 s; baja 8 dB en cada frase. Efectos: golpe 0,05; pasos 3,6; truco de la moneda 5,3-5,5 (sparkle+chime); saltitos 7,4-9,5; carrera y abrazo 11,0-12,3; chime 14,3.
+GANCHO: fotograma 0 (primer plano llorando). GIRO: segundo 5,3 (la moneda sale de la oreja). FINAL: segundo 14,2 (mismo encuadre del 0, feliz con la moneda). PORTADA: segundo 0,6.
