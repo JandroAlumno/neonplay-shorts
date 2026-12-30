@@ -6,7 +6,7 @@ SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo 
 
 FRASES (quién · inicio – fin · texto · qué se ve · tono)
 ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  1.15 –  2.75 s · Abrí la sidra. Error.
-                 (se ve: cae el corcho disparado (golpe visual a 0,5 s): el corcho sale disparado, golpea el reloj (1,0 s) y se clava en el armario (1,5 s); el chorro de sidra la lanza hacia atrás por la espuma) · tono: seca, resignada
+                 (se ve: golpe visual a 0,5 s: el corcho sale disparado, golpea el reloj (1,0 s) y se clava en el armario (1,5 s); el chorro de sidra la lanza hacia atrás por la espuma) · tono: seca, resignada
 ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  3.25 –  4.75 s · Salí disparada.
                  (se ve: la abuela patina hacia atrás por la espuma del suelo, con la botella chorreando, hasta pararse bajo el armario) · tono: seca, rápida
 ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  5.35 –  7.10 s · Mi nieta vino a ayudar.

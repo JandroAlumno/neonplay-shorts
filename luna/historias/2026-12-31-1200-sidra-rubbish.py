@@ -195,7 +195,7 @@ def audio(path):
     s.save(path)
 
 LINES6 = [(a, b, 'ABUELA', txt, vis, to) for (a, b, txt), vis, to in zip(LINES, [
-    'cae el corcho disparado (golpe visual a 0,5 s): el corcho sale disparado, golpea el reloj (1,0 s) y se clava en el armario (1,5 s); el chorro de sidra la lanza hacia atrás por la espuma',
+    'golpe visual a 0,5 s: el corcho sale disparado, golpea el reloj (1,0 s) y se clava en el armario (1,5 s); el chorro de sidra la lanza hacia atrás por la espuma',
     'la abuela patina hacia atrás por la espuma del suelo, con la botella chorreando, hasta pararse bajo el armario',
     'la nieta entra, resbala en la espuma, se desliza sentada y se estrella contra la abuela (4,5 s): estrellitas sobre las dos',
     'la cámara sube al armario: el corcho sigue clavado arriba; abajo, las dos mareadas',
