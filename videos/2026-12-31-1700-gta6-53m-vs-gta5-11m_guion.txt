@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Once o cincuenta y tres?
+    SUB: ¿11 o 53?
+    TARJETA: (2.1, '11 M', [('11 M', 230, (255, 160, 60)), ('VS 53 M', 190, (255, 225, 80)), ('×4,8', 150, (160, 255, 120))], 'GTA 5, primer día, frente a GTA 6, primera semana (estimado)')
+02. VOZ: Millones de copias.
+    SUB: Millones de copias.
+    TARJETA: (2.1, 'COPIAS', [('MILLONES', 150, (255, 255, 255)), ('DE COPIAS', 150, (70, 230, 255))], 'ventas, no jugadores')
+03. VOZ: Casi cinco veces.
+    SUB: Casi 5 veces.
+    TARJETA: (2.1, '×4,8', [('CASI', 150, (255, 255, 255)), ('5 VECES', 190, (160, 255, 120))], '53 entre 11: cálculo propio')
+04. VOZ: Ge Te A cinco: primer día.
+    SUB: GTA 5: primer día.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5:', 150, (255, 255, 255)), ('PRIMER DÍA', 150, (255, 160, 60))], '11 M de copias')
+05. VOZ: Ge Te A seis: primera semana.
+    SUB: GTA 6: primera semana.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6:', 150, (255, 255, 255)), ('1.ª SEMANA', 150, (255, 225, 80))], '53 M de copias')
+06. VOZ: Once, según analistas.
+    SUB: 11, según analistas.
+    TARJETA: (2.1, '11 M', [('11 M', 230, (255, 160, 60)), ('ANALISTAS', 130, (70, 230, 255))], 'cifra de prensa y analistas')
+07. VOZ: Cincuenta y tres, estimado.
+    SUB: 53, estimado.
+    TARJETA: (2.1, '53 M', [('53 M', 230, (255, 225, 80)), ('ESTIMADO', 150, (255, 79, 163))], 'Alinea, tercero, no Take-Two')
+08. VOZ: No es oficial.
+    SUB: No es oficial.
+    TARJETA: (2.1, 'NO OFICIAL', [('NO ES', 150, (255, 255, 255)), ('OFICIAL', 190, (255, 79, 163))], 'Take-Two no lo ha confirmado')
+09. VOZ: ¿Es una comparación justa?
+    SUB: ¿Es una comparación justa?
+    TARJETA: (2.1, '¿JUSTO?', [('¿ES UNA', 130, (255, 255, 255)), ('COMPARACIÓN', 130, (255, 255, 255)), ('JUSTA?', 190, (160, 255, 120))], 'primer día frente a primera semana')
+10. VOZ: ¿Te lo crees?
+    SUB: ¿Te lo crees?
+    TARJETA: (2.1, '¿CREES?', [('¿TE LO', 150, (255, 255, 255)), ('CREES?', 220, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Once o cincuenta y tres?
+    SUB: ¿11 o 53?
+    TARJETA: (2.1, '11 M', [('11 M', 230, (255, 160, 60)), ('VS 53 M', 190, (255, 225, 80)), ('×4,8', 150, (160, 255, 120))], 'GTA 5, primer día, frente a GTA 6, primera semana (estimado)')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
