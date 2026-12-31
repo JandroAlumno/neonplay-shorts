@@ -1,0 +1,22 @@
+EMOCIONAL narrada · «El helado» · 17.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: HIJA = voz de NIÑA pequeña (llorona al principio, luego alegre) | MADRE = voz de MUJER, dulce y un poco pícara
+SIN VOZ antes de 0.85 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 15.80 s (el vídeo dura 17.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  0.85 –  2.45 s · ¡Se me cayó el helado!
+                 (se ve: primer plano de la hija llorando; la bola de su cono se acaba de estampar en el suelo (splat a 0,6 s)) · tono: llorona, con hipo, voz de niña
+MADRE (voz de MUJER, dulce y un poco pícara) ·  3.60 –  5.00 s · Toma el mío, cariño.
+                 (se ve: la madre se arrodilla, le quita el cono vacío y le acerca el suyo, entero) · tono: dulce, cercana, voz de mujer
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  6.00 –  7.75 s · Se puso mi cono de cuerno.
+                 (se ve: la madre lleva el cono vacío en la frente como un cuerno; la hija ya no llora, boquiabierta) · tono: sorprendida, ya sin llorar
+MADRE (voz de MUJER, dulce y un poco pícara) ·  8.60 – 10.00 s · Soy un unicornio.
+                 (se ve: la hija salta de alegría con el helado; la madre sonríe con su cuerno) · tono: pícara, muy en serio, voz de mujer
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 11.20 – 12.70 s · Me reí un montón.
+                 (se ve: la hija se lanza hacia su madre arrodillada y se abraza a ella) · tono: alegre, voz de niña
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 14.10 – 15.80 s · Mi mamá es unicornio.
+                 (se ve: primer plano final (encuadre del fotograma 0): feliz, con el helado entero y una manchita en la nariz) · tono: tierna, orgullosa
+
+MÚSICA: calm/warm 82 bpm → tender 90 bpm (desde 6,4 s) → upbeat 100 bpm desde 14,2 s; baja 8 dB en cada frase. Efectos: splat del helado 0,58 (pop); pasos 3,6; cono de cuerno 5,3-5,5 (sparkle+chime); saltitos 7,4-9,5; carrera y abrazo 11,0-12,3; chime 14,3.
+GANCHO: fotograma 0 (primer plano llorando). GOLPE: segundo 0,58 (la bola se estampa). GIRO: segundo 5,3 (la madre se pone el cono de cuerno). FINAL: segundo 14,2 (mismo encuadre del 0, feliz con el helado). PORTADA: segundo 0,6.
