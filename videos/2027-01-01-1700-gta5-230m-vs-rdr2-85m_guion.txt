@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Doscientos treinta o ochenta y cinco?
+    SUB: ¿230 o 85?
+    TARJETA: (3.0, '230 M', [('230 M', 230, (255, 160, 60)), ('VS 85 M', 190, (255, 225, 80)), ('×2,7', 150, (160, 255, 120))], 'GTA 5 frente a Red Dead Redemption 2: copias vendidas')
+02. VOZ: Millones de copias.
+    SUB: Millones de copias.
+    TARJETA: (2.1, 'COPIAS', [('MILLONES', 150, (255, 255, 255)), ('DE COPIAS', 150, (70, 230, 255))], 'ventas de Rockstar, datos de 2026')
+03. VOZ: Casi tres veces.
+    SUB: Casi 3 veces.
+    TARJETA: (2.1, '×2,7', [('CASI', 150, (255, 255, 255)), ('3 VECES', 190, (160, 255, 120))], '230 entre 85: cálculo propio')
+04. VOZ: Doscientos treinta.
+    SUB: 230.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5', 170, (255, 255, 255)), ('230 M', 190, (255, 160, 60))], 'copias vendidas')
+05. VOZ: Ochenta y cinco.
+    SUB: 85.
+    TARJETA: (2.1, 'RDR 2', [('RED DEAD 2', 150, (255, 255, 255)), ('85 M', 190, (255, 225, 80))], 'copias vendidas')
+06. VOZ: Gana Ge Te A cinco.
+    SUB: Gana GTA 5.
+    TARJETA: (2.1, 'GANA', [('GANA', 150, (255, 255, 255)), ('GTA 5', 220, (255, 160, 60))], '230 M frente a 85 M')
+07. VOZ: Ochenta y cinco millones.
+    SUB: 85 millones.
+    TARJETA: (2.1, '85 M', [('85 M', 230, (255, 225, 80)), ('RED DEAD 2', 130, (255, 79, 163))], 'datos de Take-Two a 31 mar 2026')
+08. VOZ: Aun así, enorme.
+    SUB: Aun así, enorme.
+    TARJETA: (2.1, 'AUN ASÍ', [('AUN ASÍ', 150, (255, 255, 255)), ('ENORME', 200, (255, 79, 163))], 'ochenta y cinco millones')
+09. VOZ: ¿Cuál es mejor?
+    SUB: ¿Cuál es mejor?
+    TARJETA: (2.1, '¿MEJOR?', [('¿CUÁL ES', 130, (255, 255, 255)), ('MEJOR?', 190, (160, 255, 120))], 'vender más no es ser mejor')
+10. VOZ: ¿Vender más es ganar?
+    SUB: ¿Vender más es ganar?
+    TARJETA: (2.1, '¿GANAR?', [('¿VENDER MÁS', 130, (255, 255, 255)), ('ES GANAR?', 160, (160, 255, 120))], 'dímelo en comentarios')
+11. VOZ: ¿Quién gana?
+    SUB: ¿Quién gana?
+    TARJETA: (2.1, '230 M', [('230 M', 230, (255, 160, 60)), ('VS 85 M', 190, (255, 225, 80)), ('×2,7', 150, (160, 255, 120))], 'GTA 5 frente a Red Dead Redemption 2: copias vendidas')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 

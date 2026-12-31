@@ -38,6 +38,9 @@ else:
     APPEAR_STEP = 1.0
 
 BEATS_PER_SCENE = 8  # compatibilidad
+_FB = int(getattr(_S, "FIRST_CARD_BEATS", 0) or 0)
+if _FB > SCENE_BEATS[0]:  # opcional: alarga solo la tarjeta 1 (cifras largas) sin partir las cifras
+    SCENE_BEATS[0] = _FB
 N_SCENES = len(SCENE_BEATS)
 STARTS = [sum(SCENE_BEATS[:i]) for i in range(N_SCENES + 1)]  # tiempo (en beats) en que empieza cada escena; el último es el final
 TOTAL_BEATS = STARTS[-1] + TAIL_BEATS
