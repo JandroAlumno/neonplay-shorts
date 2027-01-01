@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Cuatrocientos setenta y cinco o noventa?
+    SUB: ¿475 o 90?
+    TARJETA: (3.0, '475 M', [('475 M', 230, (255, 160, 60)), ('VS 90 M', 190, (255, 225, 80)), ('×5,3', 150, (160, 255, 120))], 'GTA 6: vistas del tráiler 2 frente al tráiler 1 en 24 horas')
+02. VOZ: Millones de vistas.
+    SUB: Millones de vistas.
+    TARJETA: (2.1, 'VISTAS', [('MILLONES', 150, (255, 255, 255)), ('DE VISTAS', 150, (70, 230, 255))], 'en las primeras 24 horas')
+03. VOZ: Más de cinco veces.
+    SUB: Más de 5 veces.
+    TARJETA: (2.1, '×5,3', [('MÁS DE', 150, (255, 255, 255)), ('5 VECES', 190, (160, 255, 120))], '475 entre 90: cálculo propio')
+04. VOZ: Tráiler dos arrasó.
+    SUB: Tráiler 2 arrasó.
+    TARJETA: (2.1, 'TRÁILER 2', [('TRÁILER 2', 170, (255, 255, 255)), ('ARRASÓ', 190, (255, 160, 60))], 'vistas en 24 horas (Rockstar, 2025)')
+05. VOZ: Tráiler uno, noventa.
+    SUB: Tráiler 1: 90 M.
+    TARJETA: (2.1, 'TRÁILER 1', [('TRÁILER 1', 170, (255, 255, 255)), ('90 M', 190, (255, 225, 80))], 'vistas en 24 horas (Rockstar, 2023)')
+06. VOZ: En veinticuatro horas.
+    SUB: En 24 horas.
+    TARJETA: (2.1, '24 H', [('EN 24', 150, (255, 255, 255)), ('HORAS', 200, (70, 230, 255))], 'mismo plazo para los dos')
+07. VOZ: Dato de Rockstar.
+    SUB: Dato de Rockstar.
+    TARJETA: (2.1, 'ROCKSTAR', [('DATO DE', 130, (255, 255, 255)), ('ROCKSTAR', 180, (255, 79, 163))], 'cifras comunicadas por la compañía')
+08. VOZ: Ge Te A seis manda.
+    SUB: GTA 6 manda.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6', 230, (255, 255, 255)), ('MANDA', 200, (255, 79, 163))], 'el tráiler 2 arrasó')
+09. VOZ: ¿Cuál te impactó?
+    SUB: ¿Cuál te impactó?
+    TARJETA: (2.1, '¿MEJOR?', [('¿CUÁL TE', 130, (255, 255, 255)), ('IMPACTÓ?', 190, (160, 255, 120))], 'tráiler 1 o tráiler 2')
+10. VOZ: ¿Cuál fue mejor?
+    SUB: ¿Cuál fue mejor?
+    TARJETA: (2.1, '¿CUÁL?', [('¿475 M', 180, (255, 160, 60)), ('O 90 M?', 180, (255, 225, 80))], 'dímelo en comentarios')
+11. VOZ: ¿Quién gana?
+    SUB: ¿Quién gana?
+    TARJETA: (2.1, '475 M', [('475 M', 230, (255, 160, 60)), ('VS 90 M', 190, (255, 225, 80)), ('×5,3', 150, (160, 255, 120))], 'GTA 6: vistas del tráiler 2 frente al tráiler 1 en 24 horas')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
