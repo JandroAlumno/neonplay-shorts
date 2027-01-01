@@ -1,0 +1,22 @@
+EMOCIONAL narrada · «La cometa» · 17.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: HIJA = voz de NIÑA pequeña (llorona al principio, luego alegre) | PADRE = voz de HOMBRE, pícaro y seguro de sí mismo
+SIN VOZ antes de 0.85 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 16.30 s (el vídeo dura 17.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  0.85 –  2.40 s · ¡Se fue mi cometa!
+                 (se ve: primer plano de la hija llorando; el hilo de su cometa acaba de dar un tirón hacia el borde y la ha levantado del suelo (tirón a 0,58 s)) · tono: llorona, con hipo, voz de niña
+PADRE (voz de HOMBRE, pícaro y seguro de sí mismo) ·  3.40 –  4.80 s · Tengo una pelota.
+                 (se ve: el padre, bajo el árbol, coge una pelota del suelo para tirarla a la cometa enganchada arriba) · tono: pícaro, muy seguro, voz de hombre
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  5.60 –  7.05 s · Papá, eso no ayuda.
+                 (se ve: la pelota se ha quedado también en el árbol; el padre se quita la gorra para tirarla) · tono: llorona pero con guasa, voz de niña
+PADRE (voz de HOMBRE, pícaro y seguro de sí mismo) ·  8.40 –  9.85 s · Me quedé sin munición.
+                 (se ve: la gorra está en el árbol también; el padre, despeinado, se palpa los bolsillos vacíos) · tono: resignado, voz de hombre
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 11.30 – 12.80 s · ¡Bajó la cometa!
+                 (se ve: la cometa ha bajado planeando a sus manos; a su padre le han caído la pelota y la gorra en la cabeza) · tono: feliz, voz de niña
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 14.30 – 16.30 s · Mi papá, el mejor lanzador.
+                 (se ve: primer plano final (encuadre del fotograma 0): feliz, abrazada a su cometa) · tono: tierna, orgullosa
+
+MÚSICA: calm/warm 84 bpm → upbeat 100 bpm (desde 9,8 s) → tender 88 bpm desde 14,2 s; baja 8 dB en cada frase. Efectos: tirón del hilo 0,58 (pop); pelota 4,6-5,1; gorra 6,7-7,2; ráfaga 10,0; golpes en la cabeza del padre 10,55 y 10,85; sparkle de la cometa 11,0; abrazo 13,0; chime 14,3.
+GANCHO: fotograma 0 (primer plano llorando con el hilo tenso). GOLPE: segundo 0,58 (tirón del hilo). GIRO: segundo 10,0 (ráfaga: cae todo). FINAL: segundo 14,2 (mismo encuadre del 0, feliz con la cometa). PORTADA: segundo 0,6.

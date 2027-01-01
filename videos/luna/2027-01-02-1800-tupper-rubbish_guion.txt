@@ -1,0 +1,24 @@
+RUBBISH NARRADA · «El tupper» · la ABUELA cuenta en primera persona · 15.4 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: ABUELA = voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 14.30 s (el vídeo dura 15.4 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  1.15 –  2.85 s · Abrí la nevera.
+                 (se ve: la nevera se ha abierto y han salido volando los tuppers; uno acaba de caer en la cabeza de la abuela y se le queda de casco) · tono: seca, resignada
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  3.30 –  5.10 s · Me atacaron los tuppers.
+                 (se ve: tuppers rodando por el suelo; la abuela con el tupper de casco, aturdida, con estrellitas) · tono: seca, como quien da un parte
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  5.60 –  7.10 s · Me quedó un casco.
+                 (se ve: la abuela se toca el casco; su nieta, que acaba de entrar por la puerta, la mira) · tono: pícara, bajando la voz
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  7.40 –  8.90 s · Mi nieta, aplaudiendo.
+                 (se ve: la nieta aplaude boquiabierta; la abuela parada, de reojo) · tono: seca, de reojo
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) · 10.30 – 11.95 s · A ella le tocó otro.
+                 (se ve: los tuppers han vuelto volando a la nevera menos uno, que ha caído en la cabeza de la nieta (9,8 s); ahora las dos llevan casco) · tono: seca, sorprendida de su propia suerte
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) · 12.90 – 14.30 s · Casco doble, cero leche.
+                 (se ve: primer plano final (mismo encuadre que el fotograma 0): la abuela con casco y la mano otra vez en el tirador) · tono: pícara, sonriendo
+
+SIN VOZ antes de 1,15 s: el gag (la nevera escupe los tuppers a 0,5 s y uno le cae en la cabeza a 1,45 s) va solo con el sonido.
+MÚSICA: playful/pop 120 bpm, baja 8 dB en cada frase. Efectos: swoosh+pop de la apertura 0,42-0,5, plaf en la cabeza 1,45, golpes de tuppers 3,2-3,6,
+aplausos de la nieta 7,4-9,0, tuppers que vuelven 9,0-9,6, plop en la nieta 9,8 (pop+chime), chime 13,0, pasos de la nieta 3,3-4,8.
+GAG: segundo 0,5 (la nevera escupe los tuppers). REMATE: segundos 9,0-9,8 (los tuppers vuelven a la nevera menos uno, que cae en la cabeza de la nieta). PORTADA: segundo 1,6.

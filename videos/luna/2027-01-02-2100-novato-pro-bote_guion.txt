@@ -1,0 +1,23 @@
+NOVATO vs PRO con voces · «Abrir un bote de pepinillos» · 18.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: NOVATO = voz de HOMBRE, presumida y luego quejica | PRO = voz de MUJER, seca y pícara
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 17.15 s (el vídeo dura 18.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  1.15 –  2.75 s · Este bote me odia.
+                 (se ve: novato en primer plano, sudando; el bote se le acaba de escapar de las manos hacia arriba y lo ha recogido) · tono: quejica, sin aire
+PRO (voz de MUJER, seca y pícara) ·  3.35 –  4.75 s · Un segundo, y sin sudar.
+                 (se ve: la pro (a la derecha) ha abierto su bote con un cachete a la tapa y una vuelta (pop a 1,8 s); la tapa vuela y cae de nuevo sobre el bote; ella sonríe) · tono: seca, sin mirarle
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  5.60 –  7.30 s · Me rindo, es de acero.
+                 (se ve: el bote del novato se le cae de las manos y él se sienta derrotado junto a él) · tono: hundido, quejica
+PRO (voz de MUJER, seca y pícara) · 10.40 – 11.95 s · Un cachete a la tapa.
+                 (se ve: el novato tiene una idea y la pro muestra el truco: un cachete a la tapa y una vuelta) · tono: seca, sin darle importancia
+NOVATO (voz de HOMBRE, presumida y luego quejica) · 14.45 – 15.60 s · ¿Un cachete?
+                 (se ve: el novato sostiene su bote abierto con cara de no creérselo; la tapa acaba de salir volando) · tono: sorprendido, alegre
+PRO (voz de MUJER, seca y pícara) · 16.10 – 17.15 s · Un cachete.
+                 (se ve: la pro asiente con el pulgar arriba) · tono: seca, un punto pícara
+
+PANTALLA PARTIDA con las etiquetas NOVATO (izquierda) y PRO (derecha), únicas palabras en pantalla. MÚSICA: playful 112 bpm → calm 84 (10 s) → upbeat 108 (15 s); baja 8 dB en cada frase.
+Efectos: pop 0,5 (el bote se escapa de las manos del novato); cachetes en la pro 0,8 y 1,3; pop de su tapa 1,8; golpes 4,5 y 6,2; idea 11,0; cachetes del novato 12,9 y 13,4; pop 14,1; chime 15,0.
+GANCHO: fotograma 0 (el novato en apuros agarrando el bote; se le escapa a 0,5 s). REMATE: segundo 14,1 (cachete, vuelta y la tapa sale volando). FINAL: segundo 15,0 (mismo encuadre del 0, feliz con el bote abierto). PORTADA: segundo 0,3.
