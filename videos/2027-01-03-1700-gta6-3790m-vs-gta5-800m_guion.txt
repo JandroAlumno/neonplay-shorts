@@ -1,0 +1,41 @@
+GUION (voz leída / subtítulo en pantalla / tarjeta)
+
+01. VOZ: ¿Tres mil setecientos noventa u ochocientos?
+    SUB: ¿3.790 u 800?
+    TARJETA: (3.0, '3.790 M', [('3.790 M', 220, (255, 160, 60)), ('VS 800 M', 190, (255, 225, 80)), ('×4,7', 150, (160, 255, 120))], 'GTA 6 vs GTA 5: ventas del primer día en dólares')
+02. VOZ: Millones de dólares.
+    SUB: Millones de dólares.
+    TARJETA: (2.1, 'DÓLARES', [('MILLONES', 150, (255, 255, 255)), ('DE DÓLARES', 150, (70, 230, 255))], 'ventas del primer día')
+03. VOZ: Casi cinco veces.
+    SUB: Casi 5 veces.
+    TARJETA: (2.1, '×4,7', [('CASI', 150, (255, 255, 255)), ('5 VECES', 190, (160, 255, 120))], '3.790 entre 800: cálculo propio')
+04. VOZ: Ge Te A seis arrasó.
+    SUB: GTA 6 arrasó.
+    TARJETA: (2.1, 'GTA 6', [('GTA 6', 230, (255, 255, 255)), ('ARRASÓ', 190, (255, 160, 60))], '3.790 M en el día uno (Rockstar, 2026)')
+05. VOZ: Ge Te A cinco, ochocientos.
+    SUB: GTA 5: 800 M.
+    TARJETA: (2.1, 'GTA 5', [('GTA 5', 230, (255, 255, 255)), ('800 M', 190, (255, 225, 80))], 'más de 800 M en su primer día (2013)')
+06. VOZ: Solo en un día.
+    SUB: Solo en un día.
+    TARJETA: (2.1, 'DÍA UNO', [('SOLO EN', 150, (255, 255, 255)), ('UN DÍA', 200, (70, 230, 255))], 'mismo plazo para los dos')
+07. VOZ: Dato de Rockstar.
+    SUB: Dato de Rockstar.
+    TARJETA: (2.1, 'ROCKSTAR', [('DATO DE', 130, (255, 255, 255)), ('ROCKSTAR', 180, (255, 79, 163))], 'ventas minoristas, estimación de la compañía')
+08. VOZ: Un gran récord.
+    SUB: Un gran récord.
+    TARJETA: (2.1, 'RÉCORD', [('GRAN', 150, (255, 255, 255)), ('RÉCORD', 200, (255, 79, 163))], 'mayor lanzamiento de entretenimiento')
+09. VOZ: ¿Cuál te sorprende?
+    SUB: ¿Cuál te sorprende?
+    TARJETA: (2.1, '¿CUÁL?', [('¿CUÁL TE', 130, (255, 255, 255)), ('SORPRENDE?', 170, (160, 255, 120))], 'GTA 6 o GTA 5')
+10. VOZ: ¿Cuál es mejor?
+    SUB: ¿Cuál es mejor?
+    TARJETA: (2.1, '¿Y TÚ?', [('¿3.790 M', 180, (255, 160, 60)), ('O 800 M?', 180, (255, 225, 80))], 'dímelo en comentarios')
+11. VOZ: ¿Quién gana?
+    SUB: ¿Quién gana?
+    TARJETA: (2.1, '3.790 M', [('3.790 M', 220, (255, 160, 60)), ('VS 800 M', 190, (255, 225, 80)), ('×4,7', 150, (160, 255, 120))], 'GTA 6 vs GTA 5: ventas del primer día en dólares')
+12. VOZ: Dímelo en comentarios.
+    SUB: Dímelo en comentarios.
+    TARJETA: (2.1, 'DIME', [('DIME', 220, (255, 255, 255)), ('TU OPINIÓN', 130, (160, 255, 120))], 'en comentarios')
+13. VOZ: ¡Sígueme!
+    SUB: ¡Sígueme!
+    TARJETA: 
