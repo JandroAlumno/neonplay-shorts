@@ -6,6 +6,11 @@ Vídeos del canal de YouTube LUNA EN PÁNICO (antes NEON PLAY, @lunaenpanico).
 - Historias 2D: guía en `luna/README.md`, librería `luna/lib2d.py`, guiones en `luna/historias/`, vídeos en `videos/luna/`.
 - URL pública: `https://raw.githubusercontent.com/JandroAlumno/neonplay-shorts/main/videos/<archivo>.mp4`. Claude produce; Jandrito sube y programa.
 
+## CAMBIO 2 ene 2027 (decisión de Alejandro: «Quita gaming y mete una 4ª historia con voz distinta»)
+- Gaming fuera: la tarea de gaming queda desactivada desde el 2 ene. El gaming del 3 ene (GTA 6 3.790 M vs 800 M), hecho el 2 ene antes de la decisión, queda en el repo; no se rehace.
+- Historias: 4 al día desde las historias del 4 ene (ejecución de las 12:17 del 3 ene), todas con voz de Jandrito, sin subtítulos y con guion de tiempos por frase. Las 3 de siempre igual; la 4.ª es de prueba, con voz distinta y un cambio gráfico visible. Detalle en «4 HISTORIAS AL DÍA» de `luna/README.md`.
+- YouTube y TikTok: 4 historias al día. Sin extras.
+
 ## CAMBIO 29 dic 2026 (decisión de Alejandro: «quiero que todos los vídeos tengan voz… los vídeos gaming… sube uno al día solo»)
 - Historias: las 3 diarias llevan voz desde las historias del 30 dic (ejecución de las 12:17 del 29 dic). El vídeo sale sin voz ni subtítulos; Claude entrega el guion exacto con tiempos por frase y Jandrito pone la voz. Abuela siempre con voz de chica; el resto, con voz acorde. Detalle en «TODAS CON VOZ» de `luna/README.md`.
 - Gaming: 1 al día, comparación con cifra, preferiblemente de GTA 6. Aplica desde la ejecución de las 10:43 del 30 dic (vídeos del 31 dic). Los 2 gaming del 30 dic, hechos el 29 por la mañana, no se rehacen: Jandrito publica 1. Desde el 30 dic las dos cifras van seguidas en la primera frase de voz.

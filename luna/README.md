@@ -1,8 +1,20 @@
 # Historias 2D (Luna en Pánico)
 
 Desde el 20 dic 2026, Claude produce **3 historias al día** con este sistema (piloto A elegido por Alejandro).
-**Desde las historias del 30 dic (ejecución de las 12:17 del 29 dic): las 3 llevan VOZ: 1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL narrada + 1 NOVATO vs PRO con voces** (ver «TODAS CON VOZ» y «Reparto diario»). Del 28 al 29 dic la emocional y el novato iban sin palabras.
+**Desde las historias del 4 ene 2027 son 4 al día (ver «4 HISTORIAS AL DÍA»). Desde las del 30 dic (ejecución de las 12:17 del 29 dic) todas llevan VOZ: 1 RUBBISH NARRADA de la abuela + 1 EMOCIONAL narrada + 1 NOVATO vs PRO con voces** (ver «TODAS CON VOZ» y «Reparto diario»). Del 28 al 29 dic la emocional y el novato iban sin palabras.
 Jandrito las sube a TikTok y YouTube.
+
+## 4 HISTORIAS AL DÍA Y SIN GAMING (decisión de Alejandro del 2 ene 2027; desde las historias del 4 ene, ejecución de las 12:17 del 3 ene)
+Literal: «los vídeos gaming no llegan al engagement, no llegan a más de 50 visitas en YouTube… probar con un nuevo formato de cambiar un poco la historia, intentar cambiar a nivel gráfico algo de las historias y probar con distintas voces». Elección: «Quita gaming y mete una 4ª historia con voz distinta».
+- 4 historias al día, todas con voz (la pone Jandrito), SIN subtítulos y con guion exacto de tiempos por frase. Las 3 de siempre no cambian: RUBBISH NARRADA de la abuela (voz de chica), EMOCIONAL narrada y NOVATO vs PRO con voces.
+- La 4.ª es la HISTORIA DE PRUEBA:
+  - Repite el FORMATO de una de las 3 del mismo día (rota: rubbish, emocional, novato vs pro), con otra historia. Así cada día tiene su control del mismo formato para comparar la retención a 24 h.
+  - VOZ DE PRUEBA distinta de las habituales (abuela voz de chica, niña, mujer, hombre). Una sola por día, rotando, p. ej.: narrador tipo documental, locutor deportivo exagerado, voz de abuelo (hombre mayor), voz susurrada, voz de dibujo animado muy aguda, voz grave tipo tráiler. El guion dice qué voz es y cómo debe sonar.
+  - CAMBIO GRÁFICO VISIBLE, uno solo por día, rotando, p. ej.: contorno grueso tipo cómic, paleta de color distinta (pastel o neón), fondo con textura de papel, cabezas más grandes (estilo chibi), zoom de golpe en cada gag, iluminación de noche o de atardecer. Se hace en el guion de la historia o con un parámetro nuevo en lib2d.py que no cambie las otras 3.
+  - Mismas reglas que las demás: gag o golpe visual en los primeros 2 s, ritmo rápido, final que vuelve al fotograma 0 y revisión de fallos gráficos fotograma a fotograma.
+  - En historial.md su fila dice «PRUEBA 4.ª», la VOZ DE PRUEBA, el CAMBIO GRÁFICO y contra qué historia del mismo día se compara.
+- Nombres y horas: HHMM = hora de TikTok, 1200, 1500, 1800 y 2100 (la 4.ª puede ir en cualquiera; rota). Jandrito decide las horas reales.
+- El gaming sale: no se producen más Shorts gaming.
 
 ## TODAS CON VOZ (decisión de Alejandro del 29 dic 2026; desde las historias del 30 dic)
 Literal: «quiero que todos los vídeos tengan voz porque se quedan mejor». Motivo: la dentadura (primera rubbish narrada) hizo 968 vistas y 33,4 % se queda en YouTube, mejor que las sin palabras.
