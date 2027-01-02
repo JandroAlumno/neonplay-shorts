@@ -1,0 +1,24 @@
+RUBBISH NARRADA · «La baldosa suelta» · la ABUELA cuenta en primera persona · 15.4 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: ABUELA = voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 14.60 s (el vídeo dura 15.4 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  1.15 –  2.85 s · Pisé una baldosa suelta.
+                 (se ve: la abuela flota en el aire sobre un chorro de agua que ha salido del suelo (a 0,5 s); la baldosa vuela por el aire) · tono: seca, como quien da un parte
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  3.30 –  4.90 s · Me subió un chorro.
+                 (se ve: la abuela sigue flotando con las piernas colgando, moviendo los brazos) · tono: seca, resignada
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  5.80 –  7.20 s · Me senté encima.
+                 (se ve: la abuela ha bajado y está sentada sobre el agujero: el chorro se ha taponado y solo salen hilillos por los lados; su nieta entra por la derecha) · tono: pícara, orgullosa de su idea
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) ·  8.30 –  9.80 s · Mi nieta, por el tejado.
+                 (se ve: la nieta ha pisado otra baldosa suelta (7,9 s) y el chorro la ha lanzado fuera de cuadro por arriba; la abuela mira hacia arriba) · tono: seca, de reojo
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) · 10.90 – 12.40 s · Se quedó flotando.
+                 (se ve: la nieta ha vuelto a caer (10,0 s) sobre su chorro y flota feliz con los brazos en alto) · tono: pícara, sonriendo
+ABUELA (voz de CHICA, seca y pícara, como quien cuenta una tontería muy en serio; frases cortas, sin alargarlas, sin risa) · 13.00 – 14.60 s · Yo, ni me muevo.
+                 (se ve: primer plano final (mismo encuadre que el fotograma 0): la abuela de pie sobre su baldosa, tiesa y con esfuerzo) · tono: seca, muy en serio
+
+SIN VOZ antes de 1,15 s: el gag (la baldosa sale disparada y un chorro lanza a la abuela al aire a 0,5 s) va solo con el sonido.
+MÚSICA: playful/pop 120 bpm, baja 8 dB en cada frase. Efectos: swoosh+pop del chorro 0,42-0,5, thud al sentarse 5,4, pasos de la nieta 6,3-7,1,
+pop+swoosh del chorro de la nieta 7,9, plaf + chime cuando ella vuelve a caer 10,7, chime 13,0.
+GAG: segundo 0,5 (la baldosa sale disparada y el chorro lanza a la abuela). REMATE: segundos 7,9-8,5 (el chorro lanza a la nieta fuera de cuadro; vuelve a caer a 10,0 s). PORTADA: segundo 1,0.

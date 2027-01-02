@@ -1,0 +1,23 @@
+EMOCIONAL narrada · «El muñeco de nieve» · 17.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: HIJA = voz de NIÑA pequeña (llorona al principio, luego alegre) | MADRE = voz de MUJER, dulce y un poco pícara
+SIN VOZ antes de 0.85 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 15.90 s (el vídeo dura 17.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  0.85 –  2.45 s · ¡Se cayó mi muñeco!
+                 (se ve: primer plano de la hija llorando; la cabeza del muñeco de nieve acaba de resbalar y rodar fuera de cuadro (0,5 s)) · tono: llorona, con hipo, voz de niña
+MADRE (voz de MUJER, dulce y un poco pícara) ·  3.60 –  5.00 s · Yo lo arreglo, cariño.
+                 (se ve: la madre llega, coge la cabeza del montón de nieve y se la lleva hacia el cuerpo) · tono: dulce, cercana, voz de mujer
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) ·  6.00 –  7.60 s · Se volvió a caer.
+                 (se ve: la cabeza se ha vuelto a caer al montón de nieve (5,5 s); la madre la mira y le quita la zanahoria) · tono: llorona pero con guasa, voz de niña
+MADRE (voz de MUJER, dulce y un poco pícara) ·  8.60 – 10.20 s · Hoy el muñeco soy yo.
+                 (se ve: la madre se esconde detrás del cuerpo del muñeco y asoma su cabeza con la zanahoria de nariz) · tono: pícara, muy en serio, voz de mujer
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 11.30 – 12.90 s · ¡Nariz de zanahoria!
+                 (se ve: la hija ríe y se acerca al muñeco señalando la nariz) · tono: alegre, voz de niña
+HIJA (voz de NIÑA pequeña (llorona al principio, luego alegre)) · 14.10 – 15.90 s · Mi mamá, el mejor muñeco.
+                 (se ve: primer plano final (encuadre del fotograma 0): feliz, con su madre de cabeza del muñeco en el borde) · tono: tierna, orgullosa
+
+MÚSICA: calm/warm 82 bpm → tender 90 bpm (desde 8,6 s) → upbeat 100 bpm desde 14,2 s; baja 8 dB en cada frase. Efectos: cabeza que resbala 0,5 (pop); cabeza al montón 1,0 y 6,0 (thud); pasos 3,6; cabeza en su sitio 5,3;
+madre asoma con la zanahoria 9,4-9,6 (sparkle+chime); risa y pasos 11,5-12,6; chime 14,3.
+GANCHO: fotograma 0 (primer plano llorando). GOLPE: segundo 0,5 (la cabeza resbala). GIRO: segundo 9,4 (la madre asoma como cabeza del muñeco). FINAL: segundo 14,0 (mismo encuadre del 0, feliz). PORTADA: segundo 0,6.

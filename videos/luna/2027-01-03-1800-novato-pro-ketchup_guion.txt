@@ -1,0 +1,23 @@
+NOVATO vs PRO con voces · «El ketchup» · 18.0 s · 1080x1920 · 30 fps
+El vídeo va SIN voz y SIN subtítulos: la voz la pone Jandrito con estos tiempos.
+
+VOCES: NOVATO = voz de HOMBRE, presumida y luego quejica | PRO = voz de MUJER, seca y pícara
+SIN VOZ antes de 1.15 s (primer golpe visual). Cada frase empieza en su segundo (±0,1 s) y acaba ANTES del «fin». Sin voz entre frases. La última acaba a 17.15 s (el vídeo dura 18.0 s).
+
+FRASES (quién · inicio – fin · texto · qué se ve · tono)
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  1.15 –  2.75 s · ¡Se disparó el ketchup!
+                 (se ve: novato en primer plano, sudando; el bote acaba de escupir ketchup hacia arriba y a los lados (0,5 s)) · tono: quejica, sin aire
+PRO (voz de MUJER, seca y pícara) ·  3.35 –  4.75 s · Suave, sin drama.
+                 (se ve: la pro (a la derecha) ha hecho un zigzag limpio de ketchup sobre su perrito con un apretón suave y moviendo la mano) · tono: seca, sin mirarle
+NOVATO (voz de HOMBRE, presumida y luego quejica) ·  5.60 –  7.30 s · Soy un volcán, lo sé.
+                 (se ve: el novato se deja caer al suelo con el bote y el perrito, hundido y con lágrima) · tono: hundido, quejica
+PRO (voz de MUJER, seca y pícara) · 10.40 – 11.95 s · Apretar poco y mover.
+                 (se ve: el novato tiene una idea, recoge el perrito y el bote; la pro sonríe mostrando su zigzag) · tono: seca, sin darle importancia
+NOVATO (voz de HOMBRE, presumida y luego quejica) · 14.45 – 15.60 s · ¿Solo eso?
+                 (se ve: el novato sostiene su perrito con un zigzag perfecto, alucinado) · tono: sorprendido, alegre
+PRO (voz de MUJER, seca y pícara) · 16.10 – 17.15 s · Solo eso.
+                 (se ve: la pro asiente con el pulgar arriba) · tono: seca, un punto pícara
+
+PANTALLA PARTIDA con las etiquetas NOVATO (izquierda) y PRO (derecha), únicas palabras en pantalla. MÚSICA: playful 112 bpm → calm 84 (10 s) → upbeat 108 (15 s); baja 8 dB en cada frase.
+Efectos: pop 0,5 (el bote escupe ketchup); zigzag de la pro 0,5-2,3 (sparkle 1,6 y 2,3); golpes 4,5 y 6,2; idea 10,9; zigzag del novato 12,9-14,2; sparkle 14,3; chime 15,0.
+GANCHO: fotograma 0 (el novato en apuros con el bote sobre su perrito; escupe ketchup a 0,5 s). REMATE: segundo 14,3 (zigzag limpio del novato). FINAL: segundo 15,0 (mismo encuadre del 0, feliz con el zigzag). PORTADA: segundo 0,6.
